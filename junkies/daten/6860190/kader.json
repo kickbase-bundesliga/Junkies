@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-28T23:53:24Z",
+ "abgerufen": "2026-11-29T14:44:14Z",
  "kader": {
   "418331": [
    {
@@ -271,11 +271,6 @@
   ],
   "1385068": [
    {
-    "id": "1685",
-    "name": "Kimmich",
-    "marktwert": 60526724
-   },
-   {
     "id": "2125",
     "name": "Beste",
     "marktwert": 14305628
@@ -314,11 +309,6 @@
     "id": "7463",
     "name": "Onyeka",
     "marktwert": 6859460
-   },
-   {
-    "id": "4563",
-    "name": "Badé",
-    "marktwert": 4972584
    },
    {
     "id": "859",
@@ -401,6 +391,16 @@
     "id": "3124",
     "name": "Wimmer",
     "marktwert": 3309316
+   },
+   {
+    "id": "2498",
+    "name": "Baack",
+    "marktwert": 3115526
+   },
+   {
+    "id": "9600",
+    "name": "Schlager",
+    "marktwert": 500000
    }
   ],
   "1502756": [
@@ -808,6 +808,11 @@
     "id": "7963",
     "name": "Quansah",
     "marktwert": 21113758
+   },
+   {
+    "id": "15313",
+    "name": "Erevbenagie",
+    "marktwert": 1322837
    }
   ],
   "1881506": [

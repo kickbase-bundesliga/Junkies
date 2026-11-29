@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-28T23:48:23Z",
+ "abgerufen": "2026-11-29T14:39:35Z",
  "kader": {
   "338218": [
    {
@@ -85,11 +85,6 @@
     "marktwert": 9914278
    },
    {
-    "id": "2038",
-    "name": "Laimer",
-    "marktwert": 26876656
-   },
-   {
     "id": "11886",
     "name": "Rômulo",
     "marktwert": 19556305
@@ -138,6 +133,11 @@
     "id": "12314",
     "name": "Ndiaye",
     "marktwert": 1459276
+   },
+   {
+    "id": "10004",
+    "name": "Ebnoutalib",
+    "marktwert": 23021727
    }
   ],
   "730586": [
@@ -887,6 +887,11 @@
     "id": "2279",
     "name": "Rönnow",
     "marktwert": 11008436
+   },
+   {
+    "id": "11570",
+    "name": "Sebulonsen",
+    "marktwert": 6142531
    }
   ],
   "2729462": [
@@ -959,6 +964,11 @@
     "id": "1955",
     "name": "Burke",
     "marktwert": 3257607
+   },
+   {
+    "id": "11956",
+    "name": "Fernández",
+    "marktwert": 14702240
    }
   ]
  }

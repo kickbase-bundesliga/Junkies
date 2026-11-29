@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-28T23:46:27Z",
+ "abgerufen": "2026-11-29T14:37:38Z",
  "kader": {
   "202239": [
    {
@@ -190,6 +190,11 @@
     "id": "2125",
     "name": "Beste",
     "marktwert": 14305628
+   },
+   {
+    "id": "7239",
+    "name": "Finkgräfe",
+    "marktwert": 1894676
    }
   ],
   "1212731": [
@@ -617,6 +622,11 @@
     "id": "2084",
     "name": "Lienhart",
     "marktwert": 21569548
+   },
+   {
+    "id": "577",
+    "name": "Batz",
+    "marktwert": 5844621
    }
   ],
   "2240874": [
@@ -977,6 +987,11 @@
     "id": "2967",
     "name": "El-Faouzi",
     "marktwert": 7288852
+   },
+   {
+    "id": "15472",
+    "name": "Daka",
+    "marktwert": 3339849
    }
   ],
   "3332630": [

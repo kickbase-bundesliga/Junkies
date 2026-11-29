@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-28T23:51:01Z",
+ "abgerufen": "2026-11-29T14:41:51Z",
  "kader": {
   "769136": [
    {
@@ -252,6 +252,11 @@
     "id": "11255",
     "name": "Katic",
     "marktwert": 13579493
+   },
+   {
+    "id": "1012",
+    "name": "Džeko",
+    "marktwert": 2170294
    }
   ],
   "1406025": [
@@ -329,6 +334,11 @@
     "id": "10114",
     "name": "Chukwuemeka",
     "marktwert": 4557765
+   },
+   {
+    "id": "10004",
+    "name": "Ebnoutalib",
+    "marktwert": 23021727
    }
   ],
   "1576400": [
@@ -472,11 +482,6 @@
     "marktwert": 19743692
    },
    {
-    "id": "2038",
-    "name": "Laimer",
-    "marktwert": 26876656
-   },
-   {
     "id": "7737",
     "name": "Veerman",
     "marktwert": 17830465
@@ -510,6 +515,16 @@
     "id": "15313",
     "name": "Erevbenagie",
     "marktwert": 1322837
+   },
+   {
+    "id": "1689",
+    "name": "Henrichs",
+    "marktwert": 5402395
+   },
+   {
+    "id": "3176",
+    "name": "Ibrahimović",
+    "marktwert": 6831293
    }
   ],
   "1688417": [
