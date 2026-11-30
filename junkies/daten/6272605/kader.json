@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-30T02:12:28Z",
+ "abgerufen": "2026-11-30T17:30:15Z",
  "kader": {
   "202239": [
    {
@@ -200,6 +200,16 @@
     "id": "3228",
     "name": "Njinmah",
     "marktwert": 5524874
+   },
+   {
+    "id": "17282",
+    "name": "Moore",
+    "marktwert": 7492154
+   },
+   {
+    "id": "2366",
+    "name": "Davies",
+    "marktwert": 17645281
    }
   ],
   "1212731": [
@@ -254,11 +264,6 @@
     "marktwert": 2823620
    },
    {
-    "id": "663",
-    "name": "Andrich",
-    "marktwert": 4925168
-   },
-   {
     "id": "3193",
     "name": "Tiago Tomás",
     "marktwert": 3911647
@@ -272,6 +277,11 @@
     "id": "12284",
     "name": "Kosugi",
     "marktwert": 5552711
+   },
+   {
+    "id": "9995",
+    "name": "Mokwa",
+    "marktwert": 6826191
    }
   ],
   "1451237": [

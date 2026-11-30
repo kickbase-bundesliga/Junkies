@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-30T02:17:12Z",
+ "abgerufen": "2026-11-30T17:34:31Z",
  "kader": {
   "769136": [
    {
@@ -200,6 +200,11 @@
     "id": "3081",
     "name": "Vidović",
     "marktwert": 5732866
+   },
+   {
+    "id": "2846",
+    "name": "Tillman",
+    "marktwert": 7697200
    }
   ],
   "1371179": [
@@ -406,6 +411,16 @@
     "id": "7684",
     "name": "Aebischer",
     "marktwert": 5506044
+   },
+   {
+    "id": "49",
+    "name": "Ginter",
+    "marktwert": 29859929
+   },
+   {
+    "id": "10024",
+    "name": "Schmied",
+    "marktwert": 4572401
    }
   ],
   "1623645": [
@@ -994,6 +1009,11 @@
     "id": "2694",
     "name": "Stiller",
     "marktwert": 21955921
+   },
+   {
+    "id": "15472",
+    "name": "Daka",
+    "marktwert": 3344621
    }
   ]
  }

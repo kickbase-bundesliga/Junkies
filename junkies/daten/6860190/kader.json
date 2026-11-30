@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-30T02:19:53Z",
+ "abgerufen": "2026-11-30T17:36:56Z",
  "kader": {
   "418331": [
    {
@@ -259,14 +259,14 @@
     "marktwert": 10103512
    },
    {
-    "id": "16948",
-    "name": "Konstantelias",
-    "marktwert": 2000266
-   },
-   {
     "id": "11008",
     "name": "Banzuzi",
     "marktwert": 15809276
+   },
+   {
+    "id": "13806",
+    "name": "Seol",
+    "marktwert": 2455218
    }
   ],
   "1385068": [
@@ -334,6 +334,16 @@
     "id": "11570",
     "name": "Sebulonsen",
     "marktwert": 6104823
+   },
+   {
+    "id": "7723",
+    "name": "Querfeld",
+    "marktwert": 6476936
+   },
+   {
+    "id": "7242",
+    "name": "Gosens",
+    "marktwert": 3744145
    }
   ],
   "1450470": [
@@ -880,6 +890,11 @@
     "id": "3279",
     "name": "Vušković",
     "marktwert": 5208834
+   },
+   {
+    "id": "14300",
+    "name": "Okon-Engstler",
+    "marktwert": 4013989
    }
   ],
   "2171487": [
@@ -922,11 +937,6 @@
     "id": "7721",
     "name": "Grüll",
     "marktwert": 19005675
-   },
-   {
-    "id": "15193",
-    "name": "Rots",
-    "marktwert": 7668825
    },
    {
     "id": "1645",
