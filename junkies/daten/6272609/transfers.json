@@ -6561,6 +6561,27 @@
    "art": 2,
    "preis": 6930092,
    "zeit": "2026-11-28T02:40:52Z"
+  },
+  {
+   "spieler_id": "2646",
+   "spieler": "Becker",
+   "art": 1,
+   "preis": 17357337,
+   "zeit": "2026-11-29T20:53:37Z"
+  },
+  {
+   "spieler_id": "3129",
+   "spieler": "Itakura",
+   "art": 1,
+   "preis": 3016557,
+   "zeit": "2026-11-29T19:37:03Z"
+  },
+  {
+   "spieler_id": "15193",
+   "spieler": "Rots",
+   "art": 2,
+   "preis": 8022038,
+   "zeit": "2026-11-29T17:01:07Z"
   }
  ],
  "1622434": [

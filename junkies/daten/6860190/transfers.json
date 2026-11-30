@@ -727,6 +727,20 @@
    "art": 2,
    "preis": 9313666,
    "zeit": "2026-11-27T19:15:11Z"
+  },
+  {
+   "spieler_id": "11955",
+   "spieler": "El Khannouss",
+   "art": 2,
+   "preis": 18308897,
+   "zeit": "2026-11-29T21:40:10Z"
+  },
+  {
+   "spieler_id": "4446",
+   "spieler": "Kemlein",
+   "art": 1,
+   "preis": 966666,
+   "zeit": "2026-11-29T16:55:46Z"
   }
  ],
  "699062": [
@@ -12039,6 +12053,34 @@
    "art": 2,
    "preis": 2685319,
    "zeit": "2026-11-28T21:32:15Z"
+  },
+  {
+   "spieler_id": "2366",
+   "spieler": "Davies",
+   "art": 1,
+   "preis": 24589569,
+   "zeit": "2026-11-29T22:48:28Z"
+  },
+  {
+   "spieler_id": "1689",
+   "spieler": "Henrichs",
+   "art": 1,
+   "preis": 5426299,
+   "zeit": "2026-11-29T22:24:21Z"
+  },
+  {
+   "spieler_id": "2038",
+   "spieler": "Laimer",
+   "art": 2,
+   "preis": 25980267,
+   "zeit": "2026-11-29T21:34:34Z"
+  },
+  {
+   "spieler_id": "13442",
+   "spieler": "Bolin",
+   "art": 2,
+   "preis": 3614215,
+   "zeit": "2026-11-29T21:34:23Z"
   }
  ],
  "1622434": [
@@ -23901,6 +23943,13 @@
    "art": 1,
    "preis": 12600000,
    "zeit": "2026-11-27T07:54:37Z"
+  },
+  {
+   "spieler_id": "1809",
+   "spieler": "Wolf",
+   "art": 1,
+   "preis": 8888888,
+   "zeit": "2026-11-29T15:46:37Z"
   }
  ]
 }
