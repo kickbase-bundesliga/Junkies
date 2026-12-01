@@ -2554,6 +2554,20 @@
    "art": 2,
    "preis": 19293450,
    "zeit": "2026-11-27T07:45:51Z"
+  },
+  {
+   "spieler_id": "17309",
+   "spieler": "Nwaneri",
+   "art": 1,
+   "preis": 4999999,
+   "zeit": "2026-11-30T23:55:50Z"
+  },
+  {
+   "spieler_id": "2449",
+   "spieler": "Hwang",
+   "art": 2,
+   "preis": 3454551,
+   "zeit": "2026-11-30T18:47:32Z"
   }
  ],
  "915846": [
@@ -5351,6 +5365,20 @@
    "art": 1,
    "preis": 7929453,
    "zeit": "2026-11-30T06:31:58Z"
+  },
+  {
+   "spieler_id": "4446",
+   "spieler": "Kemlein",
+   "art": 1,
+   "preis": 1685556,
+   "zeit": "2026-12-01T01:01:55Z"
+  },
+  {
+   "spieler_id": "12321",
+   "spieler": "Simpson-Pusey",
+   "art": 1,
+   "preis": 13807746,
+   "zeit": "2026-11-30T21:16:15Z"
   }
  ],
  "1371179": [
@@ -6725,6 +6753,20 @@
    "art": 1,
    "preis": 3300000,
    "zeit": "2026-11-29T09:26:29Z"
+  },
+  {
+   "spieler_id": "1954",
+   "spieler": "Bernardo",
+   "art": 1,
+   "preis": 7525000,
+   "zeit": "2026-12-01T05:30:27Z"
+  },
+  {
+   "spieler_id": "7723",
+   "spieler": "Querfeld",
+   "art": 1,
+   "preis": 10800000,
+   "zeit": "2026-11-30T18:43:52Z"
   }
  ],
  "1406025": [
@@ -12144,6 +12186,27 @@
    "art": 1,
    "preis": 6822000,
    "zeit": "2026-11-29T23:01:36Z"
+  },
+  {
+   "spieler_id": "14300",
+   "spieler": "Okon-Engstler",
+   "art": 1,
+   "preis": 6835000,
+   "zeit": "2026-12-01T04:59:09Z"
+  },
+  {
+   "spieler_id": "15313",
+   "spieler": "Erevbenagie",
+   "art": 2,
+   "preis": 2119759,
+   "zeit": "2026-12-01T00:10:31Z"
+  },
+  {
+   "spieler_id": "3089",
+   "spieler": "Ito",
+   "art": 1,
+   "preis": 6887000,
+   "zeit": "2026-11-30T20:12:47Z"
   }
  ],
  "1688417": [
@@ -20740,6 +20803,13 @@
    "art": 1,
    "preis": 4555999,
    "zeit": "2026-11-30T15:09:32Z"
+  },
+  {
+   "spieler_id": "11955",
+   "spieler": "El Khannouss",
+   "art": 2,
+   "preis": 18322522,
+   "zeit": "2026-12-01T07:01:29Z"
   }
  ]
 }
