@@ -2,7 +2,7 @@
  "liga": "6940829",
  "spieltag": 11,
  "fertig": true,
- "abgerufen": "2026-12-02T00:40:40Z",
+ "abgerufen": "2026-12-02T15:22:10Z",
  "letzter_anstoss": "2026-11-29T18:30:00Z",
  "manager": [
   {
@@ -652,9 +652,21 @@
   "1408411": {
    "elf": [
     {
-     "id": "118",
-     "name": "Grifo",
+     "id": "2939",
+     "name": "Dinkçi",
+     "verein": "10",
+     "punkte": 267
+    },
+    {
+     "id": "2084",
+     "name": "Lienhart",
      "verein": "5",
+     "punkte": 66
+    },
+    {
+     "id": "2804",
+     "name": "Musiala",
+     "verein": "2",
      "punkte": 0
     },
     {
@@ -664,40 +676,10 @@
      "punkte": 0
     },
     {
-     "id": "1920",
-     "name": "Guirassy",
-     "verein": "3",
-     "punkte": 19
-    },
-    {
-     "id": "2084",
-     "name": "Lienhart",
-     "verein": "5",
-     "punkte": 66
-    },
-    {
-     "id": "2765",
-     "name": "Thielmann",
-     "verein": "28",
-     "punkte": 26
-    },
-    {
-     "id": "2804",
-     "name": "Musiala",
-     "verein": "2",
+     "id": "11253",
+     "name": "Mickelson",
+     "verein": "77",
      "punkte": 0
-    },
-    {
-     "id": "2939",
-     "name": "Dinkçi",
-     "verein": "10",
-     "punkte": 267
-    },
-    {
-     "id": "3318",
-     "name": "Königsdörffer",
-     "verein": "18",
-     "punkte": 29
     },
     {
      "id": "7219",
@@ -706,10 +688,28 @@
      "punkte": 37
     },
     {
-     "id": "11253",
-     "name": "Mickelson",
-     "verein": "77",
+     "id": "1920",
+     "name": "Guirassy",
+     "verein": "3",
+     "punkte": 19
+    },
+    {
+     "id": "118",
+     "name": "Grifo",
+     "verein": "5",
      "punkte": 0
+    },
+    {
+     "id": "3318",
+     "name": "Königsdörffer",
+     "verein": "18",
+     "punkte": 29
+    },
+    {
+     "id": "2765",
+     "name": "Thielmann",
+     "verein": "28",
+     "punkte": 26
     }
    ],
    "bank": []

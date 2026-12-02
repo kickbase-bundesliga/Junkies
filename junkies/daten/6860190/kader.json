@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-02T00:39:09Z",
+ "abgerufen": "2026-12-02T15:20:40Z",
  "kader": {
   "418331": [
    {
@@ -401,6 +401,11 @@
     "id": "3041",
     "name": "Widmer",
     "marktwert": 2834429
+   },
+   {
+    "id": "12297",
+    "name": "Tanaka",
+    "marktwert": 4496974
    }
   ],
   "1502756": [
@@ -731,6 +736,11 @@
     "id": "15376",
     "name": "Estève",
     "marktwert": 6093611
+   },
+   {
+    "id": "3089",
+    "name": "Ito",
+    "marktwert": 3752289
    }
   ],
   "1708012": [
@@ -803,6 +813,11 @@
     "id": "1964",
     "name": "Götze",
     "marktwert": 1817375
+   },
+   {
+    "id": "12314",
+    "name": "Ndiaye",
+    "marktwert": 2378412
    }
   ],
   "1881506": [
@@ -1011,11 +1026,6 @@
     "marktwert": 4759355
    },
    {
-    "id": "4406",
-    "name": "Dina Ebimbe",
-    "marktwert": 4194356
-   },
-   {
     "id": "7269",
     "name": "Tella",
     "marktwert": 7295512
@@ -1024,6 +1034,11 @@
     "id": "15502",
     "name": "Binder",
     "marktwert": 4316028
+   },
+   {
+    "id": "11007",
+    "name": "Irié",
+    "marktwert": 1605373
    }
   ],
   "2755846": [
@@ -1061,11 +1076,6 @@
     "id": "8227",
     "name": "Vandevoordt",
     "marktwert": 21585892
-   },
-   {
-    "id": "8273",
-    "name": "El Mala",
-    "marktwert": 4011569
    },
    {
     "id": "2141",

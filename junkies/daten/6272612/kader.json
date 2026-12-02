@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-02T00:36:02Z",
+ "abgerufen": "2026-12-02T15:17:37Z",
  "kader": {
   "769136": [
    {
@@ -282,6 +282,21 @@
     "id": "1954",
     "name": "Bernardo",
     "marktwert": 4759355
+   },
+   {
+    "id": "2749",
+    "name": "Tigges",
+    "marktwert": 3597661
+   },
+   {
+    "id": "7781",
+    "name": "Sauer",
+    "marktwert": 2890032
+   },
+   {
+    "id": "12263",
+    "name": "Schnitzer",
+    "marktwert": 3639197
    }
   ],
   "1406025": [
@@ -359,6 +374,11 @@
     "id": "10004",
     "name": "Ebnoutalib",
     "marktwert": 23596509
+   },
+   {
+    "id": "383",
+    "name": "Ulreich",
+    "marktwert": 500000
    }
   ],
   "1576400": [
@@ -984,11 +1004,6 @@
     "id": "9683",
     "name": "Ilic",
     "marktwert": 5399942
-   },
-   {
-    "id": "2803",
-    "name": "Lemperle",
-    "marktwert": 10668417
    },
    {
     "id": "6209",

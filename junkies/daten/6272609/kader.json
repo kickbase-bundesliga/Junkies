@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-02T00:33:02Z",
+ "abgerufen": "2026-12-02T15:14:37Z",
  "kader": {
   "338218": [
    {
@@ -113,11 +113,6 @@
     "id": "3158",
     "name": "Asllani",
     "marktwert": 18601300
-   },
-   {
-    "id": "12314",
-    "name": "Ndiaye",
-    "marktwert": 2378412
    },
    {
     "id": "10004",
@@ -262,6 +257,11 @@
     "id": "17282",
     "name": "Moore",
     "marktwert": 8203865
+   },
+   {
+    "id": "15502",
+    "name": "Binder",
+    "marktwert": 4316028
    }
   ],
   "1408411": [
@@ -835,6 +835,11 @@
     "id": "1012",
     "name": "Džeko",
     "marktwert": 2930031
+   },
+   {
+    "id": "12263",
+    "name": "Schnitzer",
+    "marktwert": 3639197
    }
   ],
   "2646552": [

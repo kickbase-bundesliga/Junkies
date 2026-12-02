@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-02T00:30:24Z",
+ "abgerufen": "2026-12-02T15:12:04Z",
  "kader": {
   "202239": [
    {
@@ -406,6 +406,16 @@
     "id": "2261",
     "name": "Neuhaus",
     "marktwert": 8578445
+   },
+   {
+    "id": "11101",
+    "name": "Albert",
+    "marktwert": 2821351
+   },
+   {
+    "id": "10134",
+    "name": "Schmetgens",
+    "marktwert": 3067062
    }
   ],
   "1808207": [
@@ -987,6 +997,11 @@
     "id": "2126",
     "name": "Kühn",
     "marktwert": 500000
+   },
+   {
+    "id": "14300",
+    "name": "Okon-Engstler",
+    "marktwert": 4423217
    }
   ],
   "3332630": [
