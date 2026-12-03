@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-03T05:44:41Z",
+ "abgerufen": "2026-12-03T19:41:58Z",
  "kader": {
   "338218": [
    {
@@ -21,11 +21,6 @@
     "id": "6197",
     "name": "Curda",
     "marktwert": 11644698
-   },
-   {
-    "id": "17288",
-    "name": "Regeer",
-    "marktwert": 17175156
    },
    {
     "id": "7676",
@@ -53,14 +48,14 @@
     "marktwert": 12210928
    },
    {
-    "id": "3318",
-    "name": "Königsdörffer",
-    "marktwert": 4692021
-   },
-   {
     "id": "2702",
     "name": "Martel",
     "marktwert": 1319969
+   },
+   {
+    "id": "16369",
+    "name": "Onyedika",
+    "marktwert": 10547709
    }
   ],
   "478689": [
@@ -88,11 +83,6 @@
     "id": "2300",
     "name": "Stanišić",
     "marktwert": 17742757
-   },
-   {
-    "id": "2803",
-    "name": "Lemperle",
-    "marktwert": 9986183
    },
    {
     "id": "9683",
@@ -138,6 +128,11 @@
     "id": "3089",
     "name": "Ito",
     "marktwert": 4062664
+   },
+   {
+    "id": "14300",
+    "name": "Okon-Engstler",
+    "marktwert": 4712374
    }
   ],
   "730586": [
@@ -155,6 +150,11 @@
     "id": "2383",
     "name": "Schlotterbeck",
     "marktwert": 32701897
+   },
+   {
+    "id": "17288",
+    "name": "Regeer",
+    "marktwert": 17175156
    },
    {
     "id": "2783",
@@ -190,6 +190,11 @@
     "id": "2895",
     "name": "Nebel",
     "marktwert": 4777644
+   },
+   {
+    "id": "3204",
+    "name": "Conté",
+    "marktwert": 15105822
    },
    {
     "id": "7463",
@@ -807,11 +812,6 @@
     "marktwert": 9502197
    },
    {
-    "id": "3204",
-    "name": "Conté",
-    "marktwert": 15105822
-   },
-   {
     "id": "7269",
     "name": "Tella",
     "marktwert": 7528428
@@ -984,6 +984,11 @@
     "id": "11956",
     "name": "Fernández",
     "marktwert": 15693426
+   },
+   {
+    "id": "49",
+    "name": "Ginter",
+    "marktwert": 30092851
    }
   ]
  }

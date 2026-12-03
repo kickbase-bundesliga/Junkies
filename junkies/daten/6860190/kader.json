@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-03T05:50:51Z",
+ "abgerufen": "2026-12-03T19:47:37Z",
  "kader": {
   "418331": [
    {
@@ -71,6 +71,11 @@
     "id": "237",
     "name": "Neuer",
     "marktwert": 2464194
+   },
+   {
+    "id": "2373",
+    "name": "Kabak",
+    "marktwert": 15677981
    }
   ],
   "699062": [
@@ -217,11 +222,6 @@
     "id": "17203",
     "name": "Moffi",
     "marktwert": 3203313
-   },
-   {
-    "id": "3190",
-    "name": "Chabot",
-    "marktwert": 24435940
    },
    {
     "id": "1991",
@@ -674,6 +674,11 @@
     "id": "14241",
     "name": "Medina",
     "marktwert": 15860219
+   },
+   {
+    "id": "3453",
+    "name": "Köhn",
+    "marktwert": 3613287
    }
   ],
   "1688417": [
@@ -1081,11 +1086,6 @@
     "id": "2141",
     "name": "Baku",
     "marktwert": 19281012
-   },
-   {
-    "id": "2199",
-    "name": "Vagnoman",
-    "marktwert": 10363154
    },
    {
     "id": "2764",

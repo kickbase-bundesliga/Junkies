@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-03T05:47:43Z",
+ "abgerufen": "2026-12-03T19:44:45Z",
  "kader": {
   "769136": [
    {
@@ -182,11 +182,6 @@
     "marktwert": 23258266
    },
    {
-    "id": "8061",
-    "name": "Bakayoko",
-    "marktwert": 2911070
-   },
-   {
     "id": "6148",
     "name": "Pinckert",
     "marktwert": 9652044
@@ -297,6 +292,11 @@
     "id": "12263",
     "name": "Schnitzer",
     "marktwert": 3930209
+   },
+   {
+    "id": "1955",
+    "name": "Burke",
+    "marktwert": 4254301
    }
   ],
   "1406025": [
@@ -575,6 +575,11 @@
     "id": "14300",
     "name": "Okon-Engstler",
     "marktwert": 4712374
+   },
+   {
+    "id": "7239",
+    "name": "Finkgräfe",
+    "marktwert": 2711770
    }
   ],
   "1688417": [
@@ -599,19 +604,9 @@
     "marktwert": 23487316
    },
    {
-    "id": "3204",
-    "name": "Conté",
-    "marktwert": 15105822
-   },
-   {
     "id": "8247",
     "name": "Hendriks",
     "marktwert": 14566360
-   },
-   {
-    "id": "16378",
-    "name": "Karetsas",
-    "marktwert": 20307963
    },
    {
     "id": "6160",
@@ -962,6 +957,11 @@
     "id": "6176",
     "name": "Seiwald",
     "marktwert": 1633600
+   },
+   {
+    "id": "2302",
+    "name": "Jeong",
+    "marktwert": 1145989
    }
   ],
   "3250420": [
