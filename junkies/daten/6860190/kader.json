@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-05T01:12:33Z",
+ "abgerufen": "2026-12-05T14:52:40Z",
  "kader": {
   "418331": [
    {
@@ -329,6 +329,11 @@
     "id": "7723",
     "name": "Querfeld",
     "marktwert": 7917402
+   },
+   {
+    "id": "10122",
+    "name": "Gruber",
+    "marktwert": 8926985
    }
   ],
   "1450470": [
@@ -401,6 +406,11 @@
     "id": "14917",
     "name": "Van den Bosch",
     "marktwert": 3903365
+   },
+   {
+    "id": "13888",
+    "name": "Doué",
+    "marktwert": 4772475
    }
   ],
   "1502756": [
@@ -897,11 +907,6 @@
     "id": "2084",
     "name": "Lienhart",
     "marktwert": 22375264
-   },
-   {
-    "id": "4335",
-    "name": "Scherhant",
-    "marktwert": 24571329
    },
    {
     "id": "2928",

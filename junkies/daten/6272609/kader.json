@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-05T01:07:10Z",
+ "abgerufen": "2026-12-05T14:48:06Z",
  "kader": {
   "338218": [
    {
@@ -401,6 +401,11 @@
     "id": "10120",
     "name": "Røssing-Lelesiit",
     "marktwert": 3324025
+   },
+   {
+    "id": "2214",
+    "name": "Karazor",
+    "marktwert": 4828453
    }
   ],
   "1622434": [
@@ -835,6 +840,11 @@
     "id": "10112",
     "name": "Jaquez",
     "marktwert": 4508287
+   },
+   {
+    "id": "2201",
+    "name": "Maina",
+    "marktwert": 8551108
    }
   ],
   "2646552": [

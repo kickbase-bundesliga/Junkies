@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-05T01:04:50Z",
+ "abgerufen": "2026-12-05T14:46:08Z",
  "kader": {
   "202239": [
    {
@@ -637,14 +637,14 @@
     "id": "577",
     "name": "Batz",
     "marktwert": 7795188
+   },
+   {
+    "id": "15283",
+    "name": "Adeline",
+    "marktwert": 4430167
    }
   ],
   "2240874": [
-   {
-    "id": "12158",
-    "name": "Vozar",
-    "marktwert": 500000
-   },
    {
     "id": "8166",
     "name": "Chuki",
@@ -704,6 +704,11 @@
     "id": "7269",
     "name": "Tella",
     "marktwert": 7815392
+   },
+   {
+    "id": "4318",
+    "name": "Oermann",
+    "marktwert": 500000
    }
   ],
   "2252575": [
@@ -748,11 +753,6 @@
     "marktwert": 4299980
    },
    {
-    "id": "4335",
-    "name": "Scherhant",
-    "marktwert": 24571329
-   },
-   {
     "id": "6199",
     "name": "Machino",
     "marktwert": 6093496
@@ -766,6 +766,11 @@
     "id": "6319",
     "name": "Honorat",
     "marktwert": 6961532
+   },
+   {
+    "id": "11756",
+    "name": "Culbreath",
+    "marktwert": 2503835
    }
   ],
   "2543617": [
@@ -845,9 +850,9 @@
     "marktwert": 11863729
    },
    {
-    "id": "15502",
-    "name": "Binder",
-    "marktwert": 4952103
+    "id": "8235",
+    "name": "Gantenbein",
+    "marktwert": 785638
    }
   ],
   "2555651": [
@@ -910,6 +915,11 @@
     "id": "8274",
     "name": "El Mala",
     "marktwert": 22084845
+   },
+   {
+    "id": "2897",
+    "name": "Reitz",
+    "marktwert": 9760401
    }
   ],
   "3275140": [
@@ -967,11 +977,6 @@
     "id": "11570",
     "name": "Sebulonsen",
     "marktwert": 5593351
-   },
-   {
-    "id": "8355",
-    "name": "Banks",
-    "marktwert": 5055413
    },
    {
     "id": "15472",
