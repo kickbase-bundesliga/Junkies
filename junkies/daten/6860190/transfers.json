@@ -762,6 +762,20 @@
    "art": 1,
    "preis": 16112222,
    "zeit": "2026-12-03T17:01:43Z"
+  },
+  {
+   "spieler_id": "859",
+   "spieler": "Gyamerah",
+   "art": 1,
+   "preis": 6000000,
+   "zeit": "2026-12-04T18:55:40Z"
+  },
+  {
+   "spieler_id": "7325",
+   "spieler": "Baum",
+   "art": 2,
+   "preis": 7217876,
+   "zeit": "2026-12-04T13:48:12Z"
   }
  ],
  "699062": [
@@ -7805,6 +7819,20 @@
    "art": 1,
    "preis": 9123455,
    "zeit": "2026-11-30T04:39:58Z"
+  },
+  {
+   "spieler_id": "7242",
+   "spieler": "Gosens",
+   "art": 2,
+   "preis": 4623493,
+   "zeit": "2026-12-04T23:20:13Z"
+  },
+  {
+   "spieler_id": "859",
+   "spieler": "Gyamerah",
+   "art": 2,
+   "preis": 6000000,
+   "zeit": "2026-12-04T18:55:40Z"
   }
  ],
  "1450470": [
@@ -10901,6 +10929,34 @@
    "art": 2,
    "preis": 2034494,
    "zeit": "2026-12-04T01:16:12Z"
+  },
+  {
+   "spieler_id": "2498",
+   "spieler": "Baack",
+   "art": 2,
+   "preis": 4005437,
+   "zeit": "2026-12-05T00:24:46Z"
+  },
+  {
+   "spieler_id": "14917",
+   "spieler": "Van den Bosch",
+   "art": 1,
+   "preis": 10265588,
+   "zeit": "2026-12-04T18:21:30Z"
+  },
+  {
+   "spieler_id": "2887",
+   "spieler": "Dōan",
+   "art": 2,
+   "preis": 13152886,
+   "zeit": "2026-12-04T14:05:50Z"
+  },
+  {
+   "spieler_id": "11967",
+   "spieler": "Vieira",
+   "art": 1,
+   "preis": 14615557,
+   "zeit": "2026-12-04T06:35:42Z"
   }
  ],
  "1502756": [
@@ -14059,6 +14115,20 @@
    "art": 1,
    "preis": 4854636,
    "zeit": "2026-12-03T16:23:45Z"
+  },
+  {
+   "spieler_id": "2702",
+   "spieler": "Martel",
+   "art": 1,
+   "preis": 4855665,
+   "zeit": "2026-12-04T16:46:31Z"
+  },
+  {
+   "spieler_id": "14241",
+   "spieler": "Medina",
+   "art": 2,
+   "preis": 16009663,
+   "zeit": "2026-12-04T16:15:47Z"
   }
  ],
  "1688417": [
@@ -18872,6 +18942,34 @@
    "art": 2,
    "preis": 1902087,
    "zeit": "2026-12-02T21:10:37Z"
+  },
+  {
+   "spieler_id": "7781",
+   "spieler": "Sauer",
+   "art": 2,
+   "preis": 3163880,
+   "zeit": "2026-12-04T23:26:58Z"
+  },
+  {
+   "spieler_id": "7283",
+   "spieler": "Brackelmann",
+   "art": 1,
+   "preis": 15565525,
+   "zeit": "2026-12-04T17:49:40Z"
+  },
+  {
+   "spieler_id": "1728",
+   "spieler": "Nyland",
+   "art": 2,
+   "preis": 500000,
+   "zeit": "2026-12-04T09:25:15Z"
+  },
+  {
+   "spieler_id": "383",
+   "spieler": "Ulreich",
+   "art": 1,
+   "preis": 5360500,
+   "zeit": "2026-12-04T09:22:43Z"
   }
  ],
  "1881506": [

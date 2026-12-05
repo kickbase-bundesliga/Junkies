@@ -1161,6 +1161,20 @@
    "art": 1,
    "preis": 500000,
    "zeit": "2026-12-01T14:54:05Z"
+  },
+  {
+   "spieler_id": "7723",
+   "spieler": "Querfeld",
+   "art": 1,
+   "preis": 11789898,
+   "zeit": "2026-12-04T09:01:31Z"
+  },
+  {
+   "spieler_id": "15313",
+   "spieler": "Erevbenagie",
+   "art": 2,
+   "preis": 2978172,
+   "zeit": "2026-12-04T07:11:03Z"
   }
  ],
  "699062": [
@@ -2045,6 +2059,13 @@
    "art": 2,
    "preis": 10263566,
    "zeit": "2026-12-01T14:35:34Z"
+  },
+  {
+   "spieler_id": "2199",
+   "spieler": "Vagnoman",
+   "art": 1,
+   "preis": 11455555,
+   "zeit": "2026-12-04T08:04:30Z"
   }
  ],
  "1027810": [
@@ -6653,6 +6674,41 @@
    "art": 2,
    "preis": 18583399,
    "zeit": "2026-12-02T21:57:35Z"
+  },
+  {
+   "spieler_id": "2065",
+   "spieler": "Uduokhai",
+   "art": 2,
+   "preis": 3064798,
+   "zeit": "2026-12-04T19:44:03Z"
+  },
+  {
+   "spieler_id": "2065",
+   "spieler": "Uduokhai",
+   "art": 1,
+   "preis": 3180531,
+   "zeit": "2026-12-04T19:36:33Z"
+  },
+  {
+   "spieler_id": "10120",
+   "spieler": "Røssing-Lelesiit",
+   "art": 1,
+   "preis": 3328586,
+   "zeit": "2026-12-04T12:52:10Z"
+  },
+  {
+   "spieler_id": "859",
+   "spieler": "Gyamerah",
+   "art": 2,
+   "preis": 4999000,
+   "zeit": "2026-12-04T11:58:28Z"
+  },
+  {
+   "spieler_id": "1012",
+   "spieler": "Džeko",
+   "art": 2,
+   "preis": 3168074,
+   "zeit": "2026-12-04T08:18:11Z"
   }
  ],
  "1212731": [
@@ -13861,6 +13917,13 @@
    "art": 1,
    "preis": 9869769,
    "zeit": "2026-11-29T05:23:31Z"
+  },
+  {
+   "spieler_id": "14241",
+   "spieler": "Medina",
+   "art": 2,
+   "preis": 15554186,
+   "zeit": "2026-12-04T22:02:56Z"
   }
  ],
  "2240874": [
@@ -19129,6 +19192,13 @@
    "art": 2,
    "preis": 3145705,
    "zeit": "2026-12-02T21:57:52Z"
+  },
+  {
+   "spieler_id": "2015",
+   "spieler": "Obermair",
+   "art": 2,
+   "preis": 11629534,
+   "zeit": "2026-12-05T00:33:36Z"
   }
  ],
  "2543617": [
@@ -21443,6 +21513,20 @@
    "art": 1,
    "preis": 7000888,
    "zeit": "2026-12-01T12:52:21Z"
+  },
+  {
+   "spieler_id": "6174",
+   "spieler": "Arthur",
+   "art": 2,
+   "preis": 13093905,
+   "zeit": "2026-12-04T18:15:34Z"
+  },
+  {
+   "spieler_id": "10024",
+   "spieler": "Schmied",
+   "art": 2,
+   "preis": 5263244,
+   "zeit": "2026-12-04T14:36:38Z"
   }
  ],
  "3275140": [
@@ -23274,6 +23358,20 @@
    "art": 2,
    "preis": 4136651,
    "zeit": "2026-11-30T21:08:59Z"
+  },
+  {
+   "spieler_id": "2765",
+   "spieler": "Thielmann",
+   "art": 1,
+   "preis": 500900,
+   "zeit": "2026-12-04T16:01:00Z"
+  },
+  {
+   "spieler_id": "859",
+   "spieler": "Gyamerah",
+   "art": 1,
+   "preis": 4999000,
+   "zeit": "2026-12-04T11:58:28Z"
   }
  ]
 }

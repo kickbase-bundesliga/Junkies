@@ -811,6 +811,20 @@
    "art": 1,
    "preis": 13666666,
    "zeit": "2026-12-03T09:21:01Z"
+  },
+  {
+   "spieler_id": "11875",
+   "spieler": "van den Berg",
+   "art": 1,
+   "preis": 1444444,
+   "zeit": "2026-12-04T20:04:05Z"
+  },
+  {
+   "spieler_id": "1553",
+   "spieler": "Haberer",
+   "art": 1,
+   "preis": 7779999,
+   "zeit": "2026-12-04T07:16:34Z"
   }
  ],
  "478689": [
@@ -1863,6 +1877,13 @@
    "art": 2,
    "preis": 9986183,
    "zeit": "2026-12-03T06:09:09Z"
+  },
+  {
+   "spieler_id": "3158",
+   "spieler": "Asllani",
+   "art": 2,
+   "preis": 20000000,
+   "zeit": "2026-12-04T18:30:38Z"
   }
  ],
  "730586": [
@@ -3925,6 +3946,27 @@
    "art": 1,
    "preis": 6500009,
    "zeit": "2026-12-02T04:43:12Z"
+  },
+  {
+   "spieler_id": "3072",
+   "spieler": "Urbig",
+   "art": 2,
+   "preis": 11784144,
+   "zeit": "2026-12-04T18:51:34Z"
+  },
+  {
+   "spieler_id": "15376",
+   "spieler": "Estève",
+   "art": 2,
+   "preis": 6598200,
+   "zeit": "2026-12-04T18:51:20Z"
+  },
+  {
+   "spieler_id": "1873",
+   "spieler": "Kobel",
+   "art": 1,
+   "preis": 20460581,
+   "zeit": "2026-12-04T18:48:56Z"
   }
  ],
  "1408411": [
@@ -6785,6 +6827,34 @@
    "art": 2,
    "preis": 3166685,
    "zeit": "2026-12-04T01:08:50Z"
+  },
+  {
+   "spieler_id": "2646",
+   "spieler": "Becker",
+   "art": 2,
+   "preis": 17143536,
+   "zeit": "2026-12-04T19:19:14Z"
+  },
+  {
+   "spieler_id": "8355",
+   "spieler": "Banks",
+   "art": 2,
+   "preis": 5301521,
+   "zeit": "2026-12-04T19:04:33Z"
+  },
+  {
+   "spieler_id": "15376",
+   "spieler": "Estève",
+   "art": 1,
+   "preis": 6598200,
+   "zeit": "2026-12-04T18:51:20Z"
+  },
+  {
+   "spieler_id": "1873",
+   "spieler": "Kobel",
+   "art": 2,
+   "preis": 20460581,
+   "zeit": "2026-12-04T18:48:56Z"
   }
  ],
  "1622434": [
@@ -9593,6 +9663,13 @@
    "art": 2,
    "preis": 500000,
    "zeit": "2026-11-25T23:14:58Z"
+  },
+  {
+   "spieler_id": "12317",
+   "spieler": "Adam",
+   "art": 1,
+   "preis": 500000,
+   "zeit": "2026-12-04T06:36:42Z"
   }
  ],
  "2587934": [
@@ -10526,6 +10603,20 @@
    "art": 2,
    "preis": 24783778,
    "zeit": "2026-12-02T15:35:36Z"
+  },
+  {
+   "spieler_id": "1223",
+   "spieler": "Friedrich",
+   "art": 2,
+   "preis": 4170405,
+   "zeit": "2026-12-04T16:38:45Z"
+  },
+  {
+   "spieler_id": "3279",
+   "spieler": "Vušković",
+   "art": 1,
+   "preis": 11599999,
+   "zeit": "2026-12-04T16:38:25Z"
   }
  ],
  "2589813": [
@@ -11074,6 +11165,20 @@
    "art": 2,
    "preis": 6028212,
    "zeit": "2026-11-27T14:36:22Z"
+  },
+  {
+   "spieler_id": "14908",
+   "spieler": "Abraha",
+   "art": 1,
+   "preis": 3000000,
+   "zeit": "2026-12-04T18:35:04Z"
+  },
+  {
+   "spieler_id": "14241",
+   "spieler": "Medina",
+   "art": 2,
+   "preis": 16009663,
+   "zeit": "2026-12-04T11:31:18Z"
   }
  ],
  "2598323": [
@@ -12707,6 +12812,13 @@
    "art": 1,
    "preis": 10111111,
    "zeit": "2026-12-03T20:10:52Z"
+  },
+  {
+   "spieler_id": "3187",
+   "spieler": "Schäfer",
+   "art": 2,
+   "preis": 6196297,
+   "zeit": "2026-12-04T23:08:28Z"
   }
  ],
  "2646552": [
@@ -14207,6 +14319,41 @@
    "art": 1,
    "preis": 1203340,
    "zeit": "2026-12-04T03:15:52Z"
+  },
+  {
+   "spieler_id": "15478",
+   "spieler": "Nadir",
+   "art": 2,
+   "preis": 500000,
+   "zeit": "2026-12-04T18:42:57Z"
+  },
+  {
+   "spieler_id": "6111",
+   "spieler": "Hollerbach",
+   "art": 2,
+   "preis": 3160340,
+   "zeit": "2026-12-04T18:41:36Z"
+  },
+  {
+   "spieler_id": "14908",
+   "spieler": "Abraha",
+   "art": 2,
+   "preis": 3000000,
+   "zeit": "2026-12-04T18:35:04Z"
+  },
+  {
+   "spieler_id": "3158",
+   "spieler": "Asllani",
+   "art": 1,
+   "preis": 20000000,
+   "zeit": "2026-12-04T18:30:38Z"
+  },
+  {
+   "spieler_id": "6111",
+   "spieler": "Hollerbach",
+   "art": 1,
+   "preis": 3200001,
+   "zeit": "2026-12-04T15:04:57Z"
   }
  ],
  "2729462": [
