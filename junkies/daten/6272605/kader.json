@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-06T00:14:35Z",
+ "abgerufen": "2026-12-06T14:44:48Z",
  "kader": {
   "202239": [
    {
@@ -71,6 +71,11 @@
     "id": "7723",
     "name": "Querfeld",
     "marktwert": 8139909
+   },
+   {
+    "id": "118",
+    "name": "Grifo",
+    "marktwert": 2745209
    }
   ],
   "699062": [
@@ -746,6 +751,11 @@
     "id": "2068",
     "name": "Zagadou",
     "marktwert": 1524240
+   },
+   {
+    "id": "1745",
+    "name": "Condé",
+    "marktwert": 500000
    }
   ],
   "2543617": [
@@ -895,6 +905,11 @@
     "id": "2897",
     "name": "Reitz",
     "marktwert": 9927834
+   },
+   {
+    "id": "6160",
+    "name": "Kristof",
+    "marktwert": 9637724
    }
   ],
   "3275140": [

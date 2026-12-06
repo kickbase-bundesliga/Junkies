@@ -6876,6 +6876,27 @@
    "art": 1,
    "preis": 4828456,
    "zeit": "2026-12-05T06:13:49Z"
+  },
+  {
+   "spieler_id": "7721",
+   "spieler": "Grüll",
+   "art": 1,
+   "preis": 20500887,
+   "zeit": "2026-12-06T06:30:01Z"
+  },
+  {
+   "spieler_id": "13442",
+   "spieler": "Bolin",
+   "art": 1,
+   "preis": 3140133,
+   "zeit": "2026-12-06T02:54:51Z"
+  },
+  {
+   "spieler_id": "2749",
+   "spieler": "Tigges",
+   "art": 2,
+   "preis": 4024383,
+   "zeit": "2026-12-06T00:43:38Z"
   }
  ],
  "1622434": [

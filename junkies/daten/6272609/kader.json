@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-06T00:16:56Z",
+ "abgerufen": "2026-12-06T14:46:55Z",
  "kader": {
   "338218": [
    {
@@ -403,11 +403,6 @@
     "marktwert": 18927896
    },
    {
-    "id": "2749",
-    "name": "Tigges",
-    "marktwert": 4024383
-   },
-   {
     "id": "10120",
     "name": "Røssing-Lelesiit",
     "marktwert": 3444266
@@ -416,6 +411,16 @@
     "id": "2214",
     "name": "Karazor",
     "marktwert": 4733340
+   },
+   {
+    "id": "13442",
+    "name": "Bolin",
+    "marktwert": 3136079
+   },
+   {
+    "id": "7721",
+    "name": "Grüll",
+    "marktwert": 19347852
    }
   ],
   "1622434": [

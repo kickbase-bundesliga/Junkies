@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-06T00:19:35Z",
+ "abgerufen": "2026-12-06T14:49:20Z",
  "kader": {
   "769136": [
    {
@@ -329,6 +329,11 @@
     "id": "3453",
     "name": "Köhn",
     "marktwert": 3531025
+   },
+   {
+    "id": "3193",
+    "name": "Tiago Tomás",
+    "marktwert": 3276128
    }
   ],
   "1576400": [
@@ -381,11 +386,6 @@
     "id": "1920",
     "name": "Guirassy",
     "marktwert": 34786494
-   },
-   {
-    "id": "7684",
-    "name": "Aebischer",
-    "marktwert": 5833636
    },
    {
     "id": "49",
@@ -515,11 +515,6 @@
     "id": "14300",
     "name": "Okon-Engstler",
     "marktwert": 5530536
-   },
-   {
-    "id": "7239",
-    "name": "Finkgräfe",
-    "marktwert": 2975276
    },
    {
     "id": "1809",
@@ -669,6 +664,11 @@
     "id": "14425",
     "name": "Møller Wolfe",
     "marktwert": 6417741
+   },
+   {
+    "id": "11513",
+    "name": "Kofane",
+    "marktwert": 5279071
    }
   ],
   "2171487": [
@@ -917,6 +917,11 @@
     "id": "2302",
     "name": "Jeong",
     "marktwert": 869900
+   },
+   {
+    "id": "2498",
+    "name": "Baack",
+    "marktwert": 4162594
    }
   ],
   "3250420": [
@@ -934,11 +939,6 @@
     "id": "11006",
     "name": "Suzuki",
     "marktwert": 21450068
-   },
-   {
-    "id": "2144",
-    "name": "Koch",
-    "marktwert": 25035157
    },
    {
     "id": "1996",
@@ -984,6 +984,11 @@
     "id": "3279",
     "name": "Vušković",
     "marktwert": 7764814
+   },
+   {
+    "id": "2783",
+    "name": "Tapsoba",
+    "marktwert": 25659168
    }
   ]
  }
