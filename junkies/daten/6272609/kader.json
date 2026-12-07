@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-07T02:06:26Z",
+ "abgerufen": "2026-12-07T17:40:57Z",
  "kader": {
   "338218": [
    {
@@ -66,6 +66,11 @@
     "id": "8292",
     "name": "Castañeda",
     "marktwert": 15747093
+   },
+   {
+    "id": "6183",
+    "name": "Futkeu",
+    "marktwert": 2831127
    }
   ],
   "478689": [
@@ -554,11 +559,6 @@
     "marktwert": 23146294
    },
    {
-    "id": "3176",
-    "name": "Ibrahimović",
-    "marktwert": 7708867
-   },
-   {
     "id": "11008",
     "name": "Banzuzi",
     "marktwert": 15829910
@@ -592,11 +592,6 @@
     "id": "3193",
     "name": "Tiago Tomás",
     "marktwert": 3187772
-   },
-   {
-    "id": "2199",
-    "name": "Vagnoman",
-    "marktwert": 10390997
    },
    {
     "id": "2694",

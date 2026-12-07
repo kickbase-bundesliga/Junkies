@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-07T02:09:07Z",
+ "abgerufen": "2026-12-07T17:43:35Z",
  "kader": {
   "769136": [
    {
@@ -76,6 +76,11 @@
     "id": "10916",
     "name": "Ayhan",
     "marktwert": 2707484
+   },
+   {
+    "id": "2301",
+    "name": "Batista Meier",
+    "marktwert": 500000
    }
   ],
   "915846": [
@@ -195,6 +200,11 @@
     "id": "12321",
     "name": "Simpson-Pusey",
     "marktwert": 12396844
+   },
+   {
+    "id": "10120",
+    "name": "Røssing-Lelesiit",
+    "marktwert": 3695868
    }
   ],
   "1371179": [
@@ -401,6 +411,11 @@
     "id": "9283",
     "name": "Zeitler",
     "marktwert": 1530460
+   },
+   {
+    "id": "12763",
+    "name": "Latte Lath",
+    "marktwert": 586697
    }
   ],
   "1623645": [

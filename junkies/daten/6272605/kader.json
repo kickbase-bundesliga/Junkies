@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-07T02:04:07Z",
+ "abgerufen": "2026-12-07T17:38:39Z",
  "kader": {
   "202239": [
    {
@@ -58,19 +58,9 @@
     "marktwert": 6803647
    },
    {
-    "id": "1954",
-    "name": "Bernardo",
-    "marktwert": 5846179
-   },
-   {
     "id": "1961",
     "name": "Gnabry",
     "marktwert": 10245035
-   },
-   {
-    "id": "7723",
-    "name": "Querfeld",
-    "marktwert": 8360982
    },
    {
     "id": "118",
@@ -81,6 +71,11 @@
     "id": "11007",
     "name": "Irié",
     "marktwert": 1365468
+   },
+   {
+    "id": "10122",
+    "name": "Gruber",
+    "marktwert": 9615395
    }
   ],
   "699062": [
@@ -694,6 +689,11 @@
     "id": "4318",
     "name": "Oermann",
     "marktwert": 500000
+   },
+   {
+    "id": "9513",
+    "name": "Hein",
+    "marktwert": 15510667
    }
   ],
   "2252575": [
@@ -795,11 +795,6 @@
     "marktwert": 9559447
    },
    {
-    "id": "43",
-    "name": "Weiser",
-    "marktwert": 5944946
-   },
-   {
     "id": "2862",
     "name": "Castrop",
     "marktwert": 5443501
@@ -823,6 +818,11 @@
     "id": "8235",
     "name": "Gantenbein",
     "marktwert": 1308941
+   },
+   {
+    "id": "7224",
+    "name": "Castello Jr.",
+    "marktwert": 20098432
    }
   ],
   "2555651": [

@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-07T02:11:55Z",
+ "abgerufen": "2026-12-07T17:46:22Z",
  "kader": {
   "418331": [
    {
@@ -185,6 +185,11 @@
     "id": "1664",
     "name": "Mittelstädt",
     "marktwert": 33026954
+   },
+   {
+    "id": "10112",
+    "name": "Jaquez",
+    "marktwert": 5252707
    }
   ],
   "1212731": [
@@ -296,11 +301,6 @@
     "marktwert": 6937114
    },
    {
-    "id": "2560",
-    "name": "Sander",
-    "marktwert": 6131963
-   },
-   {
     "id": "2279",
     "name": "Rönnow",
     "marktwert": 11379838
@@ -406,11 +406,6 @@
     "id": "13888",
     "name": "Doué",
     "marktwert": 4866653
-   },
-   {
-    "id": "10916",
-    "name": "Ayhan",
-    "marktwert": 2707484
    }
   ],
   "1502756": [
@@ -664,6 +659,11 @@
     "id": "2702",
     "name": "Martel",
     "marktwert": 2189231
+   },
+   {
+    "id": "11956",
+    "name": "Fernández",
+    "marktwert": 16702295
    }
   ],
   "1688417": [
@@ -780,11 +780,6 @@
     "marktwert": 12383710
    },
    {
-    "id": "2015",
-    "name": "Obermair",
-    "marktwert": 11253146
-   },
-   {
     "id": "7963",
     "name": "Quansah",
     "marktwert": 22384152
@@ -872,14 +867,19 @@
     "marktwert": 8181034
    },
    {
-    "id": "7498",
-    "name": "Boey",
-    "marktwert": 6275983
-   },
-   {
     "id": "14300",
     "name": "Okon-Engstler",
     "marktwert": 5796699
+   },
+   {
+    "id": "2687",
+    "name": "Nkunku",
+    "marktwert": 30021562
+   },
+   {
+    "id": "3120",
+    "name": "Bischof",
+    "marktwert": 23146294
    }
   ],
   "2171487": [
@@ -1019,11 +1019,6 @@
     "id": "7269",
     "name": "Tella",
     "marktwert": 8015030
-   },
-   {
-    "id": "15502",
-    "name": "Binder",
-    "marktwert": 5348948
    },
    {
     "id": "11007",
