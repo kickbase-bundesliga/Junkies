@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-07T00:29:54Z",
+ "abgerufen": "2026-12-07T02:11:55Z",
  "kader": {
   "418331": [
    {
@@ -813,6 +813,11 @@
     "id": "12294",
     "name": "Amaimouni",
     "marktwert": 1362605
+   },
+   {
+    "id": "3218",
+    "name": "Backhaus",
+    "marktwert": 10783521
    }
   ],
   "1881506": [
