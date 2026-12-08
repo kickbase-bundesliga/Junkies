@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-08T07:26:48Z",
+ "abgerufen": "2026-12-08T17:25:45Z",
  "kader": {
   "418331": [
    {
@@ -123,6 +123,16 @@
     "id": "3081",
     "name": "Vidović",
     "marktwert": 4814396
+   },
+   {
+    "id": "15472",
+    "name": "Daka",
+    "marktwert": 5077737
+   },
+   {
+    "id": "6081",
+    "name": "Uzun",
+    "marktwert": 22169985
    }
   ],
   "841764": [
@@ -217,11 +227,6 @@
     "id": "1991",
     "name": "Upamecano",
     "marktwert": 34448028
-   },
-   {
-    "id": "15283",
-    "name": "Adeline",
-    "marktwert": 5127904
    },
    {
     "id": "11886",

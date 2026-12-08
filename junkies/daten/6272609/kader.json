@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-08T07:20:41Z",
+ "abgerufen": "2026-12-08T17:19:27Z",
  "kader": {
   "338218": [
    {
@@ -406,6 +406,11 @@
     "id": "2855",
     "name": "Ache",
     "marktwert": 4406431
+   },
+   {
+    "id": "7242",
+    "name": "Gosens",
+    "marktwert": 4484892
    }
   ],
   "1622434": [
@@ -587,6 +592,11 @@
     "id": "7283",
     "name": "Brackelmann",
     "marktwert": 9847127
+   },
+   {
+    "id": "13888",
+    "name": "Doué",
+    "marktwert": 5020165
    }
   ],
   "1997392": [
@@ -892,11 +902,6 @@
     "id": "3158",
     "name": "Asllani",
     "marktwert": 17344415
-   },
-   {
-    "id": "7684",
-    "name": "Aebischer",
-    "marktwert": 4806722
    },
    {
     "id": "2279",

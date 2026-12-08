@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-08T07:23:39Z",
+ "abgerufen": "2026-12-08T17:22:30Z",
  "kader": {
   "769136": [
    {
@@ -339,6 +339,11 @@
     "id": "3193",
     "name": "Tiago Tomás",
     "marktwert": 3110943
+   },
+   {
+    "id": "1728",
+    "name": "Nyland",
+    "marktwert": 502831
    }
   ],
   "1576400": [
@@ -428,11 +433,6 @@
     "id": "7320",
     "name": "Scheller",
     "marktwert": 10929683
-   },
-   {
-    "id": "3284",
-    "name": "Rohr",
-    "marktwert": 15254916
    },
    {
     "id": "2939",
