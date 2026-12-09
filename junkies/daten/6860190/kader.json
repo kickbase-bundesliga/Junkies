@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-09T03:58:48Z",
+ "abgerufen": "2026-12-09T19:39:17Z",
  "kader": {
   "418331": [
    {
@@ -426,11 +426,6 @@
     "id": "3102",
     "name": "Rothe",
     "marktwert": 3438644
-   },
-   {
-    "id": "3318",
-    "name": "Königsdörffer",
-    "marktwert": 4536038
    }
   ],
   "1502756": [
@@ -545,6 +540,11 @@
     "id": "6319",
     "name": "Honorat",
     "marktwert": 7974759
+   },
+   {
+    "id": "10114",
+    "name": "Chukwuemeka",
+    "marktwert": 6025428
    }
   ],
   "1622434": [
@@ -746,11 +746,6 @@
     "id": "9513",
     "name": "Hein",
     "marktwert": 15581875
-   },
-   {
-    "id": "15376",
-    "name": "Estève",
-    "marktwert": 7239977
    },
    {
     "id": "3089",
@@ -1081,11 +1076,6 @@
     "id": "2854",
     "name": "Demirović",
     "marktwert": 18429617
-   },
-   {
-    "id": "11752",
-    "name": "Omari",
-    "marktwert": 6624215
    },
    {
     "id": "8227",

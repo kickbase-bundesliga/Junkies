@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-09T03:55:41Z",
+ "abgerufen": "2026-12-09T19:36:05Z",
  "kader": {
   "769136": [
    {
@@ -76,6 +76,11 @@
     "id": "2746",
     "name": "Schick",
     "marktwert": 35075896
+   },
+   {
+    "id": "11007",
+    "name": "Irié",
+    "marktwert": 1776604
    }
   ],
   "915846": [
@@ -202,11 +207,6 @@
     "marktwert": 12628524
    },
    {
-    "id": "10120",
-    "name": "Røssing-Lelesiit",
-    "marktwert": 4411624
-   },
-   {
     "id": "118",
     "name": "Grifo",
     "marktwert": 3846875
@@ -282,6 +282,11 @@
     "id": "1553",
     "name": "Haberer",
     "marktwert": 6634436
+   },
+   {
+    "id": "1590",
+    "name": "Zentner",
+    "marktwert": 10921122
    }
   ],
   "1406025": [
@@ -344,6 +349,11 @@
     "id": "1728",
     "name": "Nyland",
     "marktwert": 546110
+   },
+   {
+    "id": "7676",
+    "name": "Rieder",
+    "marktwert": 26059263
    }
   ],
   "1576400": [
@@ -545,6 +555,11 @@
     "id": "11748",
     "name": "Mohya",
     "marktwert": 11494633
+   },
+   {
+    "id": "11956",
+    "name": "Fernández",
+    "marktwert": 17202924
    }
   ],
   "1688417": [
@@ -597,6 +612,11 @@
     "id": "2977",
     "name": "Noll",
     "marktwert": 16949662
+   },
+   {
+    "id": "2702",
+    "name": "Martel",
+    "marktwert": 2884018
    }
   ],
   "1923586": [

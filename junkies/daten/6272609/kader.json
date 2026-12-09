@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-09T03:52:47Z",
+ "abgerufen": "2026-12-09T19:33:09Z",
  "kader": {
   "338218": [
    {
@@ -21,11 +21,6 @@
     "id": "7676",
     "name": "Rieder",
     "marktwert": 26059263
-   },
-   {
-    "id": "11752",
-    "name": "Omari",
-    "marktwert": 6624215
    },
    {
     "id": "2661",
@@ -118,11 +113,6 @@
     "id": "1689",
     "name": "Henrichs",
     "marktwert": 7713096
-   },
-   {
-    "id": "1961",
-    "name": "Gnabry",
-    "marktwert": 10621131
    },
    {
     "id": "7723",
@@ -396,6 +386,11 @@
     "id": "7242",
     "name": "Gosens",
     "marktwert": 4425739
+   },
+   {
+    "id": "2863",
+    "name": "Knauff",
+    "marktwert": 8632890
    }
   ],
   "1622434": [
@@ -582,6 +577,11 @@
     "id": "13888",
     "name": "Doué",
     "marktwert": 5190383
+   },
+   {
+    "id": "12294",
+    "name": "Amaimouni",
+    "marktwert": 1973577
    }
   ],
   "1997392": [
@@ -830,6 +830,16 @@
     "id": "10916",
     "name": "Ayhan",
     "marktwert": 2812232
+   },
+   {
+    "id": "7224",
+    "name": "Castello Jr.",
+    "marktwert": 20188110
+   },
+   {
+    "id": "1590",
+    "name": "Zentner",
+    "marktwert": 10921122
    }
   ],
   "2646552": [

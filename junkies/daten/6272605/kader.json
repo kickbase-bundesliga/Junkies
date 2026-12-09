@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-09T03:50:15Z",
+ "abgerufen": "2026-12-09T19:30:36Z",
  "kader": {
   "202239": [
    {
@@ -128,6 +128,11 @@
     "id": "11170",
     "name": "Müller",
     "marktwert": 1825318
+   },
+   {
+    "id": "7325",
+    "name": "Baum",
+    "marktwert": 7978558
    }
   ],
   "1027810": [
@@ -349,6 +354,16 @@
     "id": "11162",
     "name": "Avdullahu",
     "marktwert": 12491855
+   },
+   {
+    "id": "1257",
+    "name": "Kübler",
+    "marktwert": 882425
+   },
+   {
+    "id": "1728",
+    "name": "Nyland",
+    "marktwert": 546110
    }
   ],
   "1567969": [
@@ -537,11 +552,6 @@
     "marktwert": 16007033
    },
    {
-    "id": "11752",
-    "name": "Omari",
-    "marktwert": 6624215
-   },
-   {
     "id": "9754",
     "name": "Bah",
     "marktwert": 10623781
@@ -565,6 +575,16 @@
     "id": "8222",
     "name": "Sylla",
     "marktwert": 2527174
+   },
+   {
+    "id": "11949",
+    "name": "Nandja",
+    "marktwert": 1779793
+   },
+   {
+    "id": "10916",
+    "name": "Ayhan",
+    "marktwert": 2812232
    }
   ],
   "1981519": [
@@ -713,11 +733,6 @@
     "marktwert": 20434124
    },
    {
-    "id": "6085",
-    "name": "Seimen",
-    "marktwert": 13752096
-   },
-   {
     "id": "15199",
     "name": "Moreira",
     "marktwert": 19515575
@@ -756,6 +771,11 @@
     "id": "3279",
     "name": "Vušković",
     "marktwert": 9002887
+   },
+   {
+    "id": "1873",
+    "name": "Kobel",
+    "marktwert": 20928800
    }
   ],
   "2543617": [
@@ -833,6 +853,11 @@
     "id": "7224",
     "name": "Castello Jr.",
     "marktwert": 20188110
+   },
+   {
+    "id": "1964",
+    "name": "Götze",
+    "marktwert": 1921645
    }
   ],
   "2555651": [
@@ -880,11 +905,6 @@
     "id": "9600",
     "name": "Schlager",
     "marktwert": 500000
-   },
-   {
-    "id": "15376",
-    "name": "Estève",
-    "marktwert": 7239977
    },
    {
     "id": "9683",
