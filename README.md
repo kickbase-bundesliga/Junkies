@@ -14,7 +14,7 @@ Tabellen, Abgabelisten, Knock Out, Playoffs und Pokal der Junkies-Community.
 - `start.bat` = Daten sammeln + Webseite bauen (nur fuer Tests; danach nicht die Daten committen, sondern verwerfen).
 
 ## Einstellungen (`config/junkies.json`)
-- `ko.ausgeschieden`: Rauswuerfe der Knock Out Liga eintragen (Manager, nach_st, grund rauswurf/freiwillig).
+- `ko.ausgeschieden`: Knock Out Liga – der Letzte nach jedem abgeschlossenen Rauswurf-Spieltag (`ko.rauswurf_nach`) scheidet automatisch aus. Eintragen nur noch fuer Sonderfaelle (Manager, nach_st, grund `freiwillig`, oder `rauswurf` um die Automatik fuer diesen Spieltag zu ersetzen).
 - `korrekturen_gesamt`: Gesamtpunkte manuell setzen, wenn Kickbase sie verloren hat.
 - `fristen_manuell`, `zusatzstrafen`: Sonderfaelle bei den Abgaben.
 - `pokal.inaktiv`: zusaetzlich ausgeschlossene Pokalteilnehmer (3 Nullrunden erkennt die Seite selbst).

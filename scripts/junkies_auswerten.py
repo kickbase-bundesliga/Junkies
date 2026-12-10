@@ -323,19 +323,23 @@ def abgabeliste(liga, st, sts, plan, cfg, jetzt, fmt):
 def knockout(liga, sts, cfg):
     ko = cfg["ko"]
     korr = cfg.get("korrekturen_gesamt", {}).get(liga["id"], {})
+    # Eintraege in der Config (z. B. freiwillig ausgestiegen) haben Vorrang. Fuer jeden
+    # abgeschlossenen Rauswurf-Spieltag ohne Eintrag scheidet der Letzte automatisch aus.
     raus = {e["manager"].strip(): e for e in ko.get("ausgeschieden", [])}
+    manuell_st = {e["nach_st"] for e in raus.values() if e.get("grund", "rauswurf") == "rauswurf"}
     tabellen, vorschlaege = {}, []
     for st in sorted(sts):
         ausgeschlossen = {n for n, e in raus.items() if e["nach_st"] < st}
         tabellen[st] = tabelle(sts[st], ausgeschlossen, korr, st)
+        if (st in ko["rauswurf_nach"] and sts[st].get("fertig") and st not in manuell_st
+                and tabellen[st]):
+            letzter = tabellen[st][-1]["name"]
+            if letzter not in raus:
+                raus[letzter] = {"manager": letzter, "nach_st": st, "grund": "rauswurf", "auto": True}
     fertig = [st for st in sorted(sts) if sts[st].get("fertig")]
     akt = fertig[-1] if fertig else 0
-    # Vorschlag: Letzter nach jedem Rauswurf-Spieltag, der noch nicht eingetragen ist
     erledigte = {e["nach_st"] for e in raus.values()}
     freiwillig = sum(1 for e in raus.values() if e.get("grund") == "freiwillig")
-    for st in ko["rauswurf_nach"]:
-        if st in fertig and st not in erledigte and tabellen.get(st):
-            vorschlaege.append({"nach_st": st, "manager": tabellen[st][-1]["name"]})
     naechster = next((s for s in ko["rauswurf_nach"] if s > akt or (s == akt and s not in erledigte)), None)
     aktiv = [z for z in tabellen.get(akt, []) if z["name"] not in raus or raus[z["name"]]["nach_st"] >= akt]
     # Ausgeschiedene mit Punkten zum Zeitpunkt des Ausscheidens
