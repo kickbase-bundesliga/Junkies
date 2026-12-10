@@ -90,6 +90,11 @@
         "manager": "Poeti",
         "nach_st": 9,
         "grund": "rauswurf"
+      },
+      {
+        "manager": "batu_hayat",
+        "nach_st": 11,
+        "grund": "rauswurf"
       }
     ]
   },
