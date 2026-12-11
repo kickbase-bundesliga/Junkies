@@ -3347,6 +3347,20 @@
    "art": 1,
    "preis": 3855555,
    "zeit": "2026-12-08T21:02:17Z"
+  },
+  {
+   "spieler_id": "7282",
+   "spieler": "Deman",
+   "art": 2,
+   "preis": 11587463,
+   "zeit": "2026-12-11T14:24:20Z"
+  },
+  {
+   "spieler_id": "6209",
+   "spieler": "Treu",
+   "art": 1,
+   "preis": 19999999,
+   "zeit": "2026-12-11T14:23:53Z"
   }
  ],
  "841764": [
@@ -11174,6 +11188,34 @@
    "art": 1,
    "preis": 7617334,
    "zeit": "2026-12-09T20:47:27Z"
+  },
+  {
+   "spieler_id": "8274",
+   "spieler": "El Mala",
+   "art": 1,
+   "preis": 26000000,
+   "zeit": "2026-12-11T19:13:32Z"
+  },
+  {
+   "spieler_id": "3176",
+   "spieler": "Ibrahimović",
+   "art": 2,
+   "preis": 6907850,
+   "zeit": "2026-12-11T17:21:00Z"
+  },
+  {
+   "spieler_id": "13442",
+   "spieler": "Bolin",
+   "art": 1,
+   "preis": 2621003,
+   "zeit": "2026-12-11T13:04:12Z"
+  },
+  {
+   "spieler_id": "3124",
+   "spieler": "Wimmer",
+   "art": 2,
+   "preis": 4681620,
+   "zeit": "2026-12-11T13:02:44Z"
   }
  ],
  "1502756": [
@@ -11729,6 +11771,13 @@
    "art": 2,
    "preis": 7840572,
    "zeit": "2026-12-01T14:17:25Z"
+  },
+  {
+   "spieler_id": "737",
+   "spieler": "Waldschmidt",
+   "art": 1,
+   "preis": 855555,
+   "zeit": "2026-12-11T18:44:26Z"
   }
  ],
  "1519494": [
@@ -18044,6 +18093,20 @@
    "art": 1,
    "preis": 4500000,
    "zeit": "2026-12-11T07:36:35Z"
+  },
+  {
+   "spieler_id": "6209",
+   "spieler": "Treu",
+   "art": 2,
+   "preis": 19999999,
+   "zeit": "2026-12-11T14:23:53Z"
+  },
+  {
+   "spieler_id": "9615",
+   "spieler": "Al Dakhil",
+   "art": 2,
+   "preis": 2024783,
+   "zeit": "2026-12-11T12:32:33Z"
   }
  ],
  "1708012": [
@@ -22306,6 +22369,20 @@
    "art": 2,
    "preis": 500000,
    "zeit": "2026-12-05T16:15:03Z"
+  },
+  {
+   "spieler_id": "2765",
+   "spieler": "Thielmann",
+   "art": 1,
+   "preis": 2500000,
+   "zeit": "2026-12-11T19:20:22Z"
+  },
+  {
+   "spieler_id": "17309",
+   "spieler": "Nwaneri",
+   "art": 2,
+   "preis": 5058594,
+   "zeit": "2026-12-11T13:20:30Z"
   }
  ],
  "2669371": [
@@ -23871,6 +23948,34 @@
    "art": 1,
    "preis": 1388888,
    "zeit": "2026-12-10T16:28:17Z"
+  },
+  {
+   "spieler_id": "8252",
+   "spieler": "Krattenmacher",
+   "art": 2,
+   "preis": 6234042,
+   "zeit": "2026-12-11T19:20:38Z"
+  },
+  {
+   "spieler_id": "2765",
+   "spieler": "Thielmann",
+   "art": 2,
+   "preis": 2500000,
+   "zeit": "2026-12-11T19:20:22Z"
+  },
+  {
+   "spieler_id": "8274",
+   "spieler": "El Mala",
+   "art": 2,
+   "preis": 26000000,
+   "zeit": "2026-12-11T19:13:32Z"
+  },
+  {
+   "spieler_id": "1685",
+   "spieler": "Kimmich",
+   "art": 1,
+   "preis": 78877878,
+   "zeit": "2026-12-11T14:07:19Z"
   }
  ],
  "2755846": [
@@ -24909,6 +25014,13 @@
    "art": 1,
    "preis": 500000,
    "zeit": "2026-12-10T00:21:34Z"
+  },
+  {
+   "spieler_id": "8247",
+   "spieler": "Hendriks",
+   "art": 2,
+   "preis": 14287387,
+   "zeit": "2026-12-11T22:13:07Z"
   }
  ]
 }

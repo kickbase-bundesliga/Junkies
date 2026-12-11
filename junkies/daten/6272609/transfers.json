@@ -867,6 +867,13 @@
    "art": 1,
    "preis": 8999999,
    "zeit": "2026-12-10T23:37:07Z"
+  },
+  {
+   "spieler_id": "1553",
+   "spieler": "Haberer",
+   "art": 2,
+   "preis": 6918252,
+   "zeit": "2026-12-11T12:57:08Z"
   }
  ],
  "478689": [
@@ -3293,6 +3300,13 @@
    "art": 1,
    "preis": 15100000,
    "zeit": "2026-12-11T00:37:10Z"
+  },
+  {
+   "spieler_id": "9684",
+   "spieler": "Claude-Maurice",
+   "art": 2,
+   "preis": 15000000,
+   "zeit": "2026-12-11T16:26:01Z"
   }
  ],
  "1165589": [
@@ -4114,6 +4128,48 @@
    "art": 2,
    "preis": 21042251,
    "zeit": "2026-12-10T14:36:00Z"
+  },
+  {
+   "spieler_id": "13448",
+   "spieler": "Aouchiche",
+   "art": 2,
+   "preis": 11577242,
+   "zeit": "2026-12-11T22:08:12Z"
+  },
+  {
+   "spieler_id": "8247",
+   "spieler": "Hendriks",
+   "art": 2,
+   "preis": 14983647,
+   "zeit": "2026-12-11T19:03:12Z"
+  },
+  {
+   "spieler_id": "10916",
+   "spieler": "Ayhan",
+   "art": 1,
+   "preis": 6000000,
+   "zeit": "2026-12-11T18:46:18Z"
+  },
+  {
+   "spieler_id": "6174",
+   "spieler": "Arthur",
+   "art": 1,
+   "preis": 13000000,
+   "zeit": "2026-12-11T16:53:42Z"
+  },
+  {
+   "spieler_id": "13448",
+   "spieler": "Aouchiche",
+   "art": 1,
+   "preis": 15000000,
+   "zeit": "2026-12-11T15:31:50Z"
+  },
+  {
+   "spieler_id": "1590",
+   "spieler": "Zentner",
+   "art": 1,
+   "preis": 14000000,
+   "zeit": "2026-12-11T10:10:48Z"
   }
  ],
  "1408411": [
@@ -7093,6 +7149,20 @@
    "art": 1,
    "preis": 2043155,
    "zeit": "2026-12-11T04:43:36Z"
+  },
+  {
+   "spieler_id": "6174",
+   "spieler": "Arthur",
+   "art": 2,
+   "preis": 13000000,
+   "zeit": "2026-12-11T16:53:42Z"
+  },
+  {
+   "spieler_id": "13448",
+   "spieler": "Aouchiche",
+   "art": 2,
+   "preis": 15000000,
+   "zeit": "2026-12-11T15:31:50Z"
   }
  ],
  "1622434": [
@@ -8105,6 +8175,27 @@
    "art": 1,
    "preis": 21555555,
    "zeit": "2026-11-27T11:42:30Z"
+  },
+  {
+   "spieler_id": "9684",
+   "spieler": "Claude-Maurice",
+   "art": 1,
+   "preis": 15000000,
+   "zeit": "2026-12-11T16:26:01Z"
+  },
+  {
+   "spieler_id": "6168",
+   "spieler": "Fellhauer",
+   "art": 1,
+   "preis": 14900000,
+   "zeit": "2026-12-11T13:48:47Z"
+  },
+  {
+   "spieler_id": "4335",
+   "spieler": "Scherhant",
+   "art": 2,
+   "preis": 20572669,
+   "zeit": "2026-12-11T13:45:05Z"
   }
  ],
  "1703788": [
@@ -9957,6 +10048,13 @@
    "art": 1,
    "preis": 500000,
    "zeit": "2026-12-04T06:36:42Z"
+  },
+  {
+   "spieler_id": "8364",
+   "spieler": "Ogbus",
+   "art": 1,
+   "preis": 700000,
+   "zeit": "2026-12-11T19:09:13Z"
   }
  ],
  "2587934": [
@@ -10918,6 +11016,13 @@
    "art": 1,
    "preis": 21111111,
    "zeit": "2026-12-11T09:20:35Z"
+  },
+  {
+   "spieler_id": "6168",
+   "spieler": "Fellhauer",
+   "art": 2,
+   "preis": 14900000,
+   "zeit": "2026-12-11T13:48:47Z"
   }
  ],
  "2589813": [
@@ -13190,6 +13295,20 @@
    "art": 2,
    "preis": 6106927,
    "zeit": "2026-12-11T01:13:22Z"
+  },
+  {
+   "spieler_id": "10916",
+   "spieler": "Ayhan",
+   "art": 2,
+   "preis": 6000000,
+   "zeit": "2026-12-11T18:46:18Z"
+  },
+  {
+   "spieler_id": "1590",
+   "spieler": "Zentner",
+   "art": 2,
+   "preis": 14000000,
+   "zeit": "2026-12-11T10:10:48Z"
   }
  ],
  "2646552": [
@@ -14760,6 +14879,20 @@
    "art": 1,
    "preis": 35799000,
    "zeit": "2026-12-10T22:31:30Z"
+  },
+  {
+   "spieler_id": "493",
+   "spieler": "Gregoritsch",
+   "art": 2,
+   "preis": 19975925,
+   "zeit": "2026-12-11T15:27:19Z"
+  },
+  {
+   "spieler_id": "7325",
+   "spieler": "Baum",
+   "art": 1,
+   "preis": 15000000,
+   "zeit": "2026-12-11T13:04:07Z"
   }
  ],
  "2729462": [
@@ -16330,6 +16463,13 @@
    "art": 1,
    "preis": 28000000,
    "zeit": "2026-12-10T06:50:16Z"
+  },
+  {
+   "spieler_id": "7325",
+   "spieler": "Baum",
+   "art": 2,
+   "preis": 15000000,
+   "zeit": "2026-12-11T13:04:07Z"
   }
  ]
 }

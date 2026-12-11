@@ -2673,6 +2673,20 @@
    "art": 2,
    "preis": 2338030,
    "zeit": "2026-12-10T22:07:58Z"
+  },
+  {
+   "spieler_id": "11007",
+   "spieler": "Irié",
+   "art": 2,
+   "preis": 2280554,
+   "zeit": "2026-12-11T19:15:07Z"
+  },
+  {
+   "spieler_id": "17282",
+   "spieler": "Moore",
+   "art": 2,
+   "preis": 10257756,
+   "zeit": "2026-12-11T19:15:04Z"
   }
  ],
  "915846": [
@@ -5561,6 +5575,13 @@
    "art": 1,
    "preis": 12963093,
    "zeit": "2026-12-11T08:45:46Z"
+  },
+  {
+   "spieler_id": "11162",
+   "spieler": "Avdullahu",
+   "art": 2,
+   "preis": 12537450,
+   "zeit": "2026-12-11T14:38:12Z"
   }
  ],
  "1371179": [
@@ -7096,6 +7117,20 @@
    "art": 2,
    "preis": 21948365,
    "zeit": "2026-12-10T23:27:16Z"
+  },
+  {
+   "spieler_id": "2015",
+   "spieler": "Obermair",
+   "art": 2,
+   "preis": 9715200,
+   "zeit": "2026-12-11T19:28:13Z"
+  },
+  {
+   "spieler_id": "1590",
+   "spieler": "Zentner",
+   "art": 2,
+   "preis": 11016398,
+   "zeit": "2026-12-11T19:28:10Z"
   }
  ],
  "1406025": [
@@ -9429,6 +9464,34 @@
    "art": 1,
    "preis": 555599,
    "zeit": "2026-12-11T02:26:16Z"
+  },
+  {
+   "spieler_id": "13888",
+   "spieler": "Doué",
+   "art": 2,
+   "preis": 5557045,
+   "zeit": "2026-12-11T19:25:55Z"
+  },
+  {
+   "spieler_id": "2854",
+   "spieler": "Demirović",
+   "art": 2,
+   "preis": 18455283,
+   "zeit": "2026-12-11T19:25:21Z"
+  },
+  {
+   "spieler_id": "3492",
+   "spieler": "Hoffmeier",
+   "art": 2,
+   "preis": 500000,
+   "zeit": "2026-12-11T13:20:16Z"
+  },
+  {
+   "spieler_id": "3492",
+   "spieler": "Hoffmeier",
+   "art": 1,
+   "preis": 559999,
+   "zeit": "2026-12-11T12:37:26Z"
   }
  ],
  "1576400": [
@@ -11253,6 +11316,34 @@
    "art": 1,
    "preis": 13000008,
    "zeit": "2026-12-10T10:59:22Z"
+  },
+  {
+   "spieler_id": "493",
+   "spieler": "Gregoritsch",
+   "art": 2,
+   "preis": 19975925,
+   "zeit": "2026-12-11T14:40:44Z"
+  },
+  {
+   "spieler_id": "1996",
+   "spieler": "Friedl",
+   "art": 1,
+   "preis": 23509999,
+   "zeit": "2026-12-11T14:39:51Z"
+  },
+  {
+   "spieler_id": "7282",
+   "spieler": "Deman",
+   "art": 2,
+   "preis": 11587463,
+   "zeit": "2026-12-11T14:36:32Z"
+  },
+  {
+   "spieler_id": "11170",
+   "spieler": "Müller",
+   "art": 1,
+   "preis": 6666669,
+   "zeit": "2026-12-11T14:36:07Z"
   }
  ],
  "1684680": [
@@ -12851,6 +12942,13 @@
    "art": 1,
    "preis": 22855000,
    "zeit": "2026-12-09T04:22:05Z"
+  },
+  {
+   "spieler_id": "7224",
+   "spieler": "Castello Jr.",
+   "art": 2,
+   "preis": 20386926,
+   "zeit": "2026-12-11T14:30:39Z"
   }
  ],
  "1688417": [
@@ -18982,6 +19080,34 @@
    "art": 1,
    "preis": 5900000,
    "zeit": "2026-11-28T10:32:46Z"
+  },
+  {
+   "spieler_id": "13479",
+   "spieler": "Ogundu",
+   "art": 1,
+   "preis": 2785231,
+   "zeit": "2026-12-11T15:53:25Z"
+  },
+  {
+   "spieler_id": "3129",
+   "spieler": "Itakura",
+   "art": 1,
+   "preis": 2732132,
+   "zeit": "2026-12-11T14:57:20Z"
+  },
+  {
+   "spieler_id": "11752",
+   "spieler": "Omari",
+   "art": 2,
+   "preis": 5933850,
+   "zeit": "2026-12-11T14:19:43Z"
+  },
+  {
+   "spieler_id": "13449",
+   "spieler": "Ndiaye",
+   "art": 2,
+   "preis": 500000,
+   "zeit": "2026-12-11T14:19:04Z"
   }
  ],
  "2664047": [
@@ -21678,6 +21804,13 @@
    "art": 2,
    "preis": 4847487,
    "zeit": "2026-12-10T12:09:43Z"
+  },
+  {
+   "spieler_id": "1996",
+   "spieler": "Friedl",
+   "art": 2,
+   "preis": 23509999,
+   "zeit": "2026-12-11T14:39:51Z"
   }
  ]
 }
