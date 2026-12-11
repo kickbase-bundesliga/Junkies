@@ -1,0 +1,25 @@
+# -*- coding: utf-8 -*-
+"""Eigenen Kader aus einer privaten Liga ausgeben (Account aus PRIVAT_EMAIL/PRIVAT_PASSWORT).
+Aufruf: python scripts/privat_kader.py "NUR DER BVB"   - gibt nur Spieler-IDs, Namen, Positionen, Vereine, MW aus."""
+import json, sys
+sys.path.insert(0, "scripts")
+from kickbase import Api  # noqa: E402
+
+suche = (sys.argv[1] if len(sys.argv) > 1 else "").lower()
+api = Api.anmelden("privat")
+uid = str((api.login_antwort.get("u") or {}).get("i", ""))
+ligen = api.get("/v4/leagues/selection") or {}
+liste = ligen.get("it", []) if isinstance(ligen, dict) else []
+print("Ligen:", [l.get("n") for l in liste])
+treffer = [l for l in liste if suche in str(l.get("n", "")).lower()]
+if not treffer:
+    sys.exit("Liga nicht gefunden")
+lid = str(treffer[0]["i"])
+d = api.get("/v4/leagues/%s/squad" % lid)
+if not d or d.get("_fehler"):
+    d = api.get("/v4/leagues/%s/managers/%s/squad" % (lid, uid))
+spieler = d.get("it", []) if isinstance(d, dict) else []
+aus = [{k: s.get(k) for k in ("i", "n", "pos", "tid", "mv", "st", "ap", "p")} for s in spieler]
+print("===KADER===")
+print(json.dumps({"liga": treffer[0].get("n"), "spieler": aus}, ensure_ascii=False))
+print("===ENDE===")

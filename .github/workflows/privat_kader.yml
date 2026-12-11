@@ -1,0 +1,26 @@
+# Eigenen Kader einer privaten Liga ausgeben (nur manuell, fuer Aufstellungs-Prognosen; Lauf wird danach geloescht).
+name: Privat Kader
+on:
+  workflow_dispatch:
+    inputs:
+      liga:
+        description: "Teil des Liganamens"
+        required: true
+permissions:
+  contents: read
+jobs:
+  kader:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Kader
+        env:
+          PRIVAT_EMAIL: ${{ secrets.PRIVAT_EMAIL }}
+          PRIVAT_PASSWORT: ${{ secrets.PRIVAT_PASSWORT }}
+          LIGA: ${{ inputs.liga }}
+          PYTHONIOENCODING: utf-8
+        run: python scripts/privat_kader.py "$LIGA"
