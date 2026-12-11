@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-10T21:28:00Z",
+ "abgerufen": "2026-12-11T09:18:58Z",
  "kader": {
   "202239": [
    {
@@ -31,11 +31,6 @@
     "id": "7737",
     "name": "Veerman",
     "marktwert": 19526267
-   },
-   {
-    "id": "2855",
-    "name": "Ache",
-    "marktwert": 4166390
    },
    {
     "id": "7717",
@@ -595,6 +590,11 @@
     "id": "10112",
     "name": "Jaquez",
     "marktwert": 6724554
+   },
+   {
+    "id": "3336",
+    "name": "Marino",
+    "marktwert": 7213998
    }
   ],
   "1981519": [

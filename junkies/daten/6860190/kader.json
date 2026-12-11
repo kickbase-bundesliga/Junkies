@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-10T21:35:35Z",
+ "abgerufen": "2026-12-11T09:27:32Z",
  "kader": {
   "418331": [
    {
@@ -676,11 +676,6 @@
     "marktwert": 12034761
    },
    {
-    "id": "9224",
-    "name": "Zimmerschied",
-    "marktwert": 1704075
-   },
-   {
     "id": "3453",
     "name": "Köhn",
     "marktwert": 4446565
@@ -731,6 +726,11 @@
     "id": "9683",
     "name": "Ilic",
     "marktwert": 4768868
+   },
+   {
+    "id": "9224",
+    "name": "Zimmerschied",
+    "marktwert": 1704075
    },
    {
     "id": "12263",

@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-10T21:30:13Z",
+ "abgerufen": "2026-12-11T09:21:28Z",
  "kader": {
   "338218": [
    {
@@ -61,6 +61,11 @@
     "id": "6183",
     "name": "Futkeu",
     "marktwert": 4166276
+   },
+   {
+    "id": "14917",
+    "name": "Van den Bosch",
+    "marktwert": 5019529
    }
   ],
   "478689": [
@@ -78,11 +83,6 @@
     "id": "72",
     "name": "Flekken",
     "marktwert": 10274468
-   },
-   {
-    "id": "2300",
-    "name": "Stanišić",
-    "marktwert": 18974439
    },
    {
     "id": "9683",
@@ -195,6 +195,11 @@
     "id": "3336",
     "name": "Marino",
     "marktwert": 7213998
+   },
+   {
+    "id": "6319",
+    "name": "Honorat",
+    "marktwert": 8287442
    }
   ],
   "1165589": [
@@ -371,6 +376,11 @@
     "id": "2863",
     "name": "Knauff",
     "marktwert": 9400951
+   },
+   {
+    "id": "2068",
+    "name": "Zagadou",
+    "marktwert": 1144173
    }
   ],
   "1622434": [
@@ -666,6 +676,11 @@
     "id": "3279",
     "name": "Vušković",
     "marktwert": 9707541
+   },
+   {
+    "id": "18550",
+    "name": "Codjo-Evora",
+    "marktwert": 6352487
    }
   ],
   "2589813": [
@@ -723,6 +738,11 @@
     "id": "14908",
     "name": "Abraha",
     "marktwert": 1882139
+   },
+   {
+    "id": "1645",
+    "name": "Eggestein",
+    "marktwert": 25217775
    }
   ],
   "2598323": [
@@ -787,11 +807,6 @@
     "marktwert": 6724554
    },
    {
-    "id": "849",
-    "name": "Kleindienst",
-    "marktwert": 6106927
-   },
-   {
     "id": "10916",
     "name": "Ayhan",
     "marktwert": 3146344
@@ -822,11 +837,6 @@
     "id": "3470",
     "name": "Caci",
     "marktwert": 18632704
-   },
-   {
-    "id": "1704",
-    "name": "Anton",
-    "marktwert": 37018061
    },
    {
     "id": "2172",
@@ -862,6 +872,11 @@
     "id": "11170",
     "name": "Müller",
     "marktwert": 1897498
+   },
+   {
+    "id": "3304",
+    "name": "Matanović",
+    "marktwert": 28928631
    }
   ],
   "2729462": [

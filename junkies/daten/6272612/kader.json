@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-10T21:32:50Z",
+ "abgerufen": "2026-12-11T09:24:24Z",
  "kader": {
   "769136": [
    {
@@ -51,11 +51,6 @@
     "id": "17282",
     "name": "Moore",
     "marktwert": 10257756
-   },
-   {
-    "id": "12294",
-    "name": "Amaimouni",
-    "marktwert": 2338030
    },
    {
     "id": "10916",
@@ -205,6 +200,11 @@
     "id": "118",
     "name": "Grifo",
     "marktwert": 4722604
+   },
+   {
+    "id": "11631",
+    "name": "Burger",
+    "marktwert": 10634741
    }
   ],
   "1371179": [
@@ -282,11 +282,6 @@
     "id": "1964",
     "name": "Götze",
     "marktwert": 2129351
-   },
-   {
-    "id": "8227",
-    "name": "Vandevoordt",
-    "marktwert": 21948365
    }
   ],
   "1406025": [
@@ -349,6 +344,11 @@
     "id": "9615",
     "name": "Al Dakhil",
     "marktwert": 2024783
+   },
+   {
+    "id": "168",
+    "name": "Michel",
+    "marktwert": 500000
    }
   ],
   "1576400": [
@@ -569,16 +569,6 @@
     "marktwert": 20701758
    },
    {
-    "id": "10115",
-    "name": "Svensson",
-    "marktwert": 22719210
-   },
-   {
-    "id": "8247",
-    "name": "Hendriks",
-    "marktwert": 14983647
-   },
-   {
     "id": "2714",
     "name": "Beier",
     "marktwert": 25391470
@@ -617,6 +607,16 @@
     "id": "10112",
     "name": "Jaquez",
     "marktwert": 6724554
+   },
+   {
+    "id": "7721",
+    "name": "Grüll",
+    "marktwert": 20045338
+   },
+   {
+    "id": "10122",
+    "name": "Gruber",
+    "marktwert": 10789053
    }
   ],
   "1923586": [
