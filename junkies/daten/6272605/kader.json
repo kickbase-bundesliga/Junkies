@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-11T22:29:56Z",
+ "abgerufen": "2026-12-12T09:45:03Z",
  "kader": {
   "202239": [
    {
@@ -431,6 +431,16 @@
     "id": "2498",
     "name": "Baack",
     "marktwert": 5354166
+   },
+   {
+    "id": "14256",
+    "name": "El Ouahdi",
+    "marktwert": 6122680
+   },
+   {
+    "id": "3102",
+    "name": "Rothe",
+    "marktwert": 3950914
    }
   ],
   "1808207": [

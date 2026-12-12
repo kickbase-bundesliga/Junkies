@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-11T22:36:45Z",
+ "abgerufen": "2026-12-12T09:51:51Z",
  "kader": {
   "418331": [
    {
@@ -398,11 +398,6 @@
     "marktwert": 10143678
    },
    {
-    "id": "3041",
-    "name": "Widmer",
-    "marktwert": 2752103
-   },
-   {
     "id": "11967",
     "name": "Vieira",
     "marktwert": 10990090
@@ -426,6 +421,11 @@
     "id": "13442",
     "name": "Bolin",
     "marktwert": 2537967
+   },
+   {
+    "id": "11955",
+    "name": "El Khannouss",
+    "marktwert": 18852394
    }
   ],
   "1502756": [
@@ -550,6 +550,11 @@
     "id": "10114",
     "name": "Chukwuemeka",
     "marktwert": 5929606
+   },
+   {
+    "id": "15391",
+    "name": "Riedl",
+    "marktwert": 626619
    }
   ],
   "1622434": [
@@ -1091,6 +1096,16 @@
     "id": "60",
     "name": "Kohr",
     "marktwert": 500000
+   },
+   {
+    "id": "9440",
+    "name": "Mane",
+    "marktwert": 1975572
+   },
+   {
+    "id": "2749",
+    "name": "Tigges",
+    "marktwert": 4506189
    }
   ]
  }

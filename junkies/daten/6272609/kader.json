@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-11T22:31:57Z",
+ "abgerufen": "2026-12-12T09:47:02Z",
  "kader": {
   "338218": [
    {
@@ -190,6 +190,11 @@
     "id": "6319",
     "name": "Honorat",
     "marktwert": 8402466
+   },
+   {
+    "id": "3124",
+    "name": "Wimmer",
+    "marktwert": 4444547
    }
   ],
   "1165589": [
@@ -371,6 +376,11 @@
     "id": "2068",
     "name": "Zagadou",
     "marktwert": 1158690
+   },
+   {
+    "id": "7750",
+    "name": "Hranác",
+    "marktwert": 565488
    }
   ],
   "1622434": [
@@ -428,6 +438,11 @@
     "id": "2084",
     "name": "Lienhart",
     "marktwert": 23105574
+   },
+   {
+    "id": "1964",
+    "name": "Götze",
+    "marktwert": 2262932
    }
   ],
   "1677028": [
@@ -805,6 +820,11 @@
     "id": "7224",
     "name": "Castello Jr.",
     "marktwert": 20509229
+   },
+   {
+    "id": "15391",
+    "name": "Riedl",
+    "marktwert": 626619
    }
   ],
   "2646552": [
