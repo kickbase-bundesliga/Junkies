@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-12T21:09:55Z",
+ "abgerufen": "2026-12-13T07:41:01Z",
  "kader": {
   "338218": [
    {
@@ -882,6 +882,11 @@
     "id": "3304",
     "name": "Matanović",
     "marktwert": 29081263
+   },
+   {
+    "id": "10113",
+    "name": "Gomis",
+    "marktwert": 16358110
    }
   ],
   "2729462": [
@@ -944,6 +949,11 @@
     "id": "49",
     "name": "Ginter",
     "marktwert": 30769067
+   },
+   {
+    "id": "8307",
+    "name": "Sano",
+    "marktwert": 17787037
    }
   ]
  }

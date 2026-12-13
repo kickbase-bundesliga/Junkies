@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-12T21:15:17Z",
+ "abgerufen": "2026-12-13T07:46:36Z",
  "kader": {
   "418331": [
    {
@@ -498,6 +498,11 @@
     "id": "737",
     "name": "Waldschmidt",
     "marktwert": 500000
+   },
+   {
+    "id": "11680",
+    "name": "Eichhorn",
+    "marktwert": 2060932
    }
   ],
   "1519494": [
@@ -818,11 +823,6 @@
     "id": "118",
     "name": "Grifo",
     "marktwert": 5408332
-   },
-   {
-    "id": "12294",
-    "name": "Amaimouni",
-    "marktwert": 2331936
    },
    {
     "id": "3072",

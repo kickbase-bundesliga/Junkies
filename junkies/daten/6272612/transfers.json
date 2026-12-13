@@ -5589,6 +5589,13 @@
    "art": 1,
    "preis": 26528883,
    "zeit": "2026-12-12T09:12:41Z"
+  },
+  {
+   "spieler_id": "2846",
+   "spieler": "Tillman",
+   "art": 2,
+   "preis": 9259349,
+   "zeit": "2026-12-12T23:24:07Z"
   }
  ],
  "1371179": [
@@ -7159,6 +7166,20 @@
    "art": 1,
    "preis": 1900000,
    "zeit": "2026-12-12T15:07:53Z"
+  },
+  {
+   "spieler_id": "14908",
+   "spieler": "Abraha",
+   "art": 2,
+   "preis": 1758751,
+   "zeit": "2026-12-13T05:25:23Z"
+  },
+  {
+   "spieler_id": "15391",
+   "spieler": "Riedl",
+   "art": 2,
+   "preis": 807012,
+   "zeit": "2026-12-13T01:23:02Z"
   }
  ],
  "1406025": [
@@ -9520,6 +9541,34 @@
    "art": 1,
    "preis": 559999,
    "zeit": "2026-12-11T12:37:26Z"
+  },
+  {
+   "spieler_id": "13442",
+   "spieler": "Bolin",
+   "art": 1,
+   "preis": 2699999,
+   "zeit": "2026-12-13T03:36:47Z"
+  },
+  {
+   "spieler_id": "4296",
+   "spieler": "Pejčinović",
+   "art": 1,
+   "preis": 6499999,
+   "zeit": "2026-12-12T23:28:04Z"
+  },
+  {
+   "spieler_id": "3453",
+   "spieler": "Köhn",
+   "art": 2,
+   "preis": 4725525,
+   "zeit": "2026-12-12T21:21:27Z"
+  },
+  {
+   "spieler_id": "9615",
+   "spieler": "Al Dakhil",
+   "art": 2,
+   "preis": 1969766,
+   "zeit": "2026-12-12T21:21:21Z"
   }
  ],
  "1576400": [

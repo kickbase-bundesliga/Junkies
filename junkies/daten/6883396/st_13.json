@@ -2,7 +2,7 @@
  "liga": "6883396",
  "spieltag": 13,
  "fertig": false,
- "abgerufen": "2026-12-12T21:16:20Z",
+ "abgerufen": "2026-12-13T07:47:42Z",
  "letzter_anstoss": "2026-12-13T18:30:00Z",
  "manager": [
   {
@@ -296,8 +296,8 @@
    "id": "2803528",
    "name": "Raphael Matusiak",
    "admin": false,
-   "punkte": 588,
-   "gesamt": 11794,
+   "punkte": 589,
+   "gesamt": 11795,
    "platz": 6,
    "st_platz": 6,
    "teamwert": 182024263.0,

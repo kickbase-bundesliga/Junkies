@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-12T21:12:29Z",
+ "abgerufen": "2026-12-13T07:43:42Z",
  "kader": {
   "769136": [
    {
@@ -172,11 +172,6 @@
     "marktwert": 7774396
    },
    {
-    "id": "2846",
-    "name": "Tillman",
-    "marktwert": 9259349
-   },
-   {
     "id": "12321",
     "name": "Simpson-Pusey",
     "marktwert": 12875836
@@ -264,19 +259,9 @@
     "marktwert": 2410927
    },
    {
-    "id": "14908",
-    "name": "Abraha",
-    "marktwert": 1758751
-   },
-   {
     "id": "3187",
     "name": "Schäfer",
     "marktwert": 4575557
-   },
-   {
-    "id": "15391",
-    "name": "Riedl",
-    "marktwert": 807012
    }
   ],
   "1406025": [
@@ -311,11 +296,6 @@
     "marktwert": 25655673
    },
    {
-    "id": "3453",
-    "name": "Köhn",
-    "marktwert": 4725525
-   },
-   {
     "id": "1728",
     "name": "Nyland",
     "marktwert": 914252
@@ -326,14 +306,19 @@
     "marktwert": 26382077
    },
    {
-    "id": "9615",
-    "name": "Al Dakhil",
-    "marktwert": 1969766
-   },
-   {
     "id": "168",
     "name": "Michel",
     "marktwert": 500000
+   },
+   {
+    "id": "4296",
+    "name": "Pejčinović",
+    "marktwert": 4977472
+   },
+   {
+    "id": "13442",
+    "name": "Bolin",
+    "marktwert": 2453927
    }
   ],
   "1576400": [
