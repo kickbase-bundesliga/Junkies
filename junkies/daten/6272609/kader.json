@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-13T07:41:01Z",
+ "abgerufen": "2026-12-13T20:29:47Z",
  "kader": {
   "338218": [
    {
@@ -128,6 +128,11 @@
     "id": "173",
     "name": "Tah",
     "marktwert": 31391711
+   },
+   {
+    "id": "4654",
+    "name": "Kömür",
+    "marktwert": 1424582
    }
   ],
   "730586": [
@@ -145,11 +150,6 @@
     "id": "2383",
     "name": "Schlotterbeck",
     "marktwert": 33304048
-   },
-   {
-    "id": "17288",
-    "name": "Regeer",
-    "marktwert": 14988716
    },
    {
     "id": "2783",
@@ -825,6 +825,11 @@
     "id": "15391",
     "name": "Riedl",
     "marktwert": 807012
+   },
+   {
+    "id": "7350",
+    "name": "Stange",
+    "marktwert": 505226
    }
   ],
   "2646552": [
@@ -916,19 +921,9 @@
     "marktwert": 16412939
    },
    {
-    "id": "11886",
-    "name": "Rômulo",
-    "marktwert": 21522737
-   },
-   {
     "id": "7737",
     "name": "Veerman",
     "marktwert": 19831140
-   },
-   {
-    "id": "3281",
-    "name": "Reis",
-    "marktwert": 16324066
    },
    {
     "id": "6148",

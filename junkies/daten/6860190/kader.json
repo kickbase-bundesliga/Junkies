@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-13T07:46:36Z",
+ "abgerufen": "2026-12-13T20:34:42Z",
  "kader": {
   "418331": [
    {
@@ -282,6 +282,11 @@
     "id": "11170",
     "name": "Müller",
     "marktwert": 2206775
+   },
+   {
+    "id": "10120",
+    "name": "Røssing-Lelesiit",
+    "marktwert": 5612735
    }
   ],
   "1385068": [
@@ -428,14 +433,14 @@
     "marktwert": 4133793
    },
    {
-    "id": "13442",
-    "name": "Bolin",
-    "marktwert": 2453927
-   },
-   {
     "id": "11955",
     "name": "El Khannouss",
     "marktwert": 18922684
+   },
+   {
+    "id": "6300",
+    "name": "Ouédraogo",
+    "marktwert": 1124929
    }
   ],
   "1502756": [
@@ -547,11 +552,6 @@
     "marktwert": 4482485
    },
    {
-    "id": "1689",
-    "name": "Henrichs",
-    "marktwert": 8136591
-   },
-   {
     "id": "2366",
     "name": "Davies",
     "marktwert": 20157826
@@ -565,6 +565,11 @@
     "id": "15391",
     "name": "Riedl",
     "marktwert": 807012
+   },
+   {
+    "id": "9754",
+    "name": "Bah",
+    "marktwert": 11481479
    }
   ],
   "1622434": [

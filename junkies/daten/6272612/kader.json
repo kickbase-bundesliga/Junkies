@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-13T07:43:42Z",
+ "abgerufen": "2026-12-13T20:32:09Z",
  "kader": {
   "769136": [
    {
@@ -61,6 +61,11 @@
     "id": "2746",
     "name": "Schick",
     "marktwert": 35415535
+   },
+   {
+    "id": "9440",
+    "name": "Mane",
+    "marktwert": 2330265
    }
   ],
   "915846": [
@@ -262,6 +267,16 @@
     "id": "3187",
     "name": "Schäfer",
     "marktwert": 4575557
+   },
+   {
+    "id": "11512",
+    "name": "Capaldo",
+    "marktwert": 7947961
+   },
+   {
+    "id": "7417",
+    "name": "Aséko",
+    "marktwert": 4479229
    }
   ],
   "1406025": [
@@ -386,6 +401,16 @@
     "id": "15193",
     "name": "Rots",
     "marktwert": 5114045
+   },
+   {
+    "id": "8001",
+    "name": "Lochoshvili",
+    "marktwert": 3869365
+   },
+   {
+    "id": "8301",
+    "name": "Sirch",
+    "marktwert": 2273710
    }
   ],
   "1623645": [

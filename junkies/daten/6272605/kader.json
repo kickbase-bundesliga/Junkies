@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-13T07:38:44Z",
+ "abgerufen": "2026-12-13T20:27:48Z",
  "kader": {
   "202239": [
    {
@@ -155,11 +155,6 @@
     "id": "11161",
     "name": "Machida",
     "marktwert": 15639403
-   },
-   {
-    "id": "1996",
-    "name": "Friedl",
-    "marktwert": 19775855
    },
    {
     "id": "2201",
@@ -821,6 +816,11 @@
     "id": "2850",
     "name": "Olschowsky",
     "marktwert": 500000
+   },
+   {
+    "id": "2746",
+    "name": "Schick",
+    "marktwert": 35415535
    }
   ],
   "2543617": [
