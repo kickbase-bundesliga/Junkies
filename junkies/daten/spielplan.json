@@ -72,7 +72,7 @@
   "fertig_ab": "2026-12-07T18:00:00Z"
  },
  "13": {
-  "fertig": false,
+  "fertig": true,
   "erster": "2026-12-11T19:30:00Z",
   "letzter": "2026-12-13T18:30:00Z",
   "fertig_ab": "2026-12-14T18:00:00Z"
