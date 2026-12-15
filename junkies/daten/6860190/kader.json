@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-14T23:44:55Z",
+ "abgerufen": "2026-12-15T14:17:12Z",
  "kader": {
   "418331": [
    {
@@ -66,6 +66,11 @@
     "id": "7320",
     "name": "Scheller",
     "marktwert": 11840002
+   },
+   {
+    "id": "11186",
+    "name": "Maluze",
+    "marktwert": 7330094
    }
   ],
   "699062": [
@@ -170,11 +175,6 @@
     "id": "9698",
     "name": "Fábio Silva",
     "marktwert": 14298587
-   },
-   {
-    "id": "2661",
-    "name": "Diaby",
-    "marktwert": 19326415
    },
    {
     "id": "6148",
@@ -316,11 +316,6 @@
     "marktwert": 7478234
    },
    {
-    "id": "2449",
-    "name": "Hwang",
-    "marktwert": 2631105
-   },
-   {
     "id": "7463",
     "name": "Onyeka",
     "marktwert": 7826552
@@ -371,11 +366,6 @@
     "id": "2804",
     "name": "Musiala",
     "marktwert": 12905338
-   },
-   {
-    "id": "8274",
-    "name": "El Mala",
-    "marktwert": 23425336
    },
    {
     "id": "2855",
@@ -671,11 +661,6 @@
     "marktwert": 4525176
    },
    {
-    "id": "670",
-    "name": "Karaman",
-    "marktwert": 7405121
-   },
-   {
     "id": "2939",
     "name": "Dinkçi",
     "marktwert": 11548929
@@ -738,11 +723,6 @@
     "marktwert": 1865590
    },
    {
-    "id": "1671",
-    "name": "Prömel",
-    "marktwert": 15918005
-   },
-   {
     "id": "9513",
     "name": "Hein",
     "marktwert": 15852487
@@ -761,6 +741,16 @@
     "id": "4563",
     "name": "Badé",
     "marktwert": 6748938
+   },
+   {
+    "id": "11043",
+    "name": "Assignon",
+    "marktwert": 666400
+   },
+   {
+    "id": "2030",
+    "name": "Tietz",
+    "marktwert": 25348548
    }
   ],
   "1708012": [
@@ -837,11 +827,6 @@
     "marktwert": 66523002
    },
    {
-    "id": "6160",
-    "name": "Kristof",
-    "marktwert": 9525451
-   },
-   {
     "id": "8292",
     "name": "Castañeda",
     "marktwert": 16238541
@@ -895,6 +880,11 @@
     "id": "2068",
     "name": "Zagadou",
     "marktwert": 1901674
+   },
+   {
+    "id": "7696",
+    "name": "Labrović",
+    "marktwert": 500000
    }
   ],
   "2171487": [
@@ -1011,6 +1001,11 @@
     "marktwert": 1741537
    },
    {
+    "id": "2661",
+    "name": "Diaby",
+    "marktwert": 19326415
+   },
+   {
     "id": "2006",
     "name": "Posch",
     "marktwert": 9488739
@@ -1083,11 +1078,6 @@
     "marktwert": 13007442
    },
    {
-    "id": "60",
-    "name": "Kohr",
-    "marktwert": 500000
-   },
-   {
     "id": "9440",
     "name": "Mane",
     "marktwert": 2848749
@@ -1106,6 +1096,11 @@
     "id": "7219",
     "name": "Jóhannesson",
     "marktwert": 2523365
+   },
+   {
+    "id": "6201",
+    "name": "Remberg",
+    "marktwert": 500000
    }
   ]
  }

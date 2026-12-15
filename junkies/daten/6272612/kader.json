@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-14T23:41:36Z",
+ "abgerufen": "2026-12-15T14:14:00Z",
  "kader": {
   "769136": [
    {
@@ -314,6 +314,21 @@
     "id": "15589",
     "name": "Otávio",
     "marktwert": 500000
+   },
+   {
+    "id": "7219",
+    "name": "Jóhannesson",
+    "marktwert": 2523365
+   },
+   {
+    "id": "11253",
+    "name": "Mickelson",
+    "marktwert": 500000
+   },
+   {
+    "id": "8363",
+    "name": "Yilmaz",
+    "marktwert": 500000
    }
   ],
   "1576400": [
@@ -572,6 +587,11 @@
     "id": "2449",
     "name": "Hwang",
     "marktwert": 2631105
+   },
+   {
+    "id": "9684",
+    "name": "Claude-Maurice",
+    "marktwert": 9353473
    }
   ],
   "1923586": [
@@ -644,11 +664,6 @@
     "id": "14425",
     "name": "Møller Wolfe",
     "marktwert": 7478234
-   },
-   {
-    "id": "11513",
-    "name": "Kofane",
-    "marktwert": 6916008
    }
   ],
   "2171487": [

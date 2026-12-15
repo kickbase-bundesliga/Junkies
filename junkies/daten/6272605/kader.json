@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-14T23:35:52Z",
+ "abgerufen": "2026-12-15T14:08:19Z",
  "kader": {
   "202239": [
    {
@@ -11,11 +11,6 @@
     "id": "2714",
     "name": "Beier",
     "marktwert": 25645514
-   },
-   {
-    "id": "2172",
-    "name": "Führich",
-    "marktwert": 22713769
    },
    {
     "id": "3120",
@@ -71,6 +66,11 @@
     "id": "4563",
     "name": "Badé",
     "marktwert": 6748938
+   },
+   {
+    "id": "2247",
+    "name": "Sosa",
+    "marktwert": 14629984
    }
   ],
   "699062": [
@@ -192,11 +192,6 @@
     "marktwert": 4369408
    },
    {
-    "id": "2302",
-    "name": "Jeong",
-    "marktwert": 500000
-   },
-   {
     "id": "2749",
     "name": "Tigges",
     "marktwert": 4780012
@@ -205,6 +200,16 @@
     "id": "2702",
     "name": "Martel",
     "marktwert": 4488262
+   },
+   {
+    "id": "7320",
+    "name": "Scheller",
+    "marktwert": 11840002
+   },
+   {
+    "id": "4296",
+    "name": "Pejčinović",
+    "marktwert": 5262741
    }
   ],
   "1212731": [
@@ -237,11 +242,6 @@
     "id": "3089",
     "name": "Ito",
     "marktwert": 6501781
-   },
-   {
-    "id": "17306",
-    "name": "Imeri",
-    "marktwert": 2099465
    },
    {
     "id": "10113",
@@ -282,6 +282,11 @@
     "id": "8061",
     "name": "Bakayoko",
     "marktwert": 1019941
+   },
+   {
+    "id": "9440",
+    "name": "Mane",
+    "marktwert": 2848749
    }
   ],
   "1451237": [
@@ -368,11 +373,6 @@
   ],
   "1567969": [
    {
-    "id": "72",
-    "name": "Flekken",
-    "marktwert": 10460649
-   },
-   {
     "id": "9507",
     "name": "Nusa",
     "marktwert": 35767506
@@ -441,6 +441,11 @@
     "id": "3102",
     "name": "Rothe",
     "marktwert": 4586140
+   },
+   {
+    "id": "357",
+    "name": "Grahl",
+    "marktwert": 500000
    }
   ],
   "1808207": [
@@ -619,11 +624,6 @@
     "marktwert": 500000
    },
    {
-    "id": "3069",
-    "name": "Nmecha",
-    "marktwert": 33223151
-   },
-   {
     "id": "51",
     "name": "Khedira",
     "marktwert": 1504997
@@ -677,6 +677,11 @@
     "id": "2967",
     "name": "El-Faouzi",
     "marktwert": 5633049
+   },
+   {
+    "id": "2300",
+    "name": "Stanišić",
+    "marktwert": 19259809
    }
   ],
   "2240874": [
@@ -1012,11 +1017,6 @@
     "id": "11570",
     "name": "Sebulonsen",
     "marktwert": 6028338
-   },
-   {
-    "id": "14300",
-    "name": "Okon-Engstler",
-    "marktwert": 5656599
    },
    {
     "id": "11959",

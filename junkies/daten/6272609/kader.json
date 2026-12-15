@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-14T23:38:32Z",
+ "abgerufen": "2026-12-15T14:10:58Z",
  "kader": {
   "338218": [
    {
@@ -51,6 +51,11 @@
     "id": "1809",
     "name": "Wolf",
     "marktwert": 10400708
+   },
+   {
+    "id": "8301",
+    "name": "Sirch",
+    "marktwert": 2110502
    }
   ],
   "478689": [
@@ -229,16 +234,6 @@
     "marktwert": 4551379
    },
    {
-    "id": "17282",
-    "name": "Moore",
-    "marktwert": 9946708
-   },
-   {
-    "id": "10916",
-    "name": "Ayhan",
-    "marktwert": 4053261
-   },
-   {
     "id": "1590",
     "name": "Zentner",
     "marktwert": 11298947
@@ -321,11 +316,6 @@
     "id": "11748",
     "name": "Mohya",
     "marktwert": 12749195
-   },
-   {
-    "id": "1671",
-    "name": "Prömel",
-    "marktwert": 15918005
    },
    {
     "id": "11675",
@@ -807,6 +797,11 @@
     "marktwert": 7993765
    },
    {
+    "id": "10916",
+    "name": "Ayhan",
+    "marktwert": 4053261
+   },
+   {
     "id": "7224",
     "name": "Castello Jr.",
     "marktwert": 20692081
@@ -837,11 +832,6 @@
     "id": "3470",
     "name": "Caci",
     "marktwert": 19157534
-   },
-   {
-    "id": "2172",
-    "name": "Führich",
-    "marktwert": 22713769
    },
    {
     "id": "1664",
@@ -887,6 +877,11 @@
     "id": "11007",
     "name": "Irié",
     "marktwert": 3167240
+   },
+   {
+    "id": "11513",
+    "name": "Kofane",
+    "marktwert": 6916008
    }
   ],
   "2729462": [
