@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-15T14:17:12Z",
+ "abgerufen": "2026-12-15T15:50:59Z",
  "kader": {
   "418331": [
    {
@@ -172,11 +172,6 @@
     "marktwert": 14629984
    },
    {
-    "id": "9698",
-    "name": "Fábio Silva",
-    "marktwert": 14298587
-   },
-   {
     "id": "6148",
     "name": "Pinckert",
     "marktwert": 11131453
@@ -205,6 +200,11 @@
     "id": "7750",
     "name": "Hranác",
     "marktwert": 1329919
+   },
+   {
+    "id": "7463",
+    "name": "Onyeka",
+    "marktwert": 7826552
    }
   ],
   "1212731": [
@@ -316,9 +316,9 @@
     "marktwert": 7478234
    },
    {
-    "id": "7463",
-    "name": "Onyeka",
-    "marktwert": 7826552
+    "id": "9698",
+    "name": "Fábio Silva",
+    "marktwert": 14298587
    },
    {
     "id": "2279",
@@ -331,11 +331,6 @@
     "marktwert": 30892040
    },
    {
-    "id": "11570",
-    "name": "Sebulonsen",
-    "marktwert": 6028338
-   },
-   {
     "id": "7723",
     "name": "Querfeld",
     "marktwert": 9760361
@@ -344,6 +339,11 @@
     "id": "10122",
     "name": "Gruber",
     "marktwert": 11572972
+   },
+   {
+    "id": "2749",
+    "name": "Tigges",
+    "marktwert": 4780012
    }
   ],
   "1450470": [
@@ -1029,6 +1029,11 @@
     "id": "1685",
     "name": "Kimmich",
     "marktwert": 53321984
+   },
+   {
+    "id": "8381",
+    "name": "Burcu",
+    "marktwert": 500000
    }
   ],
   "2755846": [
@@ -1068,6 +1073,11 @@
     "marktwert": 19900912
    },
    {
+    "id": "11570",
+    "name": "Sebulonsen",
+    "marktwert": 6028338
+   },
+   {
     "id": "1809",
     "name": "Wolf",
     "marktwert": 10400708
@@ -1081,11 +1091,6 @@
     "id": "9440",
     "name": "Mane",
     "marktwert": 2848749
-   },
-   {
-    "id": "2749",
-    "name": "Tigges",
-    "marktwert": 4780012
    },
    {
     "id": "2214",

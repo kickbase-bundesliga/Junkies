@@ -4455,6 +4455,20 @@
    "art": 2,
    "preis": 19326415,
    "zeit": "2026-12-15T05:34:23Z"
+  },
+  {
+   "spieler_id": "7463",
+   "spieler": "Onyeka",
+   "art": 1,
+   "preis": 7826552,
+   "zeit": "2026-12-15T14:43:16Z"
+  },
+  {
+   "spieler_id": "9698",
+   "spieler": "Fábio Silva",
+   "art": 2,
+   "preis": 17000000,
+   "zeit": "2026-12-15T14:28:15Z"
   }
  ],
  "1212731": [
@@ -8078,6 +8092,41 @@
    "art": 2,
    "preis": 2631105,
    "zeit": "2026-12-15T07:29:18Z"
+  },
+  {
+   "spieler_id": "2749",
+   "spieler": "Tigges",
+   "art": 1,
+   "preis": 4780012,
+   "zeit": "2026-12-15T14:44:26Z"
+  },
+  {
+   "spieler_id": "11570",
+   "spieler": "Sebulonsen",
+   "art": 2,
+   "preis": 6028338,
+   "zeit": "2026-12-15T14:43:46Z"
+  },
+  {
+   "spieler_id": "7463",
+   "spieler": "Onyeka",
+   "art": 2,
+   "preis": 7826552,
+   "zeit": "2026-12-15T14:43:16Z"
+  },
+  {
+   "spieler_id": "7463",
+   "spieler": "Onyeka",
+   "art": 2,
+   "preis": 7826552,
+   "zeit": "2026-12-15T14:28:20Z"
+  },
+  {
+   "spieler_id": "9698",
+   "spieler": "Fábio Silva",
+   "art": 1,
+   "preis": 17000000,
+   "zeit": "2026-12-15T14:28:15Z"
   }
  ],
  "1450470": [
@@ -24249,6 +24298,13 @@
    "art": 1,
    "preis": 19326415,
    "zeit": "2026-12-15T05:34:23Z"
+  },
+  {
+   "spieler_id": "8381",
+   "spieler": "Burcu",
+   "art": 1,
+   "preis": 600000,
+   "zeit": "2026-12-15T15:10:38Z"
   }
  ],
  "2755846": [
@@ -25343,6 +25399,20 @@
    "art": 1,
    "preis": 500000,
    "zeit": "2026-12-15T10:35:24Z"
+  },
+  {
+   "spieler_id": "2749",
+   "spieler": "Tigges",
+   "art": 2,
+   "preis": 4780012,
+   "zeit": "2026-12-15T14:44:26Z"
+  },
+  {
+   "spieler_id": "11570",
+   "spieler": "Sebulonsen",
+   "art": 1,
+   "preis": 6028338,
+   "zeit": "2026-12-15T14:43:46Z"
   }
  ]
 }
