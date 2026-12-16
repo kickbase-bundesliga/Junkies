@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-16T01:39:17Z",
+ "abgerufen": "2026-12-16T08:42:22Z",
  "kader": {
   "202239": [
    {
@@ -826,6 +826,11 @@
     "id": "8001",
     "name": "Lochoshvili",
     "marktwert": 4052294
+   },
+   {
+    "id": "11043",
+    "name": "Assignon",
+    "marktwert": 910870
    }
   ],
   "2543617": [
