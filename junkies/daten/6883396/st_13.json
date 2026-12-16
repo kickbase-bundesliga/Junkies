@@ -2,7 +2,7 @@
  "liga": "6883396",
  "spieltag": 13,
  "fertig": true,
- "abgerufen": "2026-12-15T15:52:23Z",
+ "abgerufen": "2026-12-16T01:48:50Z",
  "letzter_anstoss": "2026-12-13T18:30:00Z",
  "manager": [
   {
@@ -58,7 +58,7 @@
    "punkte": 547,
    "gesamt": 13661,
    "platz": 1,
-   "st_platz": 12,
+   "st_platz": 11,
    "teamwert": 285619341.0,
    "aufstellung_ids": [
     "6085",
@@ -173,7 +173,7 @@
    "punkte": 0,
    "gesamt": 10842,
    "platz": 10,
-   "st_platz": 13,
+   "st_platz": 12,
    "teamwert": 258664515.0,
    "aufstellung_ids": [
     "3019",
@@ -195,8 +195,8 @@
    "admin": true,
    "punkte": 0,
    "gesamt": 0,
-   "platz": 14,
-   "st_platz": 14,
+   "platz": 13,
+   "st_platz": 13,
    "teamwert": 0.0,
    "aufstellung_ids": []
   },
@@ -270,29 +270,6 @@
    ]
   },
   {
-   "id": "2780039",
-   "name": "olimtk",
-   "admin": false,
-   "punkte": 656,
-   "gesamt": 9999,
-   "platz": 13,
-   "st_platz": 11,
-   "teamwert": 132876633.0,
-   "aufstellung_ids": [
-    "72",
-    "2522",
-    "2373",
-    "10049",
-    "8307",
-    "3209",
-    "51",
-    "7684",
-    "78",
-    "2125",
-    "12262"
-   ]
-  },
-  {
    "id": "2803528",
    "name": "Raphael Matusiak",
    "admin": false,
@@ -314,6 +291,30 @@
     "2552",
     "10120"
    ]
+  },
+  {
+   "id": "2780039",
+   "name": "olimtk",
+   "admin": false,
+   "punkte": 656,
+   "gesamt": 9999,
+   "platz": 13,
+   "st_platz": 11,
+   "teamwert": 132876633.0,
+   "aufstellung_ids": [
+    "72",
+    "2522",
+    "2373",
+    "10049",
+    "8307",
+    "3209",
+    "51",
+    "7684",
+    "78",
+    "2125",
+    "12262"
+   ],
+   "ausgetreten": true
   }
  ],
  "aufstellungen": {
@@ -1233,77 +1234,6 @@
     }
    ]
   },
-  "2780039": {
-   "elf": [
-    {
-     "id": "51",
-     "name": "Khedira",
-     "verein": "40",
-     "punkte": 0
-    },
-    {
-     "id": "72",
-     "name": "Flekken",
-     "verein": "7",
-     "punkte": 149
-    },
-    {
-     "id": "78",
-     "name": "Hofmann",
-     "verein": "7",
-     "punkte": 0
-    },
-    {
-     "id": "2125",
-     "name": "Beste",
-     "verein": "5",
-     "punkte": 257
-    },
-    {
-     "id": "2373",
-     "name": "Kabak",
-     "verein": "14",
-     "punkte": 0
-    },
-    {
-     "id": "2522",
-     "name": "Raum",
-     "verein": "43",
-     "punkte": 159
-    },
-    {
-     "id": "3209",
-     "name": "Engelhardt",
-     "verein": "5",
-     "punkte": 75
-    },
-    {
-     "id": "7684",
-     "name": "Aebischer",
-     "verein": "40",
-     "punkte": 17
-    },
-    {
-     "id": "8307",
-     "name": "Sano",
-     "verein": "18",
-     "punkte": 24
-    },
-    {
-     "id": "10049",
-     "name": "Behrens",
-     "verein": "13",
-     "punkte": -25
-    },
-    {
-     "id": "12262",
-     "name": "Millgramm",
-     "verein": "29",
-     "punkte": 0
-    }
-   ],
-   "bank": []
-  },
   "2803528": {
    "elf": [
     {
@@ -1381,6 +1311,77 @@
      "punkte": 30
     }
    ]
+  },
+  "2780039": {
+   "elf": [
+    {
+     "id": "51",
+     "name": "Khedira",
+     "verein": "40",
+     "punkte": 0
+    },
+    {
+     "id": "72",
+     "name": "Flekken",
+     "verein": "7",
+     "punkte": 149
+    },
+    {
+     "id": "78",
+     "name": "Hofmann",
+     "verein": "7",
+     "punkte": 0
+    },
+    {
+     "id": "2125",
+     "name": "Beste",
+     "verein": "5",
+     "punkte": 257
+    },
+    {
+     "id": "2373",
+     "name": "Kabak",
+     "verein": "14",
+     "punkte": 0
+    },
+    {
+     "id": "2522",
+     "name": "Raum",
+     "verein": "43",
+     "punkte": 159
+    },
+    {
+     "id": "3209",
+     "name": "Engelhardt",
+     "verein": "5",
+     "punkte": 75
+    },
+    {
+     "id": "7684",
+     "name": "Aebischer",
+     "verein": "40",
+     "punkte": 17
+    },
+    {
+     "id": "8307",
+     "name": "Sano",
+     "verein": "18",
+     "punkte": 24
+    },
+    {
+     "id": "10049",
+     "name": "Behrens",
+     "verein": "13",
+     "punkte": -25
+    },
+    {
+     "id": "12262",
+     "name": "Millgramm",
+     "verein": "29",
+     "punkte": 0
+    }
+   ],
+   "bank": []
   }
  }
 }
