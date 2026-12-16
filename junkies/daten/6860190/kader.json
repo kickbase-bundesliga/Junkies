@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-16T08:50:32Z",
+ "abgerufen": "2026-12-16T16:30:09Z",
  "kader": {
   "418331": [
    {
@@ -205,6 +205,11 @@
     "id": "7463",
     "name": "Onyeka",
     "marktwert": 8168035
+   },
+   {
+    "id": "6183",
+    "name": "Futkeu",
+    "marktwert": 6240131
    }
   ],
   "1212731": [
@@ -416,6 +421,11 @@
     "id": "6300",
     "name": "Ouédraogo",
     "marktwert": 947651
+   },
+   {
+    "id": "15181",
+    "name": "Leszczynski",
+    "marktwert": 500000
    }
   ],
   "1502756": [

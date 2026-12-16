@@ -24226,6 +24226,20 @@
    "art": 1,
    "preis": 2565656,
    "zeit": "2026-12-11T13:39:03Z"
+  },
+  {
+   "spieler_id": "14251",
+   "spieler": "Saibari",
+   "art": 1,
+   "preis": 6236558,
+   "zeit": "2026-12-16T14:17:20Z"
+  },
+  {
+   "spieler_id": "2449",
+   "spieler": "Hwang",
+   "art": 1,
+   "preis": 4565658,
+   "zeit": "2026-12-16T09:20:54Z"
   }
  ]
 }

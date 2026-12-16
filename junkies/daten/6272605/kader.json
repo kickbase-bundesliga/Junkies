@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-16T08:42:22Z",
+ "abgerufen": "2026-12-16T16:22:06Z",
  "kader": {
   "202239": [
    {
@@ -1119,6 +1119,16 @@
     "id": "8252",
     "name": "Krattenmacher",
     "marktwert": 7090317
+   },
+   {
+    "id": "2449",
+    "name": "Hwang",
+    "marktwert": 2872654
+   },
+   {
+    "id": "14251",
+    "name": "Saibari",
+    "marktwert": 5203006
    }
   ]
  }

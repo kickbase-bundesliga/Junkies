@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-16T08:44:46Z",
+ "abgerufen": "2026-12-16T16:24:29Z",
  "kader": {
   "338218": [
    {
@@ -103,11 +103,6 @@
     "id": "10004",
     "name": "Ebnoutalib",
     "marktwert": 25948659
-   },
-   {
-    "id": "1689",
-    "name": "Henrichs",
-    "marktwert": 7046621
    },
    {
     "id": "7723",
@@ -376,6 +371,11 @@
     "id": "11186",
     "name": "Maluze",
     "marktwert": 7744299
+   },
+   {
+    "id": "9698",
+    "name": "Fábio Silva",
+    "marktwert": 14513071
    }
   ],
   "1622434": [
@@ -710,11 +710,6 @@
     "marktwert": 7081674
    },
    {
-    "id": "1811",
-    "name": "Gouweleeuw",
-    "marktwert": 2659555
-   },
-   {
     "id": "2887",
     "name": "Dōan",
     "marktwert": 8176422
@@ -810,6 +805,11 @@
     "id": "7350",
     "name": "Stange",
     "marktwert": 840046
+   },
+   {
+    "id": "3102",
+    "name": "Rothe",
+    "marktwert": 4848641
    }
   ],
   "2646552": [

@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-16T08:47:34Z",
+ "abgerufen": "2026-12-16T16:27:14Z",
  "kader": {
   "769136": [
    {
@@ -525,6 +525,11 @@
     "id": "2068",
     "name": "Zagadou",
     "marktwert": 2290203
+   },
+   {
+    "id": "670",
+    "name": "Karaman",
+    "marktwert": 7634801
    }
   ],
   "1688417": [
@@ -669,6 +674,11 @@
     "id": "14425",
     "name": "Møller Wolfe",
     "marktwert": 7519960
+   },
+   {
+    "id": "8222",
+    "name": "Sylla",
+    "marktwert": 2466190
    }
   ],
   "2171487": [
