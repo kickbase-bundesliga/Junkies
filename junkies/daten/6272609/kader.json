@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T00:22:37Z",
+ "abgerufen": "2026-12-17T12:00:44Z",
  "kader": {
   "338218": [
    {
@@ -11,11 +11,6 @@
     "id": "2030",
     "name": "Tietz",
     "marktwert": 25482274
-   },
-   {
-    "id": "1580",
-    "name": "Schwäbe",
-    "marktwert": 9442790
    },
    {
     "id": "7676",
@@ -61,6 +56,11 @@
     "id": "4563",
     "name": "Badé",
     "marktwert": 7236646
+   },
+   {
+    "id": "237",
+    "name": "Neuer",
+    "marktwert": 1103481
    }
   ],
   "478689": [
@@ -242,6 +242,11 @@
     "id": "7616",
     "name": "ter Horst",
     "marktwert": 6800193
+   },
+   {
+    "id": "1540",
+    "name": "Da Costa",
+    "marktwert": 6871027
    }
   ],
   "1408411": [

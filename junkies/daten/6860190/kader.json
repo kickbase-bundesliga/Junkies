@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T00:29:04Z",
+ "abgerufen": "2026-12-17T12:06:06Z",
  "kader": {
   "418331": [
    {
@@ -71,6 +71,11 @@
     "id": "11186",
     "name": "Maluze",
     "marktwert": 8138670
+   },
+   {
+    "id": "14241",
+    "name": "Medina",
+    "marktwert": 9637071
    }
   ],
   "699062": [
@@ -416,6 +421,11 @@
     "id": "15181",
     "name": "Leszczynski",
     "marktwert": 500000
+   },
+   {
+    "id": "15202",
+    "name": "Uno",
+    "marktwert": 4197754
    }
   ],
   "1502756": [
@@ -550,6 +560,11 @@
     "id": "9754",
     "name": "Bah",
     "marktwert": 12149636
+   },
+   {
+    "id": "8222",
+    "name": "Sylla",
+    "marktwert": 2639953
    }
   ],
   "1622434": [
@@ -684,6 +699,11 @@
     "id": "7616",
     "name": "ter Horst",
     "marktwert": 6800193
+   },
+   {
+    "id": "7242",
+    "name": "Gosens",
+    "marktwert": 5479504
    }
   ],
   "1688417": [
@@ -706,11 +726,6 @@
     "id": "493",
     "name": "Gregoritsch",
     "marktwert": 20204538
-   },
-   {
-    "id": "6292",
-    "name": "Hansen",
-    "marktwert": 11043471
    },
    {
     "id": "9683",
@@ -746,6 +761,11 @@
     "id": "2030",
     "name": "Tietz",
     "marktwert": 25482274
+   },
+   {
+    "id": "7325",
+    "name": "Baum",
+    "marktwert": 9481390
    }
   ],
   "1708012": [
@@ -880,6 +900,11 @@
     "id": "7696",
     "name": "Labrović",
     "marktwert": 500000
+   },
+   {
+    "id": "15256",
+    "name": "Wójcik",
+    "marktwert": 855444
    }
   ],
   "2171487": [
@@ -964,11 +989,6 @@
     "id": "7226",
     "name": "Kane",
     "marktwert": 45647495
-   },
-   {
-    "id": "2803",
-    "name": "Lemperle",
-    "marktwert": 6405342
    },
    {
     "id": "3284",

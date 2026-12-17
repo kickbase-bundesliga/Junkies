@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T00:25:45Z",
+ "abgerufen": "2026-12-17T12:03:21Z",
  "kader": {
   "769136": [
    {
@@ -329,6 +329,11 @@
     "id": "11043",
     "name": "Assignon",
     "marktwert": 1166972
+   },
+   {
+    "id": "6199",
+    "name": "Machino",
+    "marktwert": 4344344
    }
   ],
   "1576400": [
@@ -396,6 +401,11 @@
     "id": "8001",
     "name": "Lochoshvili",
     "marktwert": 4205934
+   },
+   {
+    "id": "3204",
+    "name": "Conté",
+    "marktwert": 10525162
    }
   ],
   "1623645": [
@@ -1004,6 +1014,11 @@
     "id": "8277",
     "name": "Becker",
     "marktwert": 5171576
+   },
+   {
+    "id": "6183",
+    "name": "Futkeu",
+    "marktwert": 6651689
    }
   ]
  }

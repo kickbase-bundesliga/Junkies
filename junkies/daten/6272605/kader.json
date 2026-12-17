@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T00:19:52Z",
+ "abgerufen": "2026-12-17T11:58:30Z",
  "kader": {
   "202239": [
    {
@@ -346,11 +346,6 @@
     "marktwert": 19095458
    },
    {
-    "id": "4598",
-    "name": "Juranović",
-    "marktwert": 500000
-   },
-   {
     "id": "11162",
     "name": "Avdullahu",
     "marktwert": 12819796
@@ -364,11 +359,6 @@
     "id": "1728",
     "name": "Nyland",
     "marktwert": 811540
-   },
-   {
-    "id": "11631",
-    "name": "Burger",
-    "marktwert": 10146022
    },
    {
     "id": "2148",
@@ -759,6 +749,11 @@
     "id": "13888",
     "name": "Doué",
     "marktwert": 6319286
+   },
+   {
+    "id": "11186",
+    "name": "Maluze",
+    "marktwert": 8138670
    }
   ],
   "2252575": [
