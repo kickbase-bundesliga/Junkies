@@ -2750,6 +2750,20 @@
    "art": 1,
    "preis": 19999999,
    "zeit": "2026-12-17T19:52:11Z"
+  },
+  {
+   "spieler_id": "2855",
+   "spieler": "Ache",
+   "art": 1,
+   "preis": 10999999,
+   "zeit": "2026-12-18T20:04:34Z"
+  },
+  {
+   "spieler_id": "7158",
+   "spieler": "Undav",
+   "art": 2,
+   "preis": 29997205,
+   "zeit": "2026-12-18T18:43:21Z"
   }
  ],
  "915846": [
@@ -5694,6 +5708,13 @@
    "art": 1,
    "preis": 19509636,
    "zeit": "2026-12-18T05:01:05Z"
+  },
+  {
+   "spieler_id": "173",
+   "spieler": "Tah",
+   "art": 2,
+   "preis": 31637995,
+   "zeit": "2026-12-18T18:34:16Z"
   }
  ],
  "1371179": [
@@ -7334,6 +7355,27 @@
    "art": 2,
    "preis": 4490343,
    "zeit": "2026-12-14T18:08:32Z"
+  },
+  {
+   "spieler_id": "10134",
+   "spieler": "Schmetgens",
+   "art": 2,
+   "preis": 4801146,
+   "zeit": "2026-12-18T18:55:56Z"
+  },
+  {
+   "spieler_id": "3029",
+   "spieler": "Ljubičić",
+   "art": 2,
+   "preis": 4181419,
+   "zeit": "2026-12-18T18:55:53Z"
+  },
+  {
+   "spieler_id": "1964",
+   "spieler": "Götze",
+   "art": 2,
+   "preis": 4500000,
+   "zeit": "2026-12-18T18:55:50Z"
   }
  ],
  "1406025": [
@@ -9786,6 +9828,62 @@
    "art": 2,
    "preis": 4344344,
    "zeit": "2026-12-17T17:29:18Z"
+  },
+  {
+   "spieler_id": "4296",
+   "spieler": "Pejčinović",
+   "art": 2,
+   "preis": 5528544,
+   "zeit": "2026-12-18T19:11:19Z"
+  },
+  {
+   "spieler_id": "18550",
+   "spieler": "Codjo-Evora",
+   "art": 2,
+   "preis": 8039429,
+   "zeit": "2026-12-18T19:10:22Z"
+  },
+  {
+   "spieler_id": "1964",
+   "spieler": "Götze",
+   "art": 1,
+   "preis": 4500000,
+   "zeit": "2026-12-18T18:55:50Z"
+  },
+  {
+   "spieler_id": "10004",
+   "spieler": "Ebnoutalib",
+   "art": 2,
+   "preis": 26142968,
+   "zeit": "2026-12-18T18:48:47Z"
+  },
+  {
+   "spieler_id": "8363",
+   "spieler": "Yilmaz",
+   "art": 2,
+   "preis": 500000,
+   "zeit": "2026-12-18T18:21:23Z"
+  },
+  {
+   "spieler_id": "1728",
+   "spieler": "Nyland",
+   "art": 2,
+   "preis": 635835,
+   "zeit": "2026-12-18T18:21:16Z"
+  },
+  {
+   "spieler_id": "2977",
+   "spieler": "Noll",
+   "art": 1,
+   "preis": 20000000,
+   "zeit": "2026-12-18T18:20:04Z"
+  },
+  {
+   "spieler_id": "2646",
+   "spieler": "Becker",
+   "art": 1,
+   "preis": 12500000,
+   "zeit": "2026-12-18T18:14:12Z"
   }
  ],
  "1576400": [
@@ -13369,6 +13467,20 @@
    "art": 2,
    "preis": 7070395,
    "zeit": "2026-12-17T22:35:54Z"
+  },
+  {
+   "spieler_id": "3089",
+   "spieler": "Ito",
+   "art": 2,
+   "preis": 6600094,
+   "zeit": "2026-12-18T19:09:17Z"
+  },
+  {
+   "spieler_id": "2646",
+   "spieler": "Becker",
+   "art": 2,
+   "preis": 12500000,
+   "zeit": "2026-12-18T18:14:12Z"
   }
  ],
  "1688417": [
@@ -17452,6 +17564,34 @@
    "art": 2,
    "preis": 21305066,
    "zeit": "2026-12-18T00:09:01Z"
+  },
+  {
+   "spieler_id": "2977",
+   "spieler": "Noll",
+   "art": 2,
+   "preis": 20000000,
+   "zeit": "2026-12-18T18:20:04Z"
+  },
+  {
+   "spieler_id": "7721",
+   "spieler": "Grüll",
+   "art": 2,
+   "preis": 20898255,
+   "zeit": "2026-12-18T17:21:52Z"
+  },
+  {
+   "spieler_id": "10112",
+   "spieler": "Jaquez",
+   "art": 2,
+   "preis": 8407826,
+   "zeit": "2026-12-18T17:18:37Z"
+  },
+  {
+   "spieler_id": "4654",
+   "spieler": "Kömür",
+   "art": 2,
+   "preis": 2381964,
+   "zeit": "2026-12-18T17:12:25Z"
   }
  ],
  "1923586": [
@@ -21116,6 +21256,27 @@
    "art": 1,
    "preis": 4444409,
    "zeit": "2026-12-10T09:25:49Z"
+  },
+  {
+   "spieler_id": "2476",
+   "spieler": "Lee",
+   "art": 1,
+   "preis": 30000000,
+   "zeit": "2026-12-18T17:34:12Z"
+  },
+  {
+   "spieler_id": "15181",
+   "spieler": "Leszczynski",
+   "art": 1,
+   "preis": 2800000,
+   "zeit": "2026-12-18T15:13:22Z"
+  },
+  {
+   "spieler_id": "6080",
+   "spieler": "Pavlović",
+   "art": 2,
+   "preis": 40289634,
+   "zeit": "2026-12-18T15:10:22Z"
   }
  ],
  "3250420": [
@@ -22329,6 +22490,13 @@
    "art": 2,
    "preis": 16160812,
    "zeit": "2026-12-17T17:00:48Z"
+  },
+  {
+   "spieler_id": "15472",
+   "spieler": "Daka",
+   "art": 2,
+   "preis": 3954905,
+   "zeit": "2026-12-18T18:49:53Z"
   }
  ]
 }
