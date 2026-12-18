@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T22:14:48Z",
+ "abgerufen": "2026-12-18T11:40:34Z",
  "kader": {
   "202239": [
    {
@@ -212,11 +212,6 @@
     "marktwert": 4899591
    },
    {
-    "id": "7320",
-    "name": "Scheller",
-    "marktwert": 12099024
-   },
-   {
     "id": "4296",
     "name": "Pejčinović",
     "marktwert": 5528544
@@ -302,6 +297,11 @@
     "id": "9440",
     "name": "Mane",
     "marktwert": 3208951
+   },
+   {
+    "id": "7167",
+    "name": "Lynen",
+    "marktwert": 1691889
    }
   ],
   "1451237": [
@@ -456,6 +456,11 @@
     "id": "3102",
     "name": "Rothe",
     "marktwert": 5260698
+   },
+   {
+    "id": "7320",
+    "name": "Scheller",
+    "marktwert": 12099024
    },
    {
     "id": "357",

@@ -5687,6 +5687,13 @@
    "art": 1,
    "preis": 20266552,
    "zeit": "2026-12-14T18:36:29Z"
+  },
+  {
+   "spieler_id": "3471",
+   "spieler": "Hložek",
+   "art": 1,
+   "preis": 19509636,
+   "zeit": "2026-12-18T05:01:05Z"
   }
  ],
  "1371179": [
@@ -13334,6 +13341,34 @@
    "art": 1,
    "preis": 16877000,
    "zeit": "2026-12-16T08:56:10Z"
+  },
+  {
+   "spieler_id": "8307",
+   "spieler": "Sano",
+   "art": 2,
+   "preis": 17960152,
+   "zeit": "2026-12-18T11:15:58Z"
+  },
+  {
+   "spieler_id": "7616",
+   "spieler": "ter Horst",
+   "art": 2,
+   "preis": 9900000,
+   "zeit": "2026-12-18T11:15:25Z"
+  },
+  {
+   "spieler_id": "2366",
+   "spieler": "Davies",
+   "art": 1,
+   "preis": 35788000,
+   "zeit": "2026-12-18T04:07:07Z"
+  },
+  {
+   "spieler_id": "2736",
+   "spieler": "Bensebaini",
+   "art": 2,
+   "preis": 7070395,
+   "zeit": "2026-12-17T22:35:54Z"
   }
  ],
  "1688417": [
@@ -17396,6 +17431,27 @@
    "art": 2,
    "preis": 5980551,
    "zeit": "2026-12-15T21:57:04Z"
+  },
+  {
+   "spieler_id": "7616",
+   "spieler": "ter Horst",
+   "art": 1,
+   "preis": 9900000,
+   "zeit": "2026-12-18T11:15:25Z"
+  },
+  {
+   "spieler_id": "417",
+   "spieler": "Zieler",
+   "art": 1,
+   "preis": 13569999,
+   "zeit": "2026-12-18T10:43:20Z"
+  },
+  {
+   "spieler_id": "7215",
+   "spieler": "Makengo",
+   "art": 2,
+   "preis": 21305066,
+   "zeit": "2026-12-18T00:09:01Z"
   }
  ],
  "1923586": [

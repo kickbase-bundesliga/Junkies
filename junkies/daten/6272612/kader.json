@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T22:19:38Z",
+ "abgerufen": "2026-12-18T11:45:27Z",
  "kader": {
   "769136": [
    {
@@ -195,6 +195,11 @@
     "id": "11186",
     "name": "Maluze",
     "marktwert": 8511310
+   },
+   {
+    "id": "3471",
+    "name": "Hložek",
+    "marktwert": 7670320
    }
   ],
   "1371179": [
@@ -477,11 +482,6 @@
     "marktwert": 11269977
    },
    {
-    "id": "8307",
-    "name": "Sano",
-    "marktwert": 17960152
-   },
-   {
     "id": "32",
     "name": "Karius",
     "marktwert": 16531659
@@ -500,11 +500,6 @@
     "id": "7717",
     "name": "Prass",
     "marktwert": 15359791
-   },
-   {
-    "id": "2736",
-    "name": "Bensebaini",
-    "marktwert": 7070395
    },
    {
     "id": "3089",
@@ -537,11 +532,6 @@
     "marktwert": 18849620
    },
    {
-    "id": "7616",
-    "name": "ter Horst",
-    "marktwert": 6943120
-   },
-   {
     "id": "2068",
     "name": "Zagadou",
     "marktwert": 2975751
@@ -550,6 +540,11 @@
     "id": "670",
     "name": "Karaman",
     "marktwert": 8022230
+   },
+   {
+    "id": "2366",
+    "name": "Davies",
+    "marktwert": 20675502
    }
   ],
   "1688417": [
@@ -557,11 +552,6 @@
     "id": "608",
     "name": "Füllkrug",
     "marktwert": 27828996
-   },
-   {
-    "id": "7215",
-    "name": "Makengo",
-    "marktwert": 21305066
    },
    {
     "id": "2714",
@@ -622,6 +612,16 @@
     "id": "9684",
     "name": "Claude-Maurice",
     "marktwert": 9497301
+   },
+   {
+    "id": "7616",
+    "name": "ter Horst",
+    "marktwert": 6943120
+   },
+   {
+    "id": "417",
+    "name": "Zieler",
+    "marktwert": 2108793
    }
   ],
   "1923586": [

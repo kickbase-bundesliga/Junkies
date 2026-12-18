@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T22:22:24Z",
+ "abgerufen": "2026-12-18T11:48:14Z",
  "kader": {
   "418331": [
    {
@@ -61,11 +61,6 @@
     "id": "11631",
     "name": "Burger",
     "marktwert": 9713976
-   },
-   {
-    "id": "7320",
-    "name": "Scheller",
-    "marktwert": 12099024
    },
    {
     "id": "11186",
@@ -269,11 +264,6 @@
     "marktwert": 13656753
    },
    {
-    "id": "2846",
-    "name": "Tillman",
-    "marktwert": 8146959
-   },
-   {
     "id": "13806",
     "name": "Seol",
     "marktwert": 1088024
@@ -287,6 +277,11 @@
     "id": "10120",
     "name": "Røssing-Lelesiit",
     "marktwert": 5890505
+   },
+   {
+    "id": "2498",
+    "name": "Baack",
+    "marktwert": 4273827
    }
   ],
   "1385068": [
@@ -475,11 +470,6 @@
     "marktwert": 3675608
    },
    {
-    "id": "737",
-    "name": "Waldschmidt",
-    "marktwert": 500000
-   },
-   {
     "id": "11680",
     "name": "Eichhorn",
     "marktwert": 1554897
@@ -560,6 +550,11 @@
     "id": "8222",
     "name": "Sylla",
     "marktwert": 2831003
+   },
+   {
+    "id": "4335",
+    "name": "Scherhant",
+    "marktwert": 16996875
    }
   ],
   "1622434": [
@@ -748,6 +743,11 @@
     "marktwert": 7404297
    },
    {
+    "id": "7320",
+    "name": "Scheller",
+    "marktwert": 12099024
+   },
+   {
     "id": "11043",
     "name": "Assignon",
     "marktwert": 1386478
@@ -828,6 +828,11 @@
     "id": "7350",
     "name": "Stange",
     "marktwert": 969493
+   },
+   {
+    "id": "3471",
+    "name": "Hložek",
+    "marktwert": 7670320
    }
   ],
   "1881506": [
@@ -1068,11 +1073,6 @@
     "marktwert": 19181703
    },
    {
-    "id": "2854",
-    "name": "Demirović",
-    "marktwert": 17403960
-   },
-   {
     "id": "8227",
     "name": "Vandevoordt",
     "marktwert": 22233054
@@ -1098,11 +1098,6 @@
     "marktwert": 13251680
    },
    {
-    "id": "9440",
-    "name": "Mane",
-    "marktwert": 3208951
-   },
-   {
     "id": "2214",
     "name": "Karazor",
     "marktwert": 5586301
@@ -1116,6 +1111,11 @@
     "id": "6201",
     "name": "Remberg",
     "marktwert": 500000
+   },
+   {
+    "id": "2125",
+    "name": "Beste",
+    "marktwert": 15646321
    }
   ]
  }

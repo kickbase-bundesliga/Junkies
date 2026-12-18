@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-17T22:17:02Z",
+ "abgerufen": "2026-12-18T11:42:49Z",
  "kader": {
   "338218": [
    {
@@ -792,16 +792,6 @@
     "marktwert": 4685114
    },
    {
-    "id": "15391",
-    "name": "Riedl",
-    "marktwert": 1571944
-   },
-   {
-    "id": "7350",
-    "name": "Stange",
-    "marktwert": 969493
-   },
-   {
     "id": "3102",
     "name": "Rothe",
     "marktwert": 5260698
@@ -882,6 +872,11 @@
     "id": "12763",
     "name": "Latte Lath",
     "marktwert": 1451703
+   },
+   {
+    "id": "7219",
+    "name": "Jóhannesson",
+    "marktwert": 2972343
    }
   ],
   "2729462": [
