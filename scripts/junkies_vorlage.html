@@ -232,14 +232,23 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
   };
 
   var REITER = [
+    {key: "rueckrunde", titel: "Liga 1 & 2"},
     {key: "quali", titel: "Liga A–C"},
     {key: "draft", titel: "14er Draft"},
     {key: "ko", titel: "Knock Out"},
     {key: "playoff", titel: "Playoff"},
     {key: "pokal", titel: "Pokal"},
+    {key: "historie", titel: "Historie"},
     {key: "regeln", titel: "Regeln"}
   ];
-  var zustand = {reiter: "quali", liga: 0, st: {}};
+  var HIST = null;   // gerade angezeigter Historien-Abschnitt (sonst null)
+  var sichtbar = function (r) {
+    if (r.key === "rueckrunde") return !!F.rueckrunde;
+    if (r.key === "quali") return !F.rueckrunde;        // ab der Rueckrunde steht Liga A-C in der Historie
+    if (r.key === "historie") return !!(D.historie && D.historie.length);
+    return true;
+  };
+  var zustand = {reiter: F.rueckrunde ? "rueckrunde" : "quali", liga: 0, st: {}, hist: 0};
 
   (function () {
     var v = 0;
@@ -249,7 +258,7 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
   $("#fuss").textContent = "Daten von Kickbase, berechnet am " + zeit(D.stand) + ". Admin-Accounts sind ausgeblendet. Bei Punktgleichheit liegt der geringere Teamwert vorn.";
 
   function reiterZeichnen() {
-    $("#reiter").innerHTML = REITER.map(function (r) {
+    $("#reiter").innerHTML = REITER.filter(sichtbar).map(function (r) {
       return '<button role="tab" data-r="' + r.key + '" aria-selected="' + (zustand.reiter === r.key) + '"' + (r.aus ? " disabled title=\"folgt später\"" : "") + ">" + esc(r.titel) + (r.aus ? " · bald" : "") + "</button>";
     }).join("");
   }
@@ -263,12 +272,13 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
     zeichnen();
   });
 
-  function stLeiste(key, max, aktiv) {
+  function stLeiste(key, max, aktiv, von) {
+    if (HIST) key = "h" + zustand.hist + ":" + key;
     var h = '<div class="leiste" data-st-leiste="' + key + '"><span class="label">Spieltag</span>';
-    for (var i = 1; i <= max; i++) h += '<button class="chip" data-st="' + i + '" aria-pressed="' + (i === aktiv) + '">' + i + "</button>";
+    for (var i = von || 1; i <= max; i++) h += '<button class="chip" data-st="' + i + '" aria-pressed="' + (i === aktiv) + '">' + i + "</button>";
     return h + "</div>";
   }
-  function stVon(key, max) { var s = zustand.st[key]; return s && s <= max ? s : max; }
+  function stVon(key, max, von) { if (HIST) key = "h" + zustand.hist + ":" + key; var s = zustand.st[key]; return s && s <= max && s >= (von || 1) ? s : max; }
   // laufender Spieltag mit Live-Punkten (noch nicht von Kickbase abgerechnet)
   function nachSt(st, vorl) {
     return st === vorl ? '<span class="pill warn" title="Live-Punkte, endgültig nach der Kickbase-Abrechnung">Spieltag ' + st + " · vorläufig</span>"
@@ -276,7 +286,7 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
   }
 
   // Managername als Link zum Profil
-  function mlink(name) { return '<button type="button" class="mname" data-profil="' + esc(name) + '">' + esc(name) + "</button>"; }
+  function mlink(name) { if (HIST) return esc(name); return '<button type="button" class="mname" data-profil="' + esc(name) + '">' + esc(name) + "</button>"; }
 
   // Spielfeld: Reihen von oben nach unten Sturm, Mittelfeld, Abwehr, Tor
   function spielfeld(ids, label) {
@@ -408,7 +418,7 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
     var namen = q.ligen.map(function (l) { return l.kurz; }).concat(["Quali-Übersicht"]);
     var li = zustand.liga;
     var st = stVon("quali", q.vorl || q.akt);
-    var h = '<div class="kopfzeile"><div><h1>Liga A–C</h1><p class="unterzeile">Hinrunde bis Spieltag ' + q.hinrunde_bis + " ist die Qualifikation. Platz 1–5 jeder Liga spielt die Rückrunde in Liga 1, Platz 6–10 in Liga 2, ab Platz 11 ist die Saison beendet.</p></div></div>";
+    var h = '<div class="kopfzeile"><div><h1>Liga A–C' + (HIST ? " · Hinrunde " + esc(HIST.saison) : "") + '</h1><p class="unterzeile">Hinrunde bis Spieltag ' + q.hinrunde_bis + " ist die Qualifikation. Platz 1–5 jeder Liga spielt die Rückrunde in Liga 1, Platz 6–10 in Liga 2, ab Platz 11 ist die Saison beendet.</p></div></div>";
     h += '<div class="leiste" id="liga-wahl">' + namen.map(function (n, i) { return '<button class="chip" data-liga="' + i + '" aria-pressed="' + (i === li) + '">' + esc(n) + "</button>"; }).join("") + "</div>";
     h += stLeiste("quali", q.vorl || q.akt, st);
     if (li < q.ligen.length) {
@@ -417,7 +427,7 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
       h += '<div class="raster"><section class="flaeche"><div class="kopfzeile"><h2>' + esc(l.name) + "</h2>" + nachSt(st, l.vorl) + "</div>" +
         tabelleHtml(zeilen, {vorher: l.tabellen[st - 1], zone: function (z) { return z.platz <= 5 ? "z1" : z.platz <= 10 ? "z2" : "z3"; }}) +
         '<div class="legende"><span><i style="background:var(--lime)"></i>Liga 1</span><span><i style="background:var(--zone2)"></i>Liga 2</span><span><i style="background:var(--bad)"></i>ausgeschieden</span></div></section>' +
-        '<section class="flaeche">' + abgabeHtml(l.abgaben[st]) + "</section></div>" + elfenHtml(q, st);
+        (l.abgaben ? '<section class="flaeche">' + abgabeHtml(l.abgaben[st]) + "</section>" : "") + "</div>" + elfenHtml(q, st);
     } else {
       var u = q.uebersicht[st];
       var spalte = function (titel, kl, liste, zusatz) {
@@ -427,6 +437,35 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
       h += '<div class="quali-spalten">' + spalte("Liga 1", "", u.liga1, "Platz 1–5 aus A, B und C") + spalte("Liga 2", "z2", u.liga2, "Platz 6–10 aus A, B und C") + spalte("Ausgeschieden", "z3", u.raus, "ab Platz 11") + "</div>";
       h += '<p class="unterzeile">Zwischenstand nach Spieltag ' + st + ". Sortiert nach Gesamtpunkten über alle drei Ligen.</p>";
     }
+    return h;
+  }
+
+  // ---------------------------------------------------------- Reiter: Liga 1 & 2 (Rueckrunde)
+  function zeichneRueckrunde() {
+    var r = F.rueckrunde, li = Math.min(zustand.liga, r.ligen.length - 1);
+    var bis = r.vorl || r.akt, st = stVon("rueck", bis, r.von);
+    var h = '<div class="kopfzeile"><div><h1>Liga 1 & 2' + (HIST ? " · " + esc(HIST.saison) : "") + '</h1><p class="unterzeile">Rückrunde ab Spieltag ' + r.von + ": Platz 1–5 jeder Liga A–C spielt in Liga 1, Platz 6–10 in Liga 2. Neuer Draft, Kickbase-Punkte ab Spieltag " + r.von + ".</p></div></div>";
+    h += '<div class="leiste" id="liga-wahl">' + r.ligen.map(function (l, i) { return '<button class="chip" data-liga="' + i + '" aria-pressed="' + (i === li) + '">' + esc(l.kurz) + "</button>"; }).join("") + "</div>";
+    h += stLeiste("rueck", bis, st, r.von);
+    var l = r.ligen[li], zeilen = l.tabellen[st] || [];
+    h += '<div class="raster"><section class="flaeche"><div class="kopfzeile"><h2>' + esc(l.name) + "</h2>" + nachSt(st, l.vorl) + "</div>" +
+      tabelleHtml(zeilen, {vorher: l.tabellen[st - 1], zone: function (z) { return z.platz === 1 ? "z1" : ""; }}) + "</section>" +
+      (l.abgaben ? '<section class="flaeche">' + abgabeHtml(l.abgaben[st]) + "</section>" : "") + "</div>" + elfenHtml(r, st);
+    return h;
+  }
+
+  // ---------------------------------------------------------- Reiter: Historie
+  var HIST_TITEL = {rueckrunde: "Liga 1 & 2", quali: "Liga A–C", draft: "14er Draft", ko: "Knock Out", playoff: "Playoff", pokal: "Pokal"};
+  function zeichneHistorie() {
+    var liste = D.historie, hi = Math.min(zustand.hist, liste.length - 1), e = liste[hi];
+    var keys = Object.keys(HIST_TITEL).filter(function (k) { return e.formate[k]; });
+    var fk = keys.indexOf(zustand.histFormat) >= 0 ? zustand.histFormat : keys[0];
+    var h = '<div class="kopfzeile"><div><h1>Historie</h1><p class="unterzeile">Abgeschlossene Abschnitte, dauerhaft gespeichert' + (e.endgueltig ? "" : " (wird bis zum Ende der Nachkontrolle noch aktualisiert)") + ".</p></div></div>";
+    h += '<div class="leiste">' + liste.map(function (x, i) { return '<button class="chip" data-hist="' + i + '" aria-pressed="' + (i === hi) + '">' + esc(x.saison) + " · " + esc(x.abschnitt) + "</button>"; }).join("") + "</div>";
+    if (keys.length > 1) h += '<div class="leiste">' + keys.map(function (k) { return '<button class="chip" data-histformat="' + k + '" aria-pressed="' + (k === fk) + '">' + HIST_TITEL[k] + "</button>"; }).join("") + "</div>";
+    if (!fk) return h + '<p class="leer">Keine Daten.</p>';
+    var altF = F; F = e.formate; HIST = e;
+    try { h += ZEICHNER[fk](); } finally { F = altF; HIST = null; }
     return h;
   }
 
@@ -556,7 +595,7 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
 
   function zeichneRegeln() {
     var R = [
-      ["Liga A–C", ["Halbserie, Live-Draft mit 6 Runden im Snake-Modus (Reihenfolge gelost)", "Budget 150 Mio., Kader 16, max. 3 Spieler je Verein, Erfolgsboni aus, Underpay nicht erlaubt", "Hinrunde bis Spieltag 15 ist die Qualifikation: Platz 1–5 jeder Liga → Liga 1, Platz 6–10 → Liga 2, ab Platz 11 raus. Neuer Draft zur Rückrunde", "Wer an einem Spieltag 1000+ Punkte holt, verkauft mindestens einen seiner Top 3 an den Markt (bei Punktgleichheit mit Platz 3 zählen alle punktgleichen Spieler als Top 3) bis 22 Uhr am Tag nach der Spieltagsabrechnung (Regelfall Dienstag 22 Uhr, englische Woche Freitag 20 Uhr)", "Schon vorher an den Markt verkauft zählt. Ging ein Top-3-Spieler an einen anderen Manager, zählt das nicht, dann muss einer aus den Top 4 an den Markt", "Zu spät verkauft: Strafe = Marktwertgewinn seit der Frist + 250.000 € je weiteren angefangenen Tag", "Gedraftete Spieler bis zum Trade-Start halten, außer bei offiziell bestätigter längerer Verletzung"]],
+      ["Liga A–C", ["Halbserie, Live-Draft mit 6 Runden im Snake-Modus (Reihenfolge gelost)", "Budget 150 Mio., Kader 16, max. 3 Spieler je Verein, Erfolgsboni aus, Underpay nicht erlaubt", "Hinrunde bis Spieltag " + ((F.quali || {}).hinrunde_bis || 14) + " ist die Qualifikation: Platz 1–5 jeder Liga → Liga 1, Platz 6–10 → Liga 2, ab Platz 11 raus. Neuer Draft zur Rückrunde", "Wer an einem Spieltag 1000+ Punkte holt, verkauft mindestens einen seiner Top 3 an den Markt (bei Punktgleichheit mit Platz 3 zählen alle punktgleichen Spieler als Top 3) bis 22 Uhr am Tag nach der Spieltagsabrechnung (Regelfall Dienstag 22 Uhr, englische Woche Freitag 20 Uhr)", "Schon vorher an den Markt verkauft zählt. Ging ein Top-3-Spieler an einen anderen Manager, zählt das nicht, dann muss einer aus den Top 4 an den Markt", "Zu spät verkauft: Strafe = Marktwertgewinn seit der Frist + 250.000 € je weiteren angefangenen Tag", "Gedraftete Spieler bis zum Trade-Start halten, außer bei offiziell bestätigter längerer Verletzung"]],
       ["14er Draft Liga", ["Full Season, Draft mit 14 Runden, Ligastart direkt nach Finalisierung des Drafts", "Budget 180 Mio., Kader 15, max. 3 Spieler je Verein, Boni aus, Underpay verboten", "Der Spieltagssieger gibt seine Top 3 an den Gesamtletzten ab: der Sieger sperrt einen per Veto, der Letzte pickt aus den anderen beiden einen zum Marktwert", "Alle anderen mit 1000+ Punkten verkaufen mindestens einen ihrer Top 3 (bei Punktgleichheit mit Platz 3 zählen alle punktgleichen Spieler) bis Dienstag 22 Uhr (englische Woche Freitag 20 Uhr)", "Zu spät verkauft: Strafe = Marktwertgewinn seit der Frist + 250.000 € je weiteren angefangenen Tag", "Gepickte Spieler bis Ligastart nur bei Verletzung, Sperre oder Liga-Austritt verkaufen. Trading nur im Ligachat auf Discord oder in der App"]],
       ["Knock Out Liga", ["Full Season, 200 Mio., Kader 15, max. 3 Spieler je Verein, Underpay und Boni aus", "Spieltag 1–4 Roll On, danach fliegt nach Spieltag 5, 7, 9, 11, 13, 15, 18, 20, 22, 24, 26, 28 und 30 der Letzte der Gesamttabelle raus", "Gleichstand: der Manager mit dem geringeren Teamwert bleibt drin", "Steigt jemand freiwillig aus, entfällt der nächste Rauswurf", "Ab Spieltag 31 spielen 4 Manager um den Titel, es zählen weiter die Gesamtpunkte der Saison"]],
       ["Playoff Liga", ["Full Season, 200 Mio., Kader 14, max. 2 Spieler je Verein, Boni und Underpay aus", "Hauptrunde bis Spieltag 18, die Tabelle ergibt die Setzliste (Gleichstand: geringerer Teamwert vorn)", "Achtelfinale ST 19–21 und Viertelfinale ST 22–24 im Best of 3, Halbfinale ST 25–29, Finale und Spiel um Platz 3 ST 30–34 im Best of 5", "Ein Spiel ist ein Spieltag, mehr Punkte gewinnt. Bei gleichen Punkten gewinnt der geringere Teamwert", "Fester Turnierbaum: 1–16, 8–9, 4–13, 5–12, 2–15, 7–10, 3–14, 6–11"]]
@@ -567,14 +606,14 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
   }
 
   // ---------------------------------------------------------- Managerprofil
-  var FORMAT_NAMEN = {quali: "Liga A–C", draft: "14er Draft", ko: "Knock Out", playoff: "Playoff"};
+  var FORMAT_NAMEN = {rueckrunde: "Liga 1 & 2", quali: "Liga A–C", draft: "14er Draft", ko: "Knock Out", playoff: "Playoff"};
   function profilFormate(name) {
     // -> [{key, titel, fmt, tab: {st: Zeile}}] fuer alle Formate, in denen der Manager vorkommt
     var aus = [];
-    ["quali", "draft", "ko", "playoff"].forEach(function (key) {
+    ["rueckrunde", "quali", "draft", "ko", "playoff"].forEach(function (key) {
       var f = F[key];
       if (!f) return;
-      var quellen = key === "quali" ? f.ligen.map(function (l) { return [l.tabellen, l.kurz]; }) : [[f.tabellen, null]];
+      var quellen = key === "quali" || key === "rueckrunde" ? f.ligen.map(function (l) { return [l.tabellen, l.kurz]; }) : [[f.tabellen, null]];
       quellen.forEach(function (q) {
         var tab = {};
         Object.keys(q[0] || {}).forEach(function (st) {
@@ -633,12 +672,13 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
     return h;
   }
 
-  var ZEICHNER = {pokal: zeichnePokal, quali: zeichneQuali, draft: zeichneDraft, ko: zeichneKo, playoff: zeichnePlayoff, regeln: zeichneRegeln};
+  var ZEICHNER = {historie: zeichneHistorie, rueckrunde: zeichneRueckrunde, pokal: zeichnePokal, quali: zeichneQuali, draft: zeichneDraft, ko: zeichneKo, playoff: zeichnePlayoff, regeln: zeichneRegeln};
   function zeichnen() {
     reiterZeichnen();
     if (zustand.profil) { $("#inhalt").innerHTML = zeichneProfil(); return; }
     var f = ZEICHNER[zustand.reiter] || zeichneQuali;
-    $("#inhalt").innerHTML = F[zustand.reiter] || zustand.reiter === "regeln" ? f() : '<p class="leer">Keine Daten.</p>';
+    var ok = F[zustand.reiter] || zustand.reiter === "regeln" || (zustand.reiter === "historie" && D.historie && D.historie.length);
+    $("#inhalt").innerHTML = ok ? f() : '<p class="leer">Keine Daten.</p>';
   }
   $("#inhalt").addEventListener("click", function (e) {
     var pr = e.target.closest("[data-profil]");
@@ -650,11 +690,14 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
     if (!b) return;
     if (b.dataset.st) { zustand.st[b.closest("[data-st-leiste]").dataset.stLeiste] = +b.dataset.st; zeichnen(); }
     else if (b.dataset.gruppe) { zustand.gruppe = b.dataset.gruppe; speicher.schreiben("gruppe", zustand.gruppe); zeichnen(); }
+    else if (b.dataset.hist != null) { zustand.hist = +b.dataset.hist; zeichnen(); }
+    else if (b.dataset.histformat) { zustand.histFormat = b.dataset.histformat; zeichnen(); }
     else if (b.dataset.liga != null) { zustand.liga = +b.dataset.liga; speicher.schreiben("liga", zustand.liga); zeichnen(); }
   });
 
   var start = (location.hash || "").slice(1) || speicher.lesen("reiter");
-  if (start && ZEICHNER[start]) zustand.reiter = start;
+  if (start && ZEICHNER[start] && REITER.some(function (r) { return r.key === start && sichtbar(r); })) zustand.reiter = start;
+  else if (start === "quali" && F.rueckrunde) zustand.reiter = "historie";
   zustand.gruppe = speicher.lesen("gruppe");
   var l = +speicher.lesen("liga"); if (l >= 0 && l <= 3) zustand.liga = l;
   zeichnen();

@@ -205,6 +205,33 @@ def behalten(alt, neu):
                 neu["aufstellungen"].setdefault(m["id"], auf)
 
 
+def reset_schutz(alt, manager):
+    """Erneuter Abruf eines schon fertigen Spieltags (Nachkontrolle, "Alle neu holen"): Wurde die Liga
+    inzwischen zurueckgesetzt oder umgefuellt (Rueckrunde, neue Saison), liefert Kickbase fuer diesen
+    Spieltag neue Mitglieder bzw. 0 Punkte. Dann gilt der gespeicherte Stand:
+      - Manager, die beim ersten Abruf nicht in der Liga waren, kommen nicht dazu
+      - wer jetzt 0 Gesamtpunkte hat, vorher aber nicht, behaelt seinen alten Eintrag
+    -> (Managerliste, Menge der IDs mit altem Eintrag)"""
+    if not alt or not alt.get("fertig"):
+        return manager, set()
+    vorher = {m["id"]: m for m in alt.get("manager", [])}
+    neu, geschuetzt, weg = [], set(), 0
+    for m in manager:
+        a = vorher.get(m["id"])
+        if a is None:
+            weg += 1
+            continue
+        if not m.get("gesamt") and a.get("gesamt"):
+            neu.append({k: v for k, v in a.items() if k != "ausgetreten"})
+            geschuetzt.add(m["id"])
+        else:
+            neu.append(m)
+    if weg or geschuetzt:
+        print("  ST %s: Liga offenbar zurueckgesetzt/umgefuellt - gespeicherter Stand bleibt "
+              "(%d neue Manager ignoriert, %d alte Eintraege behalten)" % (alt.get("spieltag"), weg, len(geschuetzt)))
+    return neu, geschuetzt
+
+
 # ---------------------------------------------------------------- Ablauf
 
 def liga_sammeln(api, liga, plan, admin_ids, alles):
@@ -221,15 +248,20 @@ def liga_sammeln(api, liga, plan, admin_ids, alles):
         info = plan.get(st, {})
         if not muss_holen(alt, info, alles):
             continue
-        manager = wertung(api, lid, st, admin_ids)
+        manager, geschuetzt = reset_schutz(alt, wertung(api, lid, st, admin_ids))
         eintrag = {"liga": lid, "spieltag": st, "fertig": bool(info.get("fertig")),
                    "abgerufen": jetzt().strftime("%Y-%m-%dT%H:%M:%SZ"),
                    "letzter_anstoss": info.get("letzter"), "manager": manager}
         if info.get("fertig"):
             # Aufstellungen aller Manager (Profile, Elfen des Spieltags; bei Liga A-C/Draft auch Top 3)
             eintrag["aufstellungen"] = {}
+            alt_auf = (alt or {}).get("aufstellungen") or {}
             for m in manager:
-                if not m["admin"]:
+                if m["admin"]:
+                    continue
+                if m["id"] in geschuetzt and m["id"] in alt_auf:
+                    eintrag["aufstellungen"][m["id"]] = alt_auf[m["id"]]
+                else:
                     eintrag["aufstellungen"][m["id"]] = aufstellung(api, lid, m["id"], st)
         behalten(alt, eintrag)
         schreiben(pfad, eintrag)
@@ -351,6 +383,10 @@ def main():
             print("  FEHLER: %s" % e)
     if not args.liga:
         pokal_sammeln(cfg)
+        # abgeschlossene Abschnitte (Hinrunde, Saison) dauerhaft sichern
+        from junkies_auswerten import historie_sichern
+        for pfad in historie_sichern():
+            print("Historie gesichert: %s" % pfad)
     print("\nFertig. Daten liegen in %s" % DATEN)
 
 

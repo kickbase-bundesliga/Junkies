@@ -52,7 +52,7 @@
       }
     }
   ],
-  "hinrunde_bis": 15,
+  "hinrunde_bis": 14,
   "abgabe": {
     "grenze_punkte": 1000,
     "strafe_pro_tag": 250000,

@@ -610,24 +610,41 @@ def auswerten(jetzt=None):
     cfg = lesen(CONFIG)
     plan = lesen(os.path.join(DATEN, "spielplan.json"), {})
     erg = {"saison": cfg.get("saison"), "stand": iso(jetzt), "formate": {}}
-    quali = []
+    quali, rueck = [], []
+    hb = cfg["hinrunde_bis"]
     akt_gesamt = 0
     spieler = lesen(os.path.join(DATEN, "spieler.json"), {})
     alle_sts = {}
     for liga in cfg["ligen"]:
         sts = spieltage_laden(liga["id"])
-        alle_sts.setdefault(liga["format"], []).append(sts)
+        if liga["format"] != "quali":
+            alle_sts.setdefault(liga["format"], []).append(sts)
         fertig = [st for st in sorted(sts) if sts[st].get("fertig")]
         akt = fertig[-1] if fertig else 0
         akt_gesamt = max(akt_gesamt, akt)
         fmt = liga["format"]
         namen = liga["namen"]
         if fmt == "quali":
-            name = namen["hinrunde"] if akt <= cfg["hinrunde_bis"] else (namen.get("rueckrunde") or namen["hinrunde"])
-            quali.append({"id": liga["id"], "name": name, "kurz": name.replace("Junkies ", ""), "akt": akt,
-                          "vorl": vorl_von(sts, akt),
-                          "tabellen": {st: tabelle(sts[st]) for st in sorted(sts)},
-                          "abgaben": {st: abgabeliste(liga, st, sts, plan, cfg, jetzt, fmt) for st in fertig}})
+            # Hinrunde (Qualifikation, Liga A-C) und Rueckrunde (Liga 1/2) getrennt; die Liga-ID bleibt gleich
+            sts_h = {st: d for st, d in sts.items() if st <= hb}
+            sts_r = {st: d for st, d in sts.items() if st > hb}
+            alle_sts.setdefault("quali", []).append(sts_h)
+            akt_h = max([st for st in fertig if st <= hb] or [0])
+            name = namen["hinrunde"]
+            quali.append({"id": liga["id"], "name": name, "kurz": name.replace("Junkies ", ""), "akt": akt_h,
+                          "vorl": vorl_von(sts_h, akt_h),
+                          "tabellen": {st: tabelle(sts_h[st]) for st in sorted(sts_h)},
+                          "abgaben": {st: abgabeliste(liga, st, sts, plan, cfg, jetzt, fmt)
+                                      for st in fertig if st <= hb}})
+            if namen.get("rueckrunde") and sts_r:
+                alle_sts.setdefault("rueckrunde", []).append(sts_r)
+                akt_r = max([st for st in fertig if st > hb] or [hb])
+                name = namen["rueckrunde"]
+                rueck.append({"id": liga["id"], "name": name, "kurz": name.replace("Junkies ", ""), "akt": akt_r,
+                              "vorl": vorl_von(sts_r, akt_r),
+                              "tabellen": {st: tabelle(sts_r[st]) for st in sorted(sts_r)},
+                              "abgaben": {st: abgabeliste(liga, st, sts, plan, cfg, jetzt, fmt)
+                                          for st in fertig if st > hb}})
         elif fmt == "draft":
             erg["formate"]["draft"] = {"id": liga["id"], "name": namen["saison"], "akt": akt,
                                        "vorl": vorl_von(sts, akt),
@@ -644,6 +661,10 @@ def auswerten(jetzt=None):
         erg["formate"]["quali"] = {"ligen": quali, "akt": akt_q, "vorl": vorl_q, "hinrunde_bis": cfg["hinrunde_bis"],
                                    "uebersicht": {st: quali_uebersicht(quali, st)
                                                   for st in range(1, (vorl_q or akt_q) + 1)}}
+    rueck = [l for l in rueck if l["akt"] > hb or l["vorl"]]
+    if rueck:
+        erg["formate"]["rueckrunde"] = {"ligen": rueck, "von": hb + 1, "akt": max(l["akt"] for l in rueck),
+                                        "vorl": max([l["vorl"] for l in rueck if l.get("vorl")] or [0]) or None}
     p = pokal(cfg, plan)
     if p:
         erg["formate"]["pokal"] = p
@@ -671,7 +692,78 @@ def auswerten(jetzt=None):
                 erg["spieler"].setdefault(pid, [pid, None, ""])
     erg["spieltag"] = akt_gesamt
     erg["fristen"] = {st: iso(frist(st, plan, cfg)[0]) for st in range(1, akt_gesamt + 2)}
+    erg["historie"] = historie_laden()
     return erg
+
+
+# ---------------------------------------------------------------- Historie
+
+HISTORIE = os.path.join(DATEN, "historie")
+NACHKONTROLLE_H = 48
+
+
+def _fuer_historie(f):
+    """Format-Objekt ohne Aufstellungen und Abgaben (zu gross, nur fuer die laufende Saison)."""
+    f = {k: v for k, v in f.items() if k not in ("aufstellungen",)}
+    if "ligen" in f:
+        f["ligen"] = [{k: v for k, v in l.items() if k != "abgaben"} for l in f["ligen"]]
+    return f
+
+
+def historie_sichern(jetzt=None):
+    """Abgeschlossene Abschnitte dauerhaft ablegen (junkies/daten/historie/<Saison>/<abschnitt>.json),
+    damit sie erhalten bleiben, wenn Ligen zurueckgesetzt oder in der neuen Saison wiederverwendet werden.
+      - hinrunde: Liga A-C, sobald der letzte Hinrunden-Spieltag in allen drei Ligen fertig ist
+      - saison:   alle Formate, sobald der letzte Spieltag der Saison fertig ist
+    Bis die Nachkontrolle (48 h) vorbei ist, wird die Datei aktualisiert, danach ist sie endgueltig."""
+    jetzt = jetzt or dt.datetime.now(UTC)
+    cfg = lesen(CONFIG)
+    plan = lesen(os.path.join(DATEN, "spielplan.json"), {})
+    if not plan:
+        return []
+    erg = auswerten(jetzt)
+    slug = (cfg.get("saison") or "saison").replace("/", "-")
+
+    def endgueltig(st):
+        info = plan.get(str(st)) or {}
+        ab = zeit(info.get("fertig_ab"))
+        return bool(ab and jetzt >= ab + dt.timedelta(hours=NACHKONTROLLE_H))
+
+    abschnitte = []
+    q = erg["formate"].get("quali")
+    hb = cfg["hinrunde_bis"]
+    if q and q["ligen"] and all(l["akt"] >= hb for l in q["ligen"]):
+        abschnitte.append(("hinrunde", "Hinrunde", hb, {"quali": _fuer_historie(q)}))
+    letzter = max(int(st) for st in plan)
+    if (plan.get(str(letzter)) or {}).get("fertig"):
+        abschnitte.append(("saison", "Saison", letzter,
+                           {k: _fuer_historie(v) for k, v in erg["formate"].items() if k != "quali"}))
+    geschrieben = []
+    for key, titel, bis, formate in abschnitte:
+        pfad = os.path.join(HISTORIE, slug, key + ".json")
+        alt = lesen(pfad)
+        if alt and alt.get("endgueltig"):
+            continue
+        eintrag = {"saison": cfg.get("saison"), "abschnitt": titel, "bis_st": bis, "gesichert": iso(jetzt),
+                   "endgueltig": endgueltig(bis), "formate": formate}
+        os.makedirs(os.path.dirname(pfad), exist_ok=True)
+        with open(pfad, "w", encoding="utf-8") as f:
+            json.dump(eintrag, f, ensure_ascii=False, separators=(",", ":"), default=str)
+        geschrieben.append(pfad)
+    return geschrieben
+
+
+def historie_laden():
+    """Alle gesicherten Abschnitte, neueste zuerst."""
+    aus = []
+    if not os.path.isdir(HISTORIE):
+        return aus
+    for saison in sorted(os.listdir(HISTORIE), reverse=True):
+        for key in ("saison", "hinrunde"):
+            d = lesen(os.path.join(HISTORIE, saison, key + ".json"))
+            if d:
+                aus.append(d)
+    return aus
 
 
 if __name__ == "__main__":

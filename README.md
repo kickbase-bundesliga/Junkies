@@ -19,3 +19,10 @@ Tabellen, Abgabelisten, Knock Out, Playoffs und Pokal der Junkies-Community.
 - `fristen_manuell`, `zusatzstrafen`: Sonderfaelle bei den Abgaben.
 - `pokal.inaktiv`: zusaetzlich ausgeschlossene Pokalteilnehmer (3 Nullrunden erkennt die Seite selbst).
 - Pokal-Teilnehmer und IDs: `junkies/pokal/teilnehmer_ids.json`.
+- `hinrunde_bis`: letzter Spieltag der Qualifikation (Liga A–C). Danach zeigt die Seite die Rückrunde unter „Liga 1 & 2“ (gleiche Liga-IDs, Namen aus `namen.rueckrunde`), Liga A–C wandert in die Historie.
+
+## Ligen zurücksetzen / umfüllen
+Direkt nach der Kickbase-Abrechnung des letzten Hinrunden-Spieltags dürfen die Ligen zurückgesetzt und neu befüllt werden. Holt die Nachkontrolle (48 h) den Spieltag danach erneut, bleibt der gespeicherte Stand: neue Manager werden für diesen Spieltag ignoriert, wer plötzlich 0 Gesamtpunkte hat, behält seinen alten Eintrag (`reset_schutz` in `junkies_sammeln.py`). Gilt für alle Ligen und auch für „Alle Spieltage neu holen“.
+
+## Historie
+Abgeschlossene Abschnitte werden automatisch in `junkies/daten/historie/<Saison>/` gesichert: `hinrunde.json` (Liga A–C, sobald der letzte Hinrunden-Spieltag in allen drei Ligen fertig ist) und `saison.json` (alle Formate nach dem letzten Spieltag der Saison). Bis zum Ende der Nachkontrolle wird die Datei aktualisiert, danach ist sie endgültig. Die Seite zeigt sie im Reiter „Historie“. Zur neuen Saison in der Config `saison` umstellen, dann beginnt ein neuer Ordner.
