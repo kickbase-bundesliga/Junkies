@@ -275,6 +275,11 @@ def abgabeliste(liga, st, sts, plan, cfg, jetzt, fmt):
     d = sts.get(st)
     if not d or not d.get("fertig") or not d.get("aufstellungen"):
         return None
+    # Nach dem letzten Spieltag eines Abschnitts (Hinrunde der Quali, Saisonende) keine Abgabepflicht mehr
+    hb = cfg.get("hinrunde_bis")
+    saison_ende = max([int(x) for x in plan] or [0])
+    if (fmt == "quali" and st == hb) or st == saison_ende:
+        return {"entfaellt": True, "grund": "Hinrunde" if fmt == "quali" and st == hb else "Saison"}
     ordner = os.path.join(DATEN, liga["id"])
     transfers = lesen(os.path.join(ordner, "transfers.json"), {})
     mw = lesen(os.path.join(ordner, "marktwerte.json"), {})

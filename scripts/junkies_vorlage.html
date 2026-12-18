@@ -107,6 +107,10 @@ td.pl { font-family: var(--font-display); font-weight: 800; font-size: 17px; tex
 tr.z1 td.pl { border-left-color: var(--lime); }
 tr.z2 td.pl { border-left-color: var(--zone2); }
 tr.z3 td.pl { border-left-color: var(--bad); }
+:root { --gold: #e3b21b; --silber: #a9b0b8; --bronze: #c07a3e; }
+tr.p1 td.pl { border-left-color: var(--gold); } tr.p1 td { background: color-mix(in srgb, var(--gold) 14%, transparent); }
+tr.p2 td.pl { border-left-color: var(--silber); } tr.p2 td { background: color-mix(in srgb, var(--silber) 14%, transparent); }
+tr.p3 td.pl { border-left-color: var(--bronze); } tr.p3 td { background: color-mix(in srgb, var(--bronze) 14%, transparent); }
 tr.gefahr td { background: color-mix(in srgb, var(--bad) 12%, transparent); }
 tr.raus td { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--bad); }
 td .st-top { color: var(--lime-text); font-weight: 600; }
@@ -391,6 +395,7 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
   }
   function abgabeHtml(a, letzter) {
     if (!a) return '<p class="leer">Für diesen Spieltag liegen noch keine Aufstellungen vor.</p>';
+    if (a.entfaellt) return '<div class="frist"><b>Abgaben</b></div><p class="leer">Keine Abgabepflicht – die ' + (a.grund === "Hinrunde" ? "Hinrunde" : "Saison") + " ist mit diesem Spieltag vorbei.</p>";
     var h = '<div class="frist"><b>Abgaben</b><span>Frist ' + zeit(a.frist) + (a.frist_art === "englische Woche" ? " (englische Woche)" : "") + "</span></div>";
     if (a.sieger) {
       var sg = a.sieger;
@@ -449,7 +454,7 @@ footer { color: var(--muted); font-size: 12.5px; padding-block: 0 30px; }
     h += stLeiste("rueck", bis, st, r.von);
     var l = r.ligen[li], zeilen = l.tabellen[st] || [];
     h += '<div class="raster"><section class="flaeche"><div class="kopfzeile"><h2>' + esc(l.name) + "</h2>" + nachSt(st, l.vorl) + "</div>" +
-      tabelleHtml(zeilen, {vorher: l.tabellen[st - 1], zone: function (z) { return z.platz === 1 ? "z1" : ""; }}) + "</section>" +
+      tabelleHtml(zeilen, {vorher: l.tabellen[st - 1], zone: function (z) { return z.platz <= 3 ? "p" + z.platz : ""; }}) + '<div class="legende"><span><i style="background:var(--gold)"></i>1.</span><span><i style="background:var(--silber)"></i>2.</span><span><i style="background:var(--bronze)"></i>3.</span></div></section>' +
       (l.abgaben ? '<section class="flaeche">' + abgabeHtml(l.abgaben[st]) + "</section>" : "") + "</div>" + elfenHtml(r, st);
     return h;
   }
