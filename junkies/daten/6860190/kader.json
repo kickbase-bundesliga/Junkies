@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-18T22:18:03Z",
+ "abgerufen": "2026-12-19T11:13:48Z",
  "kader": {
   "418331": [
    {
@@ -210,6 +210,16 @@
     "id": "6174",
     "name": "Arthur",
     "marktwert": 8669417
+   },
+   {
+    "id": "2148",
+    "name": "Meyer",
+    "marktwert": 3347593
+   },
+   {
+    "id": "1257",
+    "name": "Kübler",
+    "marktwert": 1037730
    }
   ],
   "1212731": [
@@ -818,6 +828,11 @@
     "id": "3471",
     "name": "Hložek",
     "marktwert": 8031816
+   },
+   {
+    "id": "859",
+    "name": "Gyamerah",
+    "marktwert": 1982864
    }
   ],
   "1881506": [
@@ -1101,6 +1116,11 @@
     "id": "2125",
     "name": "Beste",
     "marktwert": 15773835
+   },
+   {
+    "id": "15613",
+    "name": "Hashioka",
+    "marktwert": 500000
    }
   ]
  }
