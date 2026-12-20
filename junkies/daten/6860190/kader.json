@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-19T21:37:06Z",
+ "abgerufen": "2026-12-20T11:22:16Z",
  "kader": {
   "418331": [
    {
@@ -421,6 +421,11 @@
     "id": "15202",
     "name": "Uno",
     "marktwert": 4393286
+   },
+   {
+    "id": "1223",
+    "name": "Friedrich",
+    "marktwert": 2832507
    }
   ],
   "1502756": [
@@ -550,6 +555,11 @@
     "id": "4335",
     "name": "Scherhant",
     "marktwert": 16565887
+   },
+   {
+    "id": "8001",
+    "name": "Lochoshvili",
+    "marktwert": 4699211
    }
   ],
   "1622434": [
@@ -666,11 +676,6 @@
     "marktwert": 11311753
    },
    {
-    "id": "16369",
-    "name": "Onyedika",
-    "marktwert": 12771366
-   },
-   {
     "id": "2702",
     "name": "Martel",
     "marktwert": 4900061
@@ -736,6 +741,11 @@
     "id": "2030",
     "name": "Tietz",
     "marktwert": 25666195
+   },
+   {
+    "id": "12368",
+    "name": "Tangvik",
+    "marktwert": 500000
    }
   ],
   "1708012": [
@@ -797,6 +807,11 @@
    {
     "id": "2842",
     "name": "Agu",
+    "marktwert": 500000
+   },
+   {
+    "id": "7275",
+    "name": "Santos",
     "marktwert": 500000
    }
   ],
@@ -1086,6 +1101,11 @@
     "id": "15613",
     "name": "Hashioka",
     "marktwert": 500000
+   },
+   {
+    "id": "3158",
+    "name": "Asllani",
+    "marktwert": 17865498
    }
   ]
  }
