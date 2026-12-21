@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-20T23:52:39Z",
+ "abgerufen": "2026-12-21T13:39:43Z",
  "kader": {
   "338218": [
    {
@@ -358,11 +358,6 @@
     "marktwert": 4977777
    },
    {
-    "id": "7242",
-    "name": "Gosens",
-    "marktwert": 6053688
-   },
-   {
     "id": "2863",
     "name": "Knauff",
     "marktwert": 11104031
@@ -381,11 +376,6 @@
     "id": "11186",
     "name": "Maluze",
     "marktwert": 9349296
-   },
-   {
-    "id": "9698",
-    "name": "Fábio Silva",
-    "marktwert": 15382219
    }
   ],
   "1622434": [
@@ -505,6 +495,11 @@
     "id": "6168",
     "name": "Fellhauer",
     "marktwert": 11395571
+   },
+   {
+    "id": "9698",
+    "name": "Fábio Silva",
+    "marktwert": 15382219
    }
   ],
   "1703788": [
@@ -795,6 +790,11 @@
     "id": "10916",
     "name": "Ayhan",
     "marktwert": 4930319
+   },
+   {
+    "id": "7242",
+    "name": "Gosens",
+    "marktwert": 6053688
    },
    {
     "id": "9754",
