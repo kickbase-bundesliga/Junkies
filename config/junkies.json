@@ -205,5 +205,62 @@
     ],
     "paarungen": {},
     "ausschluss_nach_nullrunden": 3
+  },
+  "draft": {
+    "_hinweis": "Rückrunden-Draft der Junkies Liga 1/2/(3). Live-Draft: nur Admins tragen ein (Admin-PIN im Cloudflare Worker). Seite: junkies/webseite/draft.html",
+    "name": "Rückrunden-Draft 26/27",
+    "budget": 150000000,
+    "budget_hart": false,
+    "minus_quote": 0.33,
+    "_minus_quote": "Kickbase-Regel: Kontostand darf bis minus 33 % des Kaderwerts gehen (Kaderwert = Marktwerte der gedrafteten Spieler beim Pick).",
+    "runden": 6,
+    "snake": true,
+    "max_je_verein": 3,
+    "pickzeit_sekunden": [
+      90,
+      90,
+      90,
+      90,
+      180,
+      180
+    ],
+    "_pickzeit": "Pickzeit je Runde in Sekunden (Runde 1-4: 90 s, Runde 5-6: 180 s). Nur Anzeige, die Admins tragen ein.",
+    "mw_update": "22:04",
+    "spielerliste": "https://kickbase-bundesliga.github.io/data/marktwerte/bundesliga.json",
+    "worker_url": "",
+    "_worker_url": "Adresse des Cloudflare Workers, z. B. https://junkies-draft.<name>.workers.dev - leer = Seite nur lesend",
+    "ligen": [
+      {
+        "key": "liga1",
+        "name": "Junkies Liga 1",
+        "plaetze": [
+          1,
+          5
+        ],
+        "aktiv": true
+      },
+      {
+        "key": "liga2",
+        "name": "Junkies Liga 2",
+        "plaetze": [
+          6,
+          10
+        ],
+        "aktiv": true
+      },
+      {
+        "key": "liga3",
+        "name": "Junkies Liga 3",
+        "plaetze": [
+          11,
+          15
+        ],
+        "aktiv": false
+      }
+    ],
+    "_ligen": "Teilnehmer = diese Plaetze jeder Liga A-C nach dem letzten Hinrunden-Spieltag. aktiv false = vorbereitet, aber auf der Seite nur fuer Admins sichtbar.",
+    "teilnehmer_aendern": {},
+    "_teilnehmer_aendern": "Nachruecker/Aussteiger je Liga, z. B. {\"liga1\": {\"raus\": [\"<id>\"], \"rein\": [{\"id\": \"<id>\", \"name\": \"Name\"}]}}",
+    "teilnehmer_vorlaeufig_erlaubt": false
   }
 }

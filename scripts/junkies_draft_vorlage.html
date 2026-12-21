@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Draft · Kickbase Junkies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #121311; --surface: #1c1d1a; --surface-2: #252722; --line: #33352f;
+  --fg: #f2f3ee; --muted: #a0a497; --lime: #aaf02f; --lime-ink: #152200; --lime-text: #b9f55a;
+  --lime-soft: rgba(170, 240, 47, .14); --ok: #57d18b; --warn: #f2b93b; --bad: #ff6b5e; --info: #8fb3ff;
+  --head: #0b0c0a; --head-fg: #f2f3ee;
+  --p-tw: #f2b93b; --p-abw: #8fb3ff; --p-mf: #57d18b; --p-st: #ff6b5e;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Barlow", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --bg: #f4f5ef; --surface: #ffffff; --surface-2: #eceee6; --line: #d9dcd0; --fg: #161714; --muted: #5d6156;
+  --lime-text: #4f7d0b; --lime-soft: rgba(110, 170, 20, .14); --ok: #1f8f55; --warn: #a86b00; --bad: #c8342a; --info: #2f5fc4;
+  --p-tw: #a86b00; --p-abw: #2f5fc4; --p-mf: #1f8f55; --p-st: #c8342a; color-scheme: light } }
+* { box-sizing: border-box; min-width: 0 }
+body { background: var(--bg); color: var(--fg); font: 15px/1.45 var(--font-body); margin: 0 }
+.wrap { max-width: 1400px; margin: 0 auto; padding-inline: max(14px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-right, 0px)) }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: .02em; margin: 0 }
+h2 { font-size: 1.5rem } h3 { font-size: 1.05rem; letter-spacing: .06em; color: var(--lime-text) }
+a { color: var(--lime-text) }
+.zahl { font-variant-numeric: tabular-nums }
+.leise { color: var(--muted) } .klein { font-size: .82rem }
+header.kopf { background: var(--head); color: var(--head-fg); border-bottom: 3px solid var(--lime); position: sticky; top: 0; z-index: 10 }
+.kopf-innen { display: flex; align-items: center; gap: 14px; padding-block: 10px; flex-wrap: wrap }
+.logo { width: 46px; height: 46px; border-radius: 10px; background: var(--lime); object-fit: cover; flex: none }
+.marke { display: flex; flex-direction: column; flex: 1 1 200px }
+.marke b { font: 800 26px/1 var(--font-display); text-transform: uppercase; letter-spacing: .02em }
+.marke b span { color: var(--lime) }
+.marke small { color: #a0a497; font-size: 12.5px }
+.kopf a.zurueck { color: #c9ccc0; text-decoration: none; font: 600 15px var(--font-display); text-transform: uppercase; letter-spacing: .06em; border: 1px solid #33352f; border-radius: 999px; padding: 7px 14px }
+.kopf a.zurueck:hover { border-color: var(--lime); color: #fff }
+button, select, input { font: 500 .92rem var(--font-body); background: var(--surface-2); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px }
+button { cursor: pointer } button:disabled { opacity: .45; cursor: not-allowed }
+button.an, button.haupt { background: var(--lime); color: var(--lime-ink); border-color: var(--lime); font-weight: 600 }
+button.gefahr { border-color: var(--bad); color: var(--bad) }
+button.klein { padding: 4px 9px; font-size: .8rem }
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
+.chips button { border-radius: 999px; font: 600 15px var(--font-display); text-transform: uppercase; letter-spacing: .05em }
+.tafel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 14px }
+.leiste { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: space-between; margin: 14px 0 }
+.pille { display: inline-block; font: 600 .72rem var(--font-body); text-transform: uppercase; letter-spacing: .05em; padding: 2px 8px; border-radius: 99px; border: 1px solid currentColor; white-space: nowrap }
+.pos { display: inline-block; min-width: 2.6em; text-align: center; font: 800 .72rem var(--font-display); letter-spacing: .05em; padding: 1px 4px; border-radius: 3px; color: #111 }
+.pos.TW { background: var(--p-tw) } .pos.ABW { background: var(--p-abw) } .pos.MF { background: var(--p-mf) } .pos.ST { background: var(--p-st) } .pos.x { background: var(--muted) }
+.gut { color: var(--ok) } .schlecht { color: var(--bad) } .warn { color: var(--warn) }
+.hinweis { font-size: .85rem; color: var(--muted) }
+[hidden] { display: none !important }
+
+/* Status / Uhr */
+.status { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 10px 22px; align-items: center; border-color: var(--lime) }
+.status .gross { font: 800 clamp(1.5rem, 4vw, 2.2rem)/1.05 var(--font-display); text-transform: uppercase }
+.status .uhr { font: 800 clamp(2.6rem, 9vw, 4.6rem)/1 var(--font-display); font-variant-numeric: tabular-nums; text-align: center }
+.status .uhr.knapp { color: var(--warn) } .status .uhr.vorbei { color: var(--bad) }
+.status .seite { display: grid; gap: 6px; justify-items: end; text-align: right }
+.status .spur { grid-column: 1 / -1; height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden }
+.status .spur i { display: block; height: 100%; background: var(--lime) }
+.status .spur.vorbei i { background: var(--bad) }
+.danach { display: flex; flex-wrap: wrap; gap: 6px 12px; justify-content: flex-end; font-size: .88rem }
+@media (max-width: 760px) { .status { grid-template-columns: 1fr } .status .seite { justify-items: start; text-align: left } .danach { justify-content: flex-start } }
+.schnell { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; border-top: 1px solid var(--line); padding-top: 12px }
+.schnell input { flex: 1 1 260px; font-size: 1rem; padding: 10px 12px }
+.schnell button { padding: 10px 16px }
+
+/* Auslosung */
+.losung h2 { display: flex; align-items: center; gap: 10px; flex-wrap: wrap }
+.tag { background: var(--lime); color: var(--lime-ink); border-radius: 999px; padding: 1px 10px; font-size: .9rem }
+.ansage { font: 800 clamp(1.6rem, 4.5vw, 2.6rem)/1.1 var(--font-display); text-transform: uppercase; min-height: 1.2em; margin: 8px 0 12px }
+.ansage span { color: var(--lime-text) }
+.trommel { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; min-height: 30px }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px }
+.karte { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); min-height: 62px }
+.karte.neu { border-color: var(--lime); animation: pop .5s ease-out }
+.karte b { display: block; font-size: 16px; line-height: 1.2; overflow-wrap: anywhere }
+.karte small { color: var(--muted); font-size: 12.5px }
+.ball { flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font: 800 21px var(--font-display); color: var(--lime-ink);
+  background: radial-gradient(circle at 35% 30%, #e4ffa6, var(--lime) 60%, #6a9a12); box-shadow: inset -3px -4px 8px #0004 }
+.ball.leer { background: var(--surface-2); color: var(--muted); box-shadow: none }
+.ball.weiss { background: radial-gradient(circle at 35% 30%, #fff, #d8dbd0 60%, #9da191); color: #222 }
+.trommel .ball { width: 30px; height: 30px; font-size: 15px }
+@keyframes pop { 0% { transform: scale(.6); opacity: 0 } 70% { transform: scale(1.06) } 100% { transform: scale(1); opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }
+
+/* Board */
+.board-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface) }
+table.board { border-collapse: separate; border-spacing: 0; min-width: 100%; font-size: .8rem }
+table.board th, table.board td { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0; vertical-align: top }
+table.board thead th { position: sticky; top: 0; background: var(--surface-2); z-index: 2; padding: 8px 6px; min-width: 112px; text-align: left; font-weight: 600; white-space: nowrap }
+table.board .rd { position: sticky; left: 0; background: var(--surface-2); z-index: 3; min-width: 44px; width: 44px; text-align: center; font: 800 1.1rem var(--font-display); padding: 6px 2px; vertical-align: middle }
+table.board .rd small { display: block; font: 500 .7rem var(--font-body); color: var(--muted) }
+table.board thead .rd { z-index: 4 }
+.zelle { position: relative; min-height: 62px; padding: 6px 7px 6px 10px; display: grid; gap: 1px; align-content: start }
+.zelle::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px }
+.zelle.TW::before { background: var(--p-tw) } .zelle.ABW::before { background: var(--p-abw) } .zelle.MF::before { background: var(--p-mf) } .zelle.ST::before { background: var(--p-st) }
+.zelle .nr { font-size: .66rem; color: var(--muted); display: flex; justify-content: space-between; gap: 4px }
+.zelle .sn { font-weight: 600; font-size: .86rem; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 130px }
+.zelle .vn { color: var(--muted); font-size: .74rem; display: flex; gap: 4px; align-items: center; white-space: nowrap }
+.zelle.leer .sn { color: var(--muted); font-weight: 400 }
+.zelle.dran { background: var(--lime-soft); outline: 2px solid var(--lime); outline-offset: -2px; animation: puls 2s ease-in-out infinite }
+.zelle.manuell { background-image: repeating-linear-gradient(135deg, transparent 0 8px, color-mix(in srgb, var(--muted) 10%, transparent) 8px 10px) }
+.zelle.neu { animation: pop .5s ease-out }
+@keyframes puls { 50% { background: transparent } }
+table.board tfoot td { background: var(--surface-2); padding: 6px 7px; font-size: .76rem }
+
+/* Spieler */
+.spalten { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 14px; align-items: start }
+@media (max-width: 1050px) { .spalten { grid-template-columns: 1fr } }
+.filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px }
+.filter input[type=search] { flex: 1 1 190px }
+.filter input[type=number] { width: 86px }
+.wahlgruppe { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden }
+.wahlgruppe button { border: 0; border-radius: 0; padding: 6px 10px }
+.wahlgruppe button + button { border-left: 1px solid var(--line) }
+label.haken { display: inline-flex; gap: 6px; align-items: center; font-size: .86rem; cursor: pointer }
+.scroll { overflow-x: auto }
+table.liste { border-collapse: collapse; width: 100%; font-size: .88rem }
+table.liste th { font: 600 .78rem var(--font-display); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); text-align: left; padding: 7px; border-bottom: 1px solid var(--line); white-space: nowrap; cursor: pointer; user-select: none }
+table.liste th.r, table.liste td.r { text-align: right }
+table.liste th.akt { color: var(--lime-text) }
+table.liste td { padding: 6px 7px; border-bottom: 1px solid var(--line); white-space: nowrap }
+table.liste tr.weg td { opacity: .45 } table.liste tr.weg td.sname { text-decoration: line-through }
+table.liste tbody tr:hover td { background: var(--surface-2) }
+
+/* Kader */
+.karten { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)) }
+.kk { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px }
+.kk.dran { border-color: var(--lime) }
+.kk .kopfz { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px }
+.budget { height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; margin: 6px 0 8px }
+.budget i { display: block; height: 100%; background: var(--lime) }
+.budget.ueber i { background: var(--bad) }
+.kz { display: grid; grid-template-columns: auto 1fr auto; gap: 2px 8px; font-size: .82rem; align-items: center }
+.kz .mw { color: var(--muted); text-align: right }
+.vereine { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px }
+.vereine span { font-size: .72rem; padding: 1px 6px; border-radius: 4px; background: var(--surface-2) }
+.vereine span.voll { background: color-mix(in srgb, var(--warn) 30%, transparent) }
+.verlauf .z { display: grid; grid-template-columns: 48px 1fr auto; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); align-items: center; font-size: .88rem }
+
+.admin { border-color: var(--info) }
+.admin h3 { color: var(--info) }
+.admin .zeile { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-top: 8px }
+.meldung { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); background: var(--surface-2); border: 1px solid var(--lime); padding: 10px 16px; border-radius: 10px; z-index: 50; max-width: 92vw; box-shadow: 0 6px 30px #0008 }
+.meldung.fehler { border-color: var(--bad) }
+dialog { background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: 12px; padding: 18px; max-width: min(440px, 94vw); width: 100% }
+dialog::backdrop { background: #000a }
+dialog .feld { display: grid; gap: 4px; margin-bottom: 10px }
+dialog .feld input, dialog .feld select { width: 100% }
+dialog .knoepfe { display: flex; gap: 8px; justify-content: flex-end; margin-top: 12px }
+footer { color: var(--muted); font-size: .8rem; margin: 30px 0 }
+</style>
+</head>
+<body>
+<header class="kopf"><div class="wrap kopf-innen">
+  <img class="logo" id="logo" alt="">
+  <div class="marke"><b>Kickbase <span>Junkies</span> · Draft</b><small id="unter"></small></div>
+  <a class="zurueck" href="index.html">← Zur Junkies-Seite</a>
+</div></header>
+
+<div class="wrap">
+  <div class="leiste">
+    <div class="chips" id="ligen"></div>
+    <div class="chips" id="ich"></div>
+  </div>
+  <section class="tafel status" id="status"></section>
+  <section class="tafel admin" id="admin" hidden></section>
+  <div class="leiste"><div class="chips" id="unterreiter"></div><span class="leise klein" id="liveinfo"></span></div>
+  <main id="inhalt"></main>
+  <footer id="fuss"></footer>
+</div>
+<datalist id="poolListe"></datalist>
+<dialog id="dlg"></dialog>
+<div class="meldung" id="meldung" hidden></div>
+
+<script>
+/*__LOGIK__*/
+</script>
+<script>
+const D = /*__DATEN__*/null;
+const LOGO = "__LOGO__";
+
+const fmt = n => n == null ? "–" : Number(n).toLocaleString("de-DE");
+const mio = (n, s) => n == null ? "–" : (n / 1e6).toLocaleString("de-DE", {minimumFractionDigits: s == null ? 1 : s, maximumFractionDigits: s == null ? 1 : s}) + " Mio.";
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const uhrzeit = ms => ms == null || !isFinite(ms) ? "–" : new Date(ms).toLocaleTimeString("de-DE", {hour: "2-digit", minute: "2-digit", second: "2-digit"});
+const datumZeit = ms => ms == null || !isFinite(ms) ? "–" : new Date(ms).toLocaleString("de-DE", {weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"});
+const sek = ms => { const neg = ms < 0, s = Math.ceil(Math.abs(ms) / 1000); return (neg ? "+" : "") + Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+const lesen = (k, s) => { try { const v = localStorage.getItem("junkies_draft_" + k); return v == null ? s : JSON.parse(v); } catch (e) { return s; } };
+const merken = (k, v) => { try { if (v == null) localStorage.removeItem("junkies_draft_" + k); else localStorage.setItem("junkies_draft_" + k, JSON.stringify(v)); } catch (e) {} };
+const POSN = {"Tor": "TW", "Abwehr": "ABW", "Mittelfeld": "MF", "Sturm": "ST"};
+const POSL = ["TW", "ABW", "MF", "ST"];
+const posTag = p => `<span class="pos ${POSL.includes(p) ? p : "x"}">${esc(p || "?")}</span>`;
+const STATUS = {offen: ["Auslosung offen", "var(--muted)"], auslosung: ["Auslosung läuft", "var(--warn)"], bereit: ["Reihenfolge steht", "var(--info)"], laeuft: ["Draft läuft", "var(--ok)"], fertig: ["Fertig", "var(--lime-text)"]};
+
+// ------------------------------------------------------------ Zustand
+let E = D.einstellungen, T = D.teilnehmer || {ligen: {}}, DR = D.draft || {ligen: {}, log: []};
+let versatz = 0, live = false, abrufFehler = null;
+let POOL = [], POOL_STAND = null, POOL_KARTE = {};
+let ich = lesen("ich", null);              // {admin, pin}
+const ansicht = {liga: lesen("liga", null), tab: lesen("tab", null), pos: "", verein: "", suche: "", mwMin: "", mwMax: "", zeigeWeg: false, sort: ["mw", -1], anz: 80};
+let zuletzt = {};                          // fuer Animationen: was war beim letzten Zeichnen schon da
+const jetzt = () => Date.now() + versatz;
+
+const ligenSichtbar = () => (E.ligen || []).filter(l => l.aktiv !== false || (ich && ich.admin) || (DR.ligen && DR.ligen[l.key] && DR.ligen[l.key].status !== "offen"));
+const ligaCfg = () => { const l = ligenSichtbar(); return l.find(x => x.key === ansicht.liga) || l[0]; };
+const L = () => DraftLogik.liga(DR, ligaCfg().key);
+const tn = () => (T.ligen || {})[ligaCfg().key] || [];
+const name = m => (tn().find(x => x.id === m) || {}).name || m;
+const herkunft = m => (tn().find(x => x.id === m) || {}).herkunft || "";
+
+// ------------------------------------------------------------ Laden
+function poolSetzen(j) {
+  POOL_STAND = j.stand;
+  POOL = j.spieler.map(z => ({pid: String(z[0]), name: (z[14] ? z[14] + " " : "") + z[1], verein: z[2], vname: z[3], pos: POSN[z[4]] || z[4], mw: z[5],
+    d7: z[8], tp: z[10], ap: z[11], e: z[12], s11: z[13], such: DraftLogik.normName((z[14] || "") + z[1] + z[3] + z[2])}));
+  POOL_KARTE = {}; POOL.forEach(p => POOL_KARTE[p.pid] = p);
+  document.getElementById("poolListe").innerHTML = POOL.map(p => `<option value="${esc(p.name)} · ${esc(p.verein)} · ${p.pid}">`).join("");
+}
+async function poolLaden() {
+  try { const r = await fetch(E.spielerliste, {cache: "no-cache"}); if (r.ok) poolSetzen(await r.json()); } catch (e) {}
+  zeichnen();
+}
+async function standLaden() {
+  if (!E.worker_url) return;
+  try {
+    const t0 = Date.now(), r = await fetch(E.worker_url.replace(/\/$/, "") + "/stand", {cache: "no-store"}), j = await r.json();
+    if (!r.ok) throw new Error(j.fehler || r.status);
+    versatz = Date.parse(j.jetzt) - (t0 + Date.now()) / 2;
+    const alt = JSON.stringify([DR, E, T]);
+    E = Object.assign({}, j.einstellungen, {worker_url: E.worker_url, spielerliste: E.spielerliste}); DR = j.draft || {ligen: {}}; T = j.teilnehmer || T;
+    live = true; abrufFehler = null;
+    if (alt !== JSON.stringify([DR, E, T])) zeichnen(); else liveInfo();
+  } catch (e) { abrufFehler = String(e.message || e); liveInfo(); }
+}
+function takt() { // Abruf alle 2 s, solange irgendwo Auslosung/Draft laeuft, sonst alle 5 s (Tab im Hintergrund: 30 s)
+  const aktiv = Object.values(DR.ligen || {}).some(x => x.status === "auslosung" || x.status === "laeuft" || x.status === "bereit");
+  const pause = document.visibilityState === "hidden" ? 30000 : aktiv ? 2000 : 5000;
+  standLaden().finally(() => setTimeout(takt, pause));
+}
+async function senden(pfad, koerper) {
+  const r = await fetch(E.worker_url.replace(/\/$/, "") + pfad, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(koerper)});
+  return r.json().catch(() => ({ok: false, fehler: "Keine Antwort vom Server (" + r.status + ")"}));
+}
+function meldung(text, fehler) {
+  const el = document.getElementById("meldung"); el.textContent = text; el.className = "meldung" + (fehler ? " fehler" : ""); el.hidden = false;
+  clearTimeout(meldung.t); meldung.t = setTimeout(() => el.hidden = true, fehler ? 7000 : 3500);
+}
+async function admin(aktion, extra) {
+  if (!ich) return;
+  const r = await senden("/admin", Object.assign({pin: ich.pin, liga: ligaCfg().key, aktion}, extra || {}));
+  if (!r.ok) { meldung(r.fehler || "Fehlgeschlagen.", true); return r; }
+  meldung((r.text || "Erledigt.") + (r.warnung ? " – " + r.warnung : ""));
+  await standLaden(); zeichnen();
+  return r;
+}
+
+// ------------------------------------------------------------ Kopf, Ligen, Anmeldung
+function liveInfo() {
+  document.getElementById("liveinfo").innerHTML = !E.worker_url ? "Nur Anzeige – Live-Verbindung noch nicht eingerichtet"
+    : abrufFehler ? `<span class="warn" title="${esc(abrufFehler)}">⚠ Live-Verbindung gestört</span>` : live ? `<span class="gut">●</span> live` : "verbinde…";
+}
+function zeichneKopf() {
+  const lg = document.getElementById("logo"); if (LOGO && LOGO !== "__" + "LOGO__") lg.src = LOGO; else lg.hidden = true;
+  const z = E.pickzeit_sekunden || [];
+  document.getElementById("unter").textContent = `${E.name || "Draft"} · Snake, ${E.runden} Runden · ${mio(E.budget, 0)} Budget${!E.budget_hart && E.minus_quote != null ? ` (Minus bis ${Math.round(E.minus_quote * 100)} % des Kaderwerts)` : ""} · max. ${E.max_je_verein} je Verein · Pickzeit ${[...new Set(z)].map(s => s + " s").join(" / ")}`;
+  const lc = ligaCfg();
+  document.getElementById("ligen").innerHTML = ligenSichtbar().map(l => { const st = (DR.ligen || {})[l.key] || {status: "offen"}, s = STATUS[st.status] || STATUS.offen;
+    return `<button data-liga="${l.key}" class="${l.key === lc.key ? "an" : ""}" title="${s[0]}">${esc(l.name.replace("Junkies ", ""))} <span style="color:${l.key === lc.key ? "inherit" : s[1]}">●</span>${l.aktiv === false ? " <small>(vorbereitet)</small>" : ""}</button>`; }).join("");
+  document.getElementById("ich").innerHTML = !E.worker_url ? "" : ich
+    ? `<span class="pille" style="color:var(--info)">Admin ${esc(ich.admin)}</span><button class="klein" data-akt="abmelden">Abmelden</button>`
+    : `<button class="klein" data-akt="anmelden">Admin-Anmeldung</button>`;
+}
+
+// ------------------------------------------------------------ Status / Uhr
+function zeichneStatus() {
+  const l = L(), st = DraftLogik.stand(E, l, jetzt()), el = document.getElementById("status"), lc = ligaCfg(), s = STATUS[l.status] || STATUS.offen;
+  let h;
+  if (l.status === "laeuft" && st.aktuell) {
+    const a = st.aktuell, rest = st.rest, kl = rest < 0 ? "vorbei" : rest < 20000 ? "knapp" : "";
+    h = `<div><span class="leise klein">${esc(lc.name)} · Pick ${a.nr} · Runde ${a.runde} · Platz ${a.platz}</span>
+        <div class="gross">${esc(name(a.m))}</div><span class="leise klein">ist am Zug${st.pausiert ? " · <b class='warn'>Pause</b>" : ""}</span></div>
+      <div class="uhr ${kl}" title="${rest < 0 ? "Zeit überschritten" : "Restzeit"}">${sek(rest)}</div>
+      <div class="seite"><span class="pille" style="color:${st.pausiert ? "var(--warn)" : "var(--ok)"}">${st.pausiert ? "Pausiert" : rest < 0 ? "Zeit um" : "Uhr läuft"}</span>
+        <div class="danach"><span class="leise">Danach</span>${st.naechste.map(x => `<span>${esc(name(x.m))}</span>`).join("") || "–"}</div></div>
+      <div class="spur ${rest < 0 ? "vorbei" : ""}"><i style="width:${Math.max(0, Math.min(100, 100 - rest / st.dauer * 100)).toFixed(1)}%"></i></div>`;
+    if (ich) h += `<div class="schnell"><input id="schnell" list="poolListe" placeholder="Spieler für ${esc(name(a.m))} suchen und Enter drücken" autocomplete="off">
+      <button class="haupt" data-akt="schnellPick">Eintragen</button><button data-akt="manuell">+ manuell</button><button data-akt="letzterWeg" ${l.picks.length ? "" : "disabled"}>Letzten Pick löschen</button></div>`;
+  } else if (l.status === "fertig") {
+    h = `<div><span class="leise klein">${esc(lc.name)}</span><div class="gross">Draft beendet</div><span class="leise klein">${l.picks.length} Picks · Ende ${datumZeit(Date.parse(l.ende))}</span></div><div></div><div class="seite"><span class="pille" style="color:var(--lime-text)">Fertig</span></div>`;
+  } else if (l.status === "bereit") {
+    h = `<div><span class="leise klein">${esc(lc.name)}</span><div class="gross">Reihenfolge steht</div><span class="leise klein">Erster Pick: ${esc(name(l.reihenfolge[0]))}</span></div><div></div>
+      <div class="seite"><span class="pille" style="color:var(--info)">Wartet auf Start</span><span class="leise klein">Die Admins starten den Live-Draft</span></div>`;
+  } else {
+    const anzahl = tn().length;
+    h = `<div><span class="leise klein">${esc(lc.name)} · ${anzahl} Manager${T.endgueltig ? "" : ` · <span class="warn">Teilnehmer vorläufig (Stand nach ST ${T.stand_st || "–"})</span>`}</span>
+      <div class="gross">${l.status === "auslosung" ? "Auslosung läuft" : "Auslosung noch offen"}</div><span class="leise klein">Erst bekommt jeder eine Nummer, dann wird aus den Nummern die Pick-Reihenfolge gezogen.</span></div><div></div>
+      <div class="seite"><span class="pille" style="color:${s[1]}">${s[0]}</span></div>`;
+  }
+  el.innerHTML = h;
+}
+// Uhr jede Sekunde neu (nur die Status-Tafel), ohne die Eingabe im Schnell-Pick zu verlieren
+setInterval(() => {
+  if (L().status !== "laeuft") return;
+  const inp = document.getElementById("schnell"), wert = inp && inp.value, fokus = document.activeElement === inp;
+  const uhr = document.querySelector("#status .uhr");
+  if (!uhr) return;
+  const st = DraftLogik.stand(E, L(), jetzt());
+  if (!st.aktuell) return;
+  uhr.textContent = sek(st.rest); uhr.className = "uhr " + (st.rest < 0 ? "vorbei" : st.rest < 20000 ? "knapp" : "");
+  const spur = document.querySelector("#status .spur"); if (spur) { spur.className = "spur " + (st.rest < 0 ? "vorbei" : ""); spur.firstChild.style.width = Math.max(0, Math.min(100, 100 - st.rest / st.dauer * 100)).toFixed(1) + "%"; }
+  if (inp && fokus) inp.focus(); if (inp) inp.value = wert;
+}, 1000);
+
+// ------------------------------------------------------------ Admin-Tafel
+function zeichneAdmin() {
+  const el = document.getElementById("admin");
+  if (!ich) { el.hidden = true; return; }
+  el.hidden = false;
+  const l = L(), lc = ligaCfg(), n = (l.losung.teilnehmer || tn().map(x => x.id)).length;
+  const nummern = Object.keys(l.losung.nummern).length, naechster = tn().find(x => !(x.id in l.losung.nummern));
+  let h = `<div class="leiste" style="margin:0"><h3>Admin · ${esc(lc.name)}</h3><span class="leise klein">Alle Aktionen landen im Protokoll (Verlauf)</span></div><div class="zeile">`;
+  if (l.status === "offen" || l.status === "auslosung") {
+    if (nummern < n || !n) h += `<button class="haupt" data-akt="los1" ${naechster ? "" : "disabled"}>Losung 1: Nummer ziehen${naechster ? " (" + esc(naechster.name) + ")" : ""}</button><button data-akt="los1alle" ${naechster ? "" : "disabled"}>alle restlichen</button>`;
+    else h += `<button class="haupt" data-akt="los2">Losung 2: Pick ${l.losung.ziehung.length + 1} ziehen</button><button data-akt="los2alle">alle restlichen</button>`;
+  }
+  if (l.status === "auslosung" || l.status === "bereit") h += `<button class="gefahr" data-akt="losungZurueck">Auslosung zurücksetzen</button>`;
+  if (l.status === "bereit") h += `<button class="haupt" data-akt="starten">▶ Draft starten</button>`;
+  if (l.status === "laeuft") {
+    const pause = l.pausen.some(p => !p.bis);
+    h += `<button data-akt="${pause ? "weiter" : "pause"}">${pause ? "▶ Uhr weiterlaufen lassen" : "⏸ Uhr pausieren"}</button>`;
+  }
+  if (l.picks.length) h += `<span class="chips"><select id="aLoesch"><option value="">Pick löschen…</option>${l.picks.slice().sort((a, b) => b.nr - a.nr).map(p => `<option value="${p.nr}">#${p.nr} ${esc(name(p.m))} – ${esc(p.name)}</option>`).join("")}</select><button class="klein" data-akt="loeschen">Löschen</button></span>`;
+  const manuelle = l.picks.filter(p => p.manuell);
+  if (manuelle.length) h += `<span class="chips"><select id="aVerk">${manuelle.map(p => `<option value="${p.nr}">#${p.nr} ${esc(p.name)}${p.pid ? " ✓" : ""}</option>`).join("")}</select><input id="aVerkPid" list="poolListe" placeholder="Kickbase-Spieler" style="width:200px"><button class="klein" data-akt="verknuepfen">Verknüpfen</button></span>`;
+  if (l.picks.some(p => p.mw_vorlaeufig)) h += `<button class="klein" data-akt="mw">MW nachtragen</button>`;
+  if (l.status !== "offen") h += `<button class="klein gefahr" data-akt="ligaZurueck">Liga komplett zurücksetzen</button>`;
+  h += `</div>`;
+  if (!T.endgueltig && (l.status === "offen")) h += `<p class="hinweis warn" style="margin-bottom:0">Auslosen geht erst, wenn der letzte Hinrunden-Spieltag endgültig abgerechnet ist (Teilnehmer stehen dann fest).</p>`;
+  el.innerHTML = h;
+}
+
+// ------------------------------------------------------------ Unterreiter
+const UNTER = [["auslosung", "Auslosung"], ["board", "Board"], ["spieler", "Freie Spieler"], ["kader", "Budget & Kader"], ["verlauf", "Verlauf"]];
+function standardTab() { const s = L().status; return s === "laeuft" || s === "fertig" ? "board" : "auslosung"; }
+function zeichneUnterreiter() {
+  if (!UNTER.some(u => u[0] === ansicht.tab)) ansicht.tab = standardTab();
+  document.getElementById("unterreiter").innerHTML = UNTER.map(([k, t]) => `<button data-tab="${k}" class="${ansicht.tab === k ? "an" : ""}">${t}</button>`).join("");
+}
+
+// ------------------------------------------------------------ Auslosung
+function auslosung() {
+  const l = L(), key = ligaCfg().key, lo = l.losung, ids = lo.teilnehmer || tn().map(x => x.id), n = ids.length;
+  const alt = zuletzt[key] || {nr: {}, zieh: 0};
+  const nachNr = {}; Object.entries(lo.nummern).forEach(([m, nr]) => nachNr[nr] = m);
+  const letzter1 = lo.folge[lo.folge.length - 1], letzterNr2 = lo.ziehung[lo.ziehung.length - 1];
+  const frei1 = []; for (let i = 1; i <= n; i++) if (!Object.values(lo.nummern).includes(i)) frei1.push(i);
+  let h = `<section class="tafel losung"><h2><span class="tag">Losung 1</span>Nummern zulosen</h2>
+    <div class="ansage">${letzter1 ? `${esc(name(letzter1))} bekommt <span>Nr. ${lo.nummern[letzter1]}</span>` : ""}</div>
+    <div class="trommel">${frei1.map(() => `<span class="ball leer">?</span>`).join("")}</div>
+    <div class="raster">${ids.map(m => { const nr = lo.nummern[m];
+      return nr ? `<div class="karte ${!(m in alt.nr) ? "neu" : ""}"><span class="ball">${nr}</span><div><b>${esc(name(m))}</b><small>${esc(herkunft(m))} · Nr. ${nr}</small></div></div>`
+        : `<div class="karte"><span class="ball leer">?</span><div><b>${esc(name(m))}</b><small>${esc(herkunft(m))} · wartet</small></div></div>`; }).join("") || `<p class="hinweis">Noch keine Teilnehmer.</p>`}</div></section>`;
+  const fertig1 = n && Object.keys(lo.nummern).length >= n;
+  const frei2 = fertig1 ? Object.keys(nachNr).map(Number).filter(nr => !lo.ziehung.includes(nr)).sort((a, b) => a - b) : [];
+  h += `<section class="tafel losung"><h2><span class="tag">Losung 2</span>Reihenfolge losen</h2>
+    <div class="ansage">${letzterNr2 ? `Pick ${lo.ziehung.length}: <span>Nr. ${letzterNr2}</span> – ${esc(name(nachNr[letzterNr2]))}` : ""}</div>
+    <div class="trommel">${frei2.map(nr => `<span class="ball weiss">${nr}</span>`).join("")}</div>
+    ${fertig1 ? `<div class="raster">${Array.from({length: n}, (_, i) => { const nr = lo.ziehung[i];
+      return nr ? `<div class="karte ${i >= alt.zieh ? "neu" : ""}"><span class="ball">${i + 1}</span><div><b>${esc(name(nachNr[nr]))}</b><small>Pick ${i + 1} · Nr. ${nr}</small></div></div>`
+        : `<div class="karte"><span class="ball leer">${i + 1}</span><div><b>–</b><small>Pick ${i + 1}</small></div></div>`; }).join("")}</div>`
+      : `<p class="hinweis" style="margin:0">Startet, sobald alle Nummern verteilt sind.</p>`}</section>`;
+  if (l.reihenfolge.length) h += `<p class="hinweis">Die Reihenfolge wird ins Board übernommen (Snake: Runde 2, 4, 6 rückwärts).</p>`;
+  return h;
+}
+
+// ------------------------------------------------------------ Board
+function board() {
+  const l = L(), r = l.reihenfolge;
+  if (!r.length) return `<section class="tafel"><p class="hinweis" style="margin:0">Das Board erscheint, sobald die Reihenfolge ausgelost ist.</p></section>`;
+  const st = DraftLogik.stand(E, l, jetzt()), alt = (zuletzt[ligaCfg().key] || {}).picks || {};
+  const nach = {}; st.slots.forEach(s => nach[s.runde + "|" + s.m] = s);
+  let h = `<div class="board-wrap"><table class="board"><thead><tr><th class="rd">Rd.</th>` +
+    r.map((m, i) => `<th><span class="leise klein">${i + 1}.</span> ${esc(name(m))}<br><span class="leise klein">${esc(herkunft(m))}</span></th>`).join("") + `</tr></thead><tbody>`;
+  for (let rd = 1; rd <= E.runden; rd++) {
+    h += `<tr><td class="rd">${rd}<small>${E.snake !== false && rd % 2 === 0 ? "←" : "→"} ${E.pickzeit_sekunden ? (E.pickzeit_sekunden[Math.min(rd - 1, E.pickzeit_sekunden.length - 1)]) + "s" : ""}</small></td>`;
+    r.forEach(m => {
+      const s = nach[rd + "|" + m], p = s.pick, kl = ["zelle"];
+      if (p) { kl.push(p.pos); if (p.manuell) kl.push("manuell"); if (!alt[p.nr]) kl.push("neu"); }
+      else { kl.push("leer"); if (st.aktuell === s) kl.push("dran"); }
+      const inhalt = p ? `<span class="sn" title="${esc(p.name)}">${esc(p.name)}</span><span class="vn">${posTag(p.pos)} ${esc(p.verein || "")}${p.manuell ? " <em>manuell</em>" : ""}</span><span class="vn zahl">${p.manuell ? "0 €" : mio(p.mw)}${p.mw_vorlaeufig ? `<span class="warn" title="nach dem MW-Update gepickt – wird angepasst"> (vorl.)</span>` : ""}${p.zeit_ueber ? ` <span class="schlecht" title="Pickzeit überschritten">+${p.zeit_ueber}s</span>` : ""}</span>`
+        : st.aktuell === s ? `<span class="sn">am Zug</span>` : `<span class="sn">–</span>`;
+      h += `<td><div class="${kl.join(" ")}"><span class="nr"><span>#${s.nr}</span></span>${inhalt}</div></td>`;
+    });
+    h += `</tr>`;
+  }
+  h += `</tbody><tfoot><tr><td class="rd"><small>Rest</small></td>` + r.map(m => { const rest = E.budget - DraftLogik.ausgaben(l, m);
+    return `<td><span class="zahl ${rest < 0 ? "schlecht" : ""}">${mio(rest)}</span><br><span class="leise">${DraftLogik.kader(l, m).length}/${E.runden} Spieler</span></td>`; }).join("") + `</tr></tfoot></table></div>
+    <p class="hinweis">Farbstreifen = Position (<span class="pos TW">TW</span> <span class="pos ABW">ABW</span> <span class="pos MF">MF</span> <span class="pos ST">ST</span>), schraffiert = manuell eingetragen (0 €, zählt nicht zur Vereinsgrenze). Marktwert = Wert zum Zeitpunkt des Picks.</p>`;
+  return h;
+}
+
+// ------------------------------------------------------------ Freie Spieler
+const SPALTEN = [["name", "Spieler", 0], ["verein", "Verein", 0], ["pos", "Pos.", 0], ["mw", "Marktwert", 1], ["d7", "± 7 Tage", 1], ["tp", "Punkte", 1], ["ap", "Ø", 1], ["e", "Einsätze", 1], ["s11", "Startelf", 1]];
+function spielerListe() {
+  const l = L(), st = DraftLogik.stand(E, l, jetzt()), fuer = st.aktuell ? st.aktuell.m : null;
+  const weg = {}; l.picks.forEach(p => { if (p.pid) weg[p.pid] = p; });
+  const vereine = [...new Set(POOL.map(p => p.verein))].sort(), q = DraftLogik.normName(ansicht.suche);
+  let liste = POOL.filter(p => (ansicht.zeigeWeg || !weg[p.pid]) && (!ansicht.pos || p.pos === ansicht.pos) && (!ansicht.verein || p.verein === ansicht.verein) && (!q || p.such.includes(q))
+    && (ansicht.mwMin === "" || p.mw >= ansicht.mwMin * 1e6) && (ansicht.mwMax === "" || p.mw <= ansicht.mwMax * 1e6));
+  const [sk, sr] = ansicht.sort;
+  liste.sort((a, b) => { const x = a[sk], y = b[sk]; if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return (typeof x === "string" ? x.localeCompare(y, "de") : x - y) * sr; });
+  const gesamt = liste.length; liste = liste.slice(0, ansicht.anz);
+  const darf = ich && fuer && l.status === "laeuft";
+  let h = `<div class="spalten"><section class="tafel"><div class="filter">
+    <input type="search" id="fSuche" placeholder="Spieler oder Verein suchen" value="${esc(ansicht.suche)}">
+    <span class="wahlgruppe">${["", ...POSL].map(p => `<button data-fpos="${p}" class="${ansicht.pos === p ? "an" : ""}">${p || "Alle"}</button>`).join("")}</span>
+    <select id="fVerein"><option value="">Alle Vereine</option>${vereine.map(v => `<option ${ansicht.verein === v ? "selected" : ""}>${esc(v)}</option>`).join("")}</select>
+    <span class="chips klein"><span class="leise">MW</span><input type="number" id="fMin" min="0" step="0.5" placeholder="von" value="${ansicht.mwMin}"><span class="leise">–</span><input type="number" id="fMax" min="0" step="0.5" placeholder="bis" value="${ansicht.mwMax}"><span class="leise">Mio.</span></span>
+    <label class="haken"><input type="checkbox" id="fWeg" ${ansicht.zeigeWeg ? "checked" : ""}> vergebene zeigen</label>
+    <span class="leise klein" style="margin-left:auto">${fmt(gesamt)} Spieler · Marktwerte ${POOL_STAND ? "vom " + new Date(POOL_STAND).toLocaleDateString("de-DE") : "–"}</span></div>`;
+  if (!POOL.length) h += `<p class="hinweis">Spielerliste wird geladen…</p>`;
+  h += `<div class="scroll"><table class="liste"><thead><tr>` + SPALTEN.map(([k, t, num]) => `<th data-sort="${k}" class="${num ? "r" : ""} ${sk === k ? "akt" : ""}">${t}${sk === k ? (sr > 0 ? " ▲" : " ▼") : ""}</th>`).join("") + `<th></th></tr></thead><tbody>` +
+    liste.map(p => { const w = weg[p.pid], voll = fuer && DraftLogik.vereinsZahl(l, fuer, p.verein) >= E.max_je_verein, teuer = fuer && p.mw > DraftLogik.spielraum(E, l, fuer);
+      return `<tr class="${w ? "weg" : ""}"><td class="sname"><strong>${esc(p.name)}</strong>${w ? ` <span class="leise klein">→ ${esc(name(w.m))}</span>` : ""}</td>
+        <td>${esc(p.verein)}${voll && !w ? ` <span class="warn klein">voll</span>` : ""}</td><td>${posTag(p.pos)}</td>
+        <td class="r zahl ${teuer && !w ? "schlecht" : ""}">${mio(p.mw)}</td><td class="r zahl ${p.d7 > 0 ? "gut" : p.d7 < 0 ? "schlecht" : ""}">${p.d7 == null ? "–" : (p.d7 > 0 ? "+" : "") + mio(p.d7)}</td>
+        <td class="r zahl">${fmt(p.tp)}</td><td class="r zahl">${fmt(p.ap)}</td><td class="r zahl leise">${fmt(p.e)}</td><td class="r zahl leise">${fmt(p.s11)}</td>
+        <td class="r">${darf && !w ? `<button class="klein ${!voll && !teuer ? "haupt" : ""}" data-pick="${p.pid}" ${!voll && !teuer ? "" : "disabled"}>Pick</button>` : ""}</td></tr>`; }).join("") +
+    `</tbody></table></div>${gesamt > liste.length ? `<p style="text-align:center"><button data-akt="mehr">Weitere zeigen</button></p>` : ""}
+    <p class="hinweis">Punkte, Ø, Einsätze, Startelf: Bundesliga-Saison 26/27 (Kickbase). Ein Spieler kann in jeder Liga einmal gedraftet werden.</p></section>
+    <aside>${fuer ? kaderKarte(fuer, true) : `<section class="tafel"><p class="hinweis" style="margin:0">Hier erscheint der Kader des Managers, der am Zug ist.</p></section>`}</aside></div>`;
+  return h;
+}
+
+// ------------------------------------------------------------ Budget & Kader
+function kaderKarte(m, dran) {
+  const l = L(), k = DraftLogik.kader(l, m).slice().sort((a, b) => a.nr - b.nr), aus = DraftLogik.ausgaben(l, m), rest = E.budget - aus;
+  const g = DraftLogik.grenze(E), proz = Math.min(100, aus / (isFinite(g) ? g : E.budget) * 100);
+  const vz = {}; k.forEach(p => { if (!p.manuell && p.verein) vz[p.verein] = (vz[p.verein] || 0) + 1; });
+  const pz = {}; k.forEach(p => pz[p.pos] = (pz[p.pos] || 0) + 1);
+  return `<div class="kk ${dran ? "dran" : ""}"><div class="kopfz"><strong>${esc(name(m))}</strong><span class="zahl ${rest < 0 ? "schlecht" : ""}">${mio(rest)}</span></div>
+    <div class="leise klein">${esc(herkunft(m))}</div>
+    <div class="budget ${rest < 0 ? "ueber" : ""}"><i style="width:${proz.toFixed(1)}%"></i></div>
+    ${isFinite(g) ? `<div class="klein" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px"><span class="leise">${E.budget_hart ? "Budget-Grenze" : "max. Minus " + Math.round(E.minus_quote * 100) + " % vom Kaderwert"}</span><span>noch möglich <strong class="zahl">${mio(Math.max(0, DraftLogik.spielraum(E, l, m)))}</strong></span></div>` : ""}
+    <div class="leise klein" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px"><span>${k.length}/${E.runden} Spieler · Kaderwert ${mio(aus)}</span><span>${POSL.map(p => `${p} ${pz[p] || 0}`).join(" · ")}</span></div>
+    <div class="kz" style="margin-top:8px">${k.map(p => `<span class="leise zahl">${p.runde}.</span><span>${posTag(p.pos)} ${esc(p.name)} <span class="leise klein">${esc(p.verein || "")}</span></span><span class="mw">${p.manuell ? "0 €" : mio(p.mw)}</span>`).join("") || `<span></span><span class="leise">noch kein Spieler</span><span></span>`}</div>
+    ${Object.keys(vz).length ? `<div class="vereine">${Object.entries(vz).sort((a, b) => b[1] - a[1]).map(([v, n]) => `<span class="${n >= E.max_je_verein ? "voll" : ""}">${esc(v)} ${n}/${E.max_je_verein}</span>`).join("")}</div>` : ""}</div>`;
+}
+function kaderSeite() {
+  const l = L(), st = DraftLogik.stand(E, l, jetzt()), r = l.reihenfolge.length ? l.reihenfolge : tn().map(x => x.id);
+  return `<p class="hinweis" style="margin-top:0">Budget ${mio(E.budget, 0)} je Manager${!E.budget_hart && E.minus_quote != null ? ` – ins Minus bis ${Math.round(E.minus_quote * 100)} % des Kaderwerts (Kickbase-Regel), Kaderwert also höchstens ${mio(DraftLogik.grenze(E))}` : ""} · Kader 16, davon ${E.runden} gedraftet, max. ${E.max_je_verein} Spieler je Verein. Manuell eingetragene Spieler kosten 0 € und zählen nicht zur Vereinsgrenze.</p>
+    <div class="karten">${r.map(m => kaderKarte(m, st.aktuell && st.aktuell.m === m)).join("")}</div>`;
+}
+
+// ------------------------------------------------------------ Verlauf
+function verlauf() {
+  const l = L(), key = ligaCfg().key, p = l.picks.slice().sort((a, b) => Date.parse(b.zeit) - Date.parse(a.zeit));
+  const log = (DR.log || []).filter(x => !x.liga || x.liga === key).slice().reverse();
+  return `<div class="spalten"><section class="tafel"><h3 style="margin-bottom:8px">Picks (neueste zuerst)</h3><div class="verlauf">` +
+    (p.map(x => `<div class="z"><span class="zahl leise">#${x.nr}</span><span><strong>${esc(name(x.m))}</strong> <span class="leise">wählt</span> <strong>${esc(x.name)}</strong> ${posTag(x.pos)} <span class="leise klein">${esc(x.verein || "")} · ${x.manuell ? "manuell, 0 €" : mio(x.mw)}${x.zeit_ueber ? " · " + x.zeit_ueber + " s über der Zeit" : ""}</span></span><span class="leise klein">${uhrzeit(Date.parse(x.zeit))}</span></div>`).join("") || `<p class="hinweis">Noch keine Picks.</p>`) +
+    `</div></section><aside class="tafel"><h3 style="margin-bottom:8px">Protokoll</h3>${log.map(x => `<div class="klein" style="padding:5px 0;border-bottom:1px solid var(--line)"><span class="leise">${datumZeit(Date.parse(x.zeit))} · ${esc(x.admin)}</span><br>${esc(x.text)}</div>`).join("") || `<p class="hinweis">Keine Einträge.</p>`}</aside></div>`;
+}
+
+// ------------------------------------------------------------ Dialoge
+function dialog(html) { const d = document.getElementById("dlg"); d.innerHTML = html; d.showModal(); return d; }
+function anmeldeDialog() {
+  const d = dialog(`<h2 style="margin-bottom:12px">Admin-Anmeldung</h2>
+    <div class="feld"><label for="dPin">Admin-PIN</label><input id="dPin" autocomplete="off" maxlength="16"></div>
+    <label class="haken"><input type="checkbox" id="dMerk" checked> auf diesem Gerät angemeldet bleiben</label>
+    <p class="hinweis">Nur Admins tragen beim Live-Draft die Picks ein. Zuschauen geht ohne Anmeldung.</p>
+    <div class="knoepfe"><button data-akt="schliessen">Abbrechen</button><button class="haupt" data-akt="anmeldenOk">Anmelden</button></div>`);
+  setTimeout(() => d.querySelector("#dPin").focus(), 30);
+}
+async function anmelden() {
+  const pin = document.getElementById("dPin").value.trim();
+  if (!pin) return;
+  const r = await senden("/anmelden", {pin});
+  if (!r.ok) return meldung(r.fehler || "Anmeldung fehlgeschlagen.", true);
+  ich = {admin: r.admin, pin};
+  merken("ich", document.getElementById("dMerk").checked ? ich : null);
+  document.getElementById("dlg").close(); meldung("Angemeldet als Admin " + r.admin + "."); zeichnen();
+}
+function pickDialog(pid) {
+  const l = L(), st = DraftLogik.stand(E, l, jetzt()), p = POOL_KARTE[pid];
+  if (!st.aktuell || !p) return;
+  const rest = E.budget - DraftLogik.ausgaben(l, st.aktuell.m) - p.mw;
+  dialog(`<h2 style="margin-bottom:6px">Pick #${st.aktuell.nr}</h2><p class="leise klein" style="margin-top:0">${esc(name(st.aktuell.m))} · Runde ${st.aktuell.runde}</p>
+    <div class="tafel" style="display:grid;gap:4px"><strong style="font-size:1.15rem">${esc(p.name)}</strong><span>${posTag(p.pos)} ${esc(p.vname || p.verein)}</span><span class="zahl">${mio(p.mw)}</span></div>
+    <p class="klein">Kontostand danach: <strong class="zahl ${rest < 0 ? "schlecht" : ""}">${mio(rest)}</strong></p>
+    <div class="knoepfe"><button data-akt="schliessen">Abbrechen</button><button class="haupt" data-akt="pickOk" data-pid="${p.pid}" autofocus>Eintragen</button></div>`);
+}
+function manuellDialog() {
+  const l = L(), st = DraftLogik.stand(E, l, jetzt()); if (!st.aktuell) return;
+  const vereine = [...new Set(POOL.map(p => p.vname || p.verein))].sort();
+  dialog(`<h2 style="margin-bottom:6px">Spieler manuell eintragen</h2>
+    <p class="hinweis" style="margin-top:0">Für Spieler, die noch nicht in der App sind. 0 €, zählt nicht zur Vereinsgrenze. Pick #${st.aktuell.nr} für ${esc(name(st.aktuell.m))}.</p>
+    <div class="feld"><label for="mName">Vor- und Nachname</label><input id="mName" maxlength="60"></div>
+    <div class="feld"><label for="mPos">Position</label><select id="mPos">${POSL.map(p => `<option>${p}</option>`).join("")}</select></div>
+    <div class="feld"><label for="mVerein">Verein (voraussichtlich)</label><input id="mVerein" list="vListe" maxlength="40"><datalist id="vListe">${vereine.map(v => `<option value="${esc(v)}">`).join("")}</datalist></div>
+    <div class="knoepfe"><button data-akt="schliessen">Abbrechen</button><button class="haupt" data-akt="manuellOk">Eintragen</button></div>`);
+  setTimeout(() => document.getElementById("mName").focus(), 30);
+}
+function pidAusEingabe(v) { const m = String(v || "").match(/·\s*(\d+)\s*$/); if (m) return m[1];
+  const q = DraftLogik.normName(v), t = POOL.filter(p => p.such.includes(q)); return t.length === 1 ? t[0].pid : null; }
+async function pickSenden(pid, knopf) {
+  if (knopf) { knopf.disabled = true; knopf.textContent = "Speichere…"; }
+  const r = await admin("pick", {pid});
+  if (knopf) { knopf.disabled = false; knopf.textContent = "Eintragen"; }
+  if (r && r.ok) { const d = document.getElementById("dlg"); if (d.open) d.close(); const s = document.getElementById("schnell"); if (s) { s.value = ""; s.focus(); } }
+}
+
+// ------------------------------------------------------------ Zeichnen
+const SEITEN = {auslosung, board, spieler: spielerListe, kader: kaderSeite, verlauf};
+function zeichnen() {
+  const fokus = document.activeElement && document.activeElement.id, wert = fokus && document.activeElement.value, pos = fokus && document.activeElement.selectionStart;
+  zeichneKopf(); zeichneStatus(); zeichneAdmin(); zeichneUnterreiter(); liveInfo();
+  document.getElementById("inhalt").innerHTML = (SEITEN[ansicht.tab] || board)();
+  if (fokus) { const el = document.getElementById(fokus); if (el) { el.focus(); if (wert != null && "value" in el) el.value = wert; try { el.setSelectionRange(pos, pos); } catch (e) {} } }
+  // merken, was schon da war (Animation nur fuer Neues)
+  const l = L(), key = ligaCfg().key, pk = {}; l.picks.forEach(p => pk[p.nr] = 1);
+  zuletzt[key] = {nr: Object.assign({}, l.losung.nummern), zieh: l.losung.ziehung.length, picks: pk};
+  document.getElementById("fuss").innerHTML = `Kickbase Junkies · Draft-Board · ${live ? "Live-Stand vom Server" : "Stand beim Bauen der Seite"}. Marktwerte: Kickbase, täglich über die KBL-Seite.`;
+}
+
+// ------------------------------------------------------------ Ereignisse
+document.addEventListener("click", async ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  if (b.dataset.liga) { ansicht.liga = b.dataset.liga; merken("liga", ansicht.liga); ansicht.tab = standardTab(); zeichnen(); return; }
+  if (b.dataset.tab) { ansicht.tab = b.dataset.tab; merken("tab", ansicht.tab); zeichnen(); return; }
+  if (b.dataset.fpos != null) { ansicht.pos = b.dataset.fpos; zeichnen(); return; }
+  if (b.dataset.pick) { pickDialog(b.dataset.pick); return; }
+  const a = b.dataset.akt; if (!a) return;
+  const L0 = L();
+  if (a === "anmelden") anmeldeDialog();
+  else if (a === "anmeldenOk") anmelden();
+  else if (a === "abmelden") { ich = null; merken("ich", null); zeichnen(); }
+  else if (a === "schliessen") document.getElementById("dlg").close();
+  else if (a === "los1") admin("los1");
+  else if (a === "los1alle") { if (confirm("Allen restlichen Managern auf einmal eine Nummer zulosen?")) admin("los1", {alle: true}); }
+  else if (a === "los2") admin("los2");
+  else if (a === "los2alle") { if (confirm("Die restliche Reihenfolge auf einmal ziehen?")) admin("los2", {alle: true}); }
+  else if (a === "losungZurueck") { if (confirm("Auslosung dieser Liga wirklich zurücksetzen?")) admin("losung_zurueck"); }
+  else if (a === "starten") { if (confirm("Live-Draft für " + ligaCfg().name + " jetzt starten? Die Uhr für Pick 1 läuft sofort.")) { await admin("starten"); ansicht.tab = "board"; zeichnen(); } }
+  else if (a === "pause") admin("pause");
+  else if (a === "weiter") admin("weiter");
+  else if (a === "mw") admin("mw");
+  else if (a === "loeschen") { const nr = document.getElementById("aLoesch").value; if (nr && confirm("Pick #" + nr + " löschen?")) admin("loeschen", {nr: +nr}); }
+  else if (a === "letzterWeg") { const p = L0.picks.slice().sort((x, y) => Date.parse(y.zeit) - Date.parse(x.zeit))[0]; if (p && confirm("Letzten Pick löschen: #" + p.nr + " " + p.name + "?")) admin("loeschen", {nr: p.nr}); }
+  else if (a === "verknuepfen") { const pid = pidAusEingabe(document.getElementById("aVerkPid").value); if (!pid) return meldung("Spieler aus der Liste wählen.", true); admin("verknuepfen", {nr: +document.getElementById("aVerk").value, pid}); }
+  else if (a === "ligaZurueck") { const t = prompt("Alles in dieser Liga (Auslosung und Picks) löschen? Zum Bestätigen ZURÜCK eingeben."); if (t === "ZURÜCK") admin("liga_zurueck", {bestaetigung: "ZURÜCK"}); }
+  else if (a === "schnellPick") { const pid = pidAusEingabe(document.getElementById("schnell").value); if (!pid) return meldung("Spieler nicht eindeutig – bitte aus der Vorschlagsliste wählen.", true); pickSenden(pid, b); }
+  else if (a === "pickOk") pickSenden(b.dataset.pid, b);
+  else if (a === "manuell") manuellDialog();
+  else if (a === "manuellOk") { const r = await admin("pick", {manuell: {name: document.getElementById("mName").value, pos: document.getElementById("mPos").value, verein: document.getElementById("mVerein").value}}); if (r && r.ok) document.getElementById("dlg").close(); }
+  else if (a === "mehr") { ansicht.anz += 100; zeichnen(); }
+});
+document.addEventListener("keydown", ev => {
+  if (ev.key !== "Enter") return;
+  if (ev.target.id === "schnell") { ev.preventDefault(); document.querySelector('[data-akt="schnellPick"]').click(); }
+  if (ev.target.id === "dPin") { ev.preventDefault(); anmelden(); }
+});
+document.addEventListener("input", ev => {
+  const id = ev.target.id;
+  if (id === "fSuche") { ansicht.suche = ev.target.value; ansicht.anz = 80; zeichnen(); }
+  else if (id === "fMin") { ansicht.mwMin = ev.target.value; zeichnen(); }
+  else if (id === "fMax") { ansicht.mwMax = ev.target.value; zeichnen(); }
+});
+document.addEventListener("change", ev => {
+  const id = ev.target.id;
+  if (id === "fVerein") { ansicht.verein = ev.target.value; zeichnen(); }
+  else if (id === "fWeg") { ansicht.zeigeWeg = ev.target.checked; zeichnen(); }
+});
+document.addEventListener("click", ev => { const th = ev.target.closest("th[data-sort]"); if (!th) return; const k = th.dataset.sort;
+  ansicht.sort = ansicht.sort[0] === k ? [k, -ansicht.sort[1]] : [k, ["name", "verein", "pos"].includes(k) ? 1 : -1]; zeichnen(); });
+
+if (!ansicht.tab) ansicht.tab = standardTab();
+zeichnen(); poolLaden(); if (E.worker_url) takt();
+</script>
+</body>
+</html>

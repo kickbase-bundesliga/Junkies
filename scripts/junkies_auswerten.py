@@ -775,3 +775,45 @@ if __name__ == "__main__":
     import sys
     e = auswerten()
     json.dump(e, sys.stdout, ensure_ascii=False, indent=1, default=str)
+
+
+# ---------------------------------------------------------------- Draft-Teilnehmer (Rueckrunde)
+
+DRAFT_TEILNEHMER = os.path.join(DATEN, "draft_teilnehmer.json")
+
+
+def draft_teilnehmer(erg=None, schreiben=False):
+    """Teilnehmer je Draft-Liga (config draft.ligen[].plaetze) aus den Hinrunden-Tabellen Liga A-C.
+    Reihenfolge: Liga A Platz 1.., dann Liga B, dann Liga C (so werden in Losung 1 die Nummern verteilt).
+    endgueltig = der letzte Hinrunden-Spieltag ist in allen Ligen fertig."""
+    cfg = lesen(CONFIG)
+    dr = cfg.get("draft")
+    if not dr:
+        return None
+    erg = erg or auswerten()
+    q = erg["formate"].get("quali") or {"ligen": []}
+    hb = cfg["hinrunde_bis"]
+    stand = min([l["akt"] for l in q["ligen"]] or [0])
+    aus = {"stand_st": stand, "hinrunde_bis": hb, "endgueltig": bool(q["ligen"]) and stand >= hb, "ligen": {}}
+    aendern = dr.get("teilnehmer_aendern") or {}
+    for dl in dr.get("ligen", []):
+        von, bis = dl["plaetze"]
+        liste = []
+        for l in q["ligen"]:
+            tab = l["tabellen"].get(min(hb, l["akt"])) or []
+            for z in tab:
+                if von <= z["platz"] <= bis:
+                    liste.append({"id": str(z["id"]), "name": z["name"], "herkunft": "%s · Platz %d" % (l["kurz"], z["platz"]),
+                                  "gesamt": z["gesamt"]})
+        a = aendern.get(dl["key"]) or {}
+        raus = {str(x) for x in a.get("raus", [])}
+        liste = [x for x in liste if x["id"] not in raus]
+        for x in a.get("rein", []):
+            liste.append({"id": str(x["id"]), "name": x["name"], "herkunft": x.get("herkunft", "Nachrücker"), "gesamt": None})
+        aus["ligen"][dl["key"]] = liste
+    if schreiben:
+        alt = lesen(DRAFT_TEILNEHMER)
+        if (alt or {}).get("ligen") != aus["ligen"] or (alt or {}).get("endgueltig") != aus["endgueltig"]:
+            with open(DRAFT_TEILNEHMER, "w", encoding="utf-8") as f:
+                json.dump(aus, f, ensure_ascii=False, indent=1)
+    return aus

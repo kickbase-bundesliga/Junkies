@@ -1,0 +1,283 @@
+{
+ "stand_st": 14,
+ "hinrunde_bis": 14,
+ "endgueltig": true,
+ "ligen": {
+  "liga1": [
+   {
+    "id": "2543617",
+    "name": "Christian78cs",
+    "herkunft": "Liga A · Platz 1",
+    "gesamt": 14539
+   },
+   {
+    "id": "1981519",
+    "name": "Daniel_Niederlande",
+    "herkunft": "Liga A · Platz 2",
+    "gesamt": 14414
+   },
+   {
+    "id": "202239",
+    "name": "TravisSkov",
+    "herkunft": "Liga A · Platz 3",
+    "gesamt": 13887
+   },
+   {
+    "id": "1567969",
+    "name": "Sportfan13",
+    "herkunft": "Liga A · Platz 4",
+    "gesamt": 13856
+   },
+   {
+    "id": "3275140",
+    "name": "Marcelo1848",
+    "herkunft": "Liga A · Platz 5",
+    "gesamt": 13424
+   },
+   {
+    "id": "2646552",
+    "name": "dmp",
+    "herkunft": "Liga B · Platz 1",
+    "gesamt": 15293
+   },
+   {
+    "id": "2598323",
+    "name": "Kevin Manthey",
+    "herkunft": "Liga B · Platz 2",
+    "gesamt": 15185
+   },
+   {
+    "id": "1450470",
+    "name": "Meister",
+    "herkunft": "Liga B · Platz 3",
+    "gesamt": 14215
+   },
+   {
+    "id": "2729462",
+    "name": "itscalledsoccer",
+    "herkunft": "Liga B · Platz 4",
+    "gesamt": 13833
+   },
+   {
+    "id": "338218",
+    "name": "Budiii",
+    "herkunft": "Liga B · Platz 5",
+    "gesamt": 13549
+   },
+   {
+    "id": "1684680",
+    "name": "Seando",
+    "herkunft": "Liga C · Platz 1",
+    "gesamt": 16013
+   },
+   {
+    "id": "769136",
+    "name": "Benyos24",
+    "herkunft": "Liga C · Platz 2",
+    "gesamt": 14833
+   },
+   {
+    "id": "1576400",
+    "name": "sandro1879",
+    "herkunft": "Liga C · Platz 3",
+    "gesamt": 14353
+   },
+   {
+    "id": "3250420",
+    "name": "uli",
+    "herkunft": "Liga C · Platz 4",
+    "gesamt": 13995
+   },
+   {
+    "id": "1233547",
+    "name": "David9",
+    "herkunft": "Liga C · Platz 5",
+    "gesamt": 13945
+   }
+  ],
+  "liga2": [
+   {
+    "id": "2555651",
+    "name": "vanderfart",
+    "herkunft": "Liga A · Platz 6",
+    "gesamt": 12646
+   },
+   {
+    "id": "2240874",
+    "name": "DimaL",
+    "herkunft": "Liga A · Platz 7",
+    "gesamt": 12529
+   },
+   {
+    "id": "2252575",
+    "name": "Snerti",
+    "herkunft": "Liga A · Platz 8",
+    "gesamt": 12306
+   },
+   {
+    "id": "1451237",
+    "name": "marcothebaumi",
+    "herkunft": "Liga A · Platz 9",
+    "gesamt": 12191
+   },
+   {
+    "id": "699062",
+    "name": "T800",
+    "herkunft": "Liga A · Platz 10",
+    "gesamt": 12002
+   },
+   {
+    "id": "2587934",
+    "name": "Jan Kiefer",
+    "herkunft": "Liga B · Platz 6",
+    "gesamt": 13420
+   },
+   {
+    "id": "730586",
+    "name": "Philipp",
+    "herkunft": "Liga B · Platz 7",
+    "gesamt": 13333
+   },
+   {
+    "id": "1677028",
+    "name": "Kasper",
+    "herkunft": "Liga B · Platz 8",
+    "gesamt": 12663
+   },
+   {
+    "id": "1622434",
+    "name": "Markus",
+    "herkunft": "Liga B · Platz 9",
+    "gesamt": 12576
+   },
+   {
+    "id": "478689",
+    "name": "John",
+    "herkunft": "Liga B · Platz 10",
+    "gesamt": 12217
+   },
+   {
+    "id": "1688417",
+    "name": "Acke1899",
+    "herkunft": "Liga C · Platz 6",
+    "gesamt": 12795
+   },
+   {
+    "id": "1371179",
+    "name": "BennetBvB",
+    "herkunft": "Liga C · Platz 7",
+    "gesamt": 12639
+   },
+   {
+    "id": "1406025",
+    "name": "Tillox96",
+    "herkunft": "Liga C · Platz 8",
+    "gesamt": 12338
+   },
+   {
+    "id": "2912849",
+    "name": "Toni41187",
+    "herkunft": "Liga C · Platz 9",
+    "gesamt": 12326
+   },
+   {
+    "id": "2669371",
+    "name": "Lakaka",
+    "herkunft": "Liga C · Platz 10",
+    "gesamt": 11548
+   }
+  ],
+  "liga3": [
+   {
+    "id": "1818625",
+    "name": "Martin Reim ⭐⭐⭐️",
+    "herkunft": "Liga A · Platz 11",
+    "gesamt": 11955
+   },
+   {
+    "id": "1027810",
+    "name": "specialone",
+    "herkunft": "Liga A · Platz 12",
+    "gesamt": 11689
+   },
+   {
+    "id": "3332630",
+    "name": "sonne-theGamer",
+    "herkunft": "Liga A · Platz 13",
+    "gesamt": 11230
+   },
+   {
+    "id": "1808207",
+    "name": "turbojoni",
+    "herkunft": "Liga A · Platz 14",
+    "gesamt": 10745
+   },
+   {
+    "id": "1212731",
+    "name": "Marvhin23",
+    "herkunft": "Liga A · Platz 15",
+    "gesamt": 8726
+   },
+   {
+    "id": "1165589",
+    "name": "Stammler9",
+    "herkunft": "Liga B · Platz 11",
+    "gesamt": 12177
+   },
+   {
+    "id": "2589813",
+    "name": "Nicklas",
+    "herkunft": "Liga B · Platz 12",
+    "gesamt": 11419
+   },
+   {
+    "id": "1703788",
+    "name": "Samis11",
+    "herkunft": "Liga B · Platz 13",
+    "gesamt": 11274
+   },
+   {
+    "id": "1997392",
+    "name": "FreshWieAirwaves",
+    "herkunft": "Liga B · Platz 14",
+    "gesamt": 11237
+   },
+   {
+    "id": "1408411",
+    "name": "Harvey",
+    "herkunft": "Liga B · Platz 15",
+    "gesamt": 10286
+   },
+   {
+    "id": "915846",
+    "name": "SebFCA",
+    "herkunft": "Liga C · Platz 11",
+    "gesamt": 10921
+   },
+   {
+    "id": "1923586",
+    "name": "Eckman05",
+    "herkunft": "Liga C · Platz 12",
+    "gesamt": 10889
+   },
+   {
+    "id": "2664047",
+    "name": "Hanuta",
+    "herkunft": "Liga C · Platz 13",
+    "gesamt": 10539
+   },
+   {
+    "id": "1623645",
+    "name": "Poet10",
+    "herkunft": "Liga C · Platz 14",
+    "gesamt": 10289
+   },
+   {
+    "id": "2171487",
+    "name": "Chris",
+    "herkunft": "Liga C · Platz 15",
+    "gesamt": 8791
+   }
+  ]
+ }
+}

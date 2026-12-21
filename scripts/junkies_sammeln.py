@@ -387,6 +387,9 @@ def main():
         from junkies_auswerten import historie_sichern
         for pfad in historie_sichern():
             print("Historie gesichert: %s" % pfad)
+        # Teilnehmer fuer den Rueckrunden-Draft (aus der Hinrunden-Tabelle)
+        from junkies_auswerten import draft_teilnehmer
+        draft_teilnehmer(schreiben=True)
     print("\nFertig. Daten liegen in %s" % DATEN)
 
 
