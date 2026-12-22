@@ -2,7 +2,7 @@
  "liga": "6272609",
  "spieltag": 14,
  "fertig": true,
- "abgerufen": "2026-12-22T02:54:16Z",
+ "abgerufen": "2026-12-22T13:02:37Z",
  "letzter_anstoss": "2026-12-20T18:30:00Z",
  "manager": [
   {
@@ -35,7 +35,7 @@
    "punkte": 557,
    "gesamt": 12217,
    "platz": 10,
-   "st_platz": 15,
+   "st_platz": 14,
    "teamwert": 178887885.0,
    "aufstellung_ids": [
     "72",
@@ -58,7 +58,7 @@
    "punkte": 871,
    "gesamt": 13333,
    "platz": 7,
-   "st_platz": 10,
+   "st_platz": 9,
    "teamwert": 208273210.0,
    "aufstellung_ids": [
     "6160",
@@ -81,7 +81,7 @@
    "punkte": 688,
    "gesamt": 12177,
    "platz": 11,
-   "st_platz": 13,
+   "st_platz": 12,
    "teamwert": 145036807.0,
    "aufstellung_ids": [
     "1590",
@@ -103,8 +103,8 @@
    "admin": false,
    "punkte": 767,
    "gesamt": 10286,
-   "platz": 15,
-   "st_platz": 12,
+   "platz": 14,
+   "st_platz": 11,
    "teamwert": 144601489.0,
    "aufstellung_ids": [
     "3218",
@@ -127,7 +127,7 @@
    "punkte": 933,
    "gesamt": 14215,
    "platz": 3,
-   "st_platz": 9,
+   "st_platz": 8,
    "teamwert": 210234253.0,
    "aufstellung_ids": [
     "577",
@@ -190,35 +190,12 @@
    ]
   },
   {
-   "id": "1703788",
-   "name": "Samis11 ",
-   "admin": false,
-   "punkte": 955,
-   "gesamt": 11274,
-   "platz": 13,
-   "st_platz": 8,
-   "teamwert": 154162596.0,
-   "aufstellung_ids": [
-    "8227",
-    "3350",
-    "10049",
-    "7283",
-    "11008",
-    "2694",
-    "2897",
-    "3120",
-    "2764",
-    "12294",
-    "3193"
-   ]
-  },
-  {
    "id": "1997392",
    "name": "FreshWieAirwaves",
    "admin": false,
    "punkte": 956,
    "gesamt": 11237,
-   "platz": 14,
+   "platz": 13,
    "st_platz": 7,
    "teamwert": 145986272.0,
    "aufstellung_ids": [
@@ -240,8 +217,8 @@
    "admin": true,
    "punkte": 0,
    "gesamt": 0,
-   "platz": 16,
-   "st_platz": 16,
+   "platz": 15,
+   "st_platz": 15,
    "teamwert": 0.0,
    "aufstellung_ids": []
   },
@@ -275,7 +252,7 @@
    "punkte": 566,
    "gesamt": 11419,
    "platz": 12,
-   "st_platz": 14,
+   "st_platz": 13,
    "teamwert": 106598566.0,
    "aufstellung_ids": [
     "2195",
@@ -344,7 +321,7 @@
    "punkte": 852,
    "gesamt": 13833,
    "platz": 4,
-   "st_platz": 11,
+   "st_platz": 10,
    "teamwert": 195401960.0,
    "aufstellung_ids": [
     "524",
@@ -359,6 +336,30 @@
     "7737",
     "7158"
    ]
+  },
+  {
+   "id": "1703788",
+   "name": "Samis11 ",
+   "admin": false,
+   "punkte": 955,
+   "gesamt": 11274,
+   "platz": 13,
+   "st_platz": 8,
+   "teamwert": 154162596.0,
+   "aufstellung_ids": [
+    "8227",
+    "3350",
+    "10049",
+    "7283",
+    "11008",
+    "2694",
+    "2897",
+    "3120",
+    "2764",
+    "12294",
+    "3193"
+   ],
+   "ausgetreten": true
   }
  ],
  "aufstellungen": {
@@ -1001,84 +1002,6 @@
    ],
    "bank": []
   },
-  "1703788": {
-   "elf": [
-    {
-     "id": "2694",
-     "name": "Stiller",
-     "verein": "9",
-     "punkte": 27
-    },
-    {
-     "id": "2764",
-     "name": "Keitel",
-     "verein": "13",
-     "punkte": 47
-    },
-    {
-     "id": "2897",
-     "name": "Reitz",
-     "verein": "43",
-     "punkte": 47
-    },
-    {
-     "id": "3120",
-     "name": "Bischof",
-     "verein": "2",
-     "punkte": 324
-    },
-    {
-     "id": "3193",
-     "name": "Tiago Tomás",
-     "verein": "9",
-     "punkte": 52
-    },
-    {
-     "id": "3350",
-     "name": "Keidel",
-     "verein": "77",
-     "punkte": 62
-    },
-    {
-     "id": "7283",
-     "name": "Brackelmann",
-     "verein": "13",
-     "punkte": 149
-    },
-    {
-     "id": "8227",
-     "name": "Vandevoordt",
-     "verein": "43",
-     "punkte": 112
-    },
-    {
-     "id": "10049",
-     "name": "Behrens",
-     "verein": "13",
-     "punkte": 61
-    },
-    {
-     "id": "11008",
-     "name": "Banzuzi",
-     "verein": "43",
-     "punkte": 83
-    },
-    {
-     "id": "12294",
-     "name": "Amaimouni",
-     "verein": "4",
-     "punkte": -9
-    }
-   ],
-   "bank": [
-    {
-     "id": "13888",
-     "name": "Doué",
-     "verein": "7",
-     "punkte": 20
-    }
-   ]
-  },
   "1997392": {
    "elf": [
     {
@@ -1537,6 +1460,84 @@
     }
    ],
    "bank": []
+  },
+  "1703788": {
+   "elf": [
+    {
+     "id": "2694",
+     "name": "Stiller",
+     "verein": "9",
+     "punkte": 27
+    },
+    {
+     "id": "2764",
+     "name": "Keitel",
+     "verein": "13",
+     "punkte": 47
+    },
+    {
+     "id": "2897",
+     "name": "Reitz",
+     "verein": "43",
+     "punkte": 47
+    },
+    {
+     "id": "3120",
+     "name": "Bischof",
+     "verein": "2",
+     "punkte": 324
+    },
+    {
+     "id": "3193",
+     "name": "Tiago Tomás",
+     "verein": "9",
+     "punkte": 52
+    },
+    {
+     "id": "3350",
+     "name": "Keidel",
+     "verein": "77",
+     "punkte": 62
+    },
+    {
+     "id": "7283",
+     "name": "Brackelmann",
+     "verein": "13",
+     "punkte": 149
+    },
+    {
+     "id": "8227",
+     "name": "Vandevoordt",
+     "verein": "43",
+     "punkte": 112
+    },
+    {
+     "id": "10049",
+     "name": "Behrens",
+     "verein": "13",
+     "punkte": 61
+    },
+    {
+     "id": "11008",
+     "name": "Banzuzi",
+     "verein": "43",
+     "punkte": 83
+    },
+    {
+     "id": "12294",
+     "name": "Amaimouni",
+     "verein": "4",
+     "punkte": -9
+    }
+   ],
+   "bank": [
+    {
+     "id": "13888",
+     "name": "Doué",
+     "verein": "7",
+     "punkte": 20
+    }
+   ]
   }
  }
 }

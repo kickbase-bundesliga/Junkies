@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-22T03:02:17Z",
+ "abgerufen": "2026-12-22T13:09:43Z",
  "kader": {
   "418331": [
    {
@@ -383,11 +383,6 @@
     "marktwert": 5635750
    },
    {
-    "id": "11955",
-    "name": "El Khannouss",
-    "marktwert": 20479642
-   },
-   {
     "id": "6300",
     "name": "Ouédraogo",
     "marktwert": 1062209
@@ -406,6 +401,11 @@
     "id": "1223",
     "name": "Friedrich",
     "marktwert": 2703297
+   },
+   {
+    "id": "3318",
+    "name": "Königsdörffer",
+    "marktwert": 4421008
    }
   ],
   "1502756": [
@@ -492,11 +492,6 @@
     "marktwert": 23389204
    },
    {
-    "id": "9684",
-    "name": "Claude-Maurice",
-    "marktwert": 9927550
-   },
-   {
     "id": "2255",
     "name": "Burkardt",
     "marktwert": 29983754
@@ -517,11 +512,6 @@
     "marktwert": 21187578
    },
    {
-    "id": "6319",
-    "name": "Honorat",
-    "marktwert": 9247049
-   },
-   {
     "id": "9754",
     "name": "Bah",
     "marktwert": 12641571
@@ -540,6 +530,11 @@
     "id": "8001",
     "name": "Lochoshvili",
     "marktwert": 5096832
+   },
+   {
+    "id": "1873",
+    "name": "Kobel",
+    "marktwert": 15302794
    }
   ],
   "1622434": [
@@ -788,6 +783,11 @@
     "id": "12284",
     "name": "Kosugi",
     "marktwert": 2598884
+   },
+   {
+    "id": "9384",
+    "name": "Darvich",
+    "marktwert": 506371
    }
   ],
   "1881506": [
@@ -971,11 +971,6 @@
     "marktwert": 20452441
    },
    {
-    "id": "2006",
-    "name": "Posch",
-    "marktwert": 11061112
-   },
-   {
     "id": "8301",
     "name": "Sirch",
     "marktwert": 1850466
@@ -999,6 +994,11 @@
     "id": "3471",
     "name": "Hložek",
     "marktwert": 8820648
+   },
+   {
+    "id": "8367",
+    "name": "Sambi Lokonga",
+    "marktwert": 2317289
    }
   ],
   "2755846": [
@@ -1031,11 +1031,6 @@
     "id": "2141",
     "name": "Baku",
     "marktwert": 20491233
-   },
-   {
-    "id": "1809",
-    "name": "Wolf",
-    "marktwert": 10841993
    },
    {
     "id": "12321",
@@ -1071,6 +1066,11 @@
     "id": "14251",
     "name": "Saibari",
     "marktwert": 5691343
+   },
+   {
+    "id": "89",
+    "name": "Günter",
+    "marktwert": 500000
    }
   ]
  }

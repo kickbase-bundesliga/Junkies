@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-22T02:55:45Z",
+ "abgerufen": "2026-12-22T13:03:54Z",
  "kader": {
   "338218": [
    {
@@ -502,68 +502,6 @@
     "marktwert": 15509111
    }
   ],
-  "1703788": [
-   {
-    "id": "3120",
-    "name": "Bischof",
-    "marktwert": 25735678
-   },
-   {
-    "id": "11008",
-    "name": "Banzuzi",
-    "marktwert": 13790352
-   },
-   {
-    "id": "2897",
-    "name": "Reitz",
-    "marktwert": 9966197
-   },
-   {
-    "id": "8227",
-    "name": "Vandevoordt",
-    "marktwert": 22321176
-   },
-   {
-    "id": "3350",
-    "name": "Keidel",
-    "marktwert": 15175099
-   },
-   {
-    "id": "10049",
-    "name": "Behrens",
-    "marktwert": 14617889
-   },
-   {
-    "id": "2764",
-    "name": "Keitel",
-    "marktwert": 4785521
-   },
-   {
-    "id": "3193",
-    "name": "Tiago Tomás",
-    "marktwert": 3277794
-   },
-   {
-    "id": "2694",
-    "name": "Stiller",
-    "marktwert": 24853348
-   },
-   {
-    "id": "7283",
-    "name": "Brackelmann",
-    "marktwert": 11513299
-   },
-   {
-    "id": "13888",
-    "name": "Doué",
-    "marktwert": 4656895
-   },
-   {
-    "id": "12294",
-    "name": "Amaimouni",
-    "marktwert": 967925
-   }
-  ],
   "1997392": [
    {
     "id": "2522",
@@ -935,6 +873,7 @@
     "name": "Rots",
     "marktwert": 7015916
    }
-  ]
+  ],
+  "1703788": []
  }
 }
