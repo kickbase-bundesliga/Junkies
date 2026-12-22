@@ -227,7 +227,7 @@
     "_pickzeit": "Pickzeit je Runde in Sekunden (Runde 1-4: 90 s, Runde 5-6: 180 s). Nur Anzeige, die Admins tragen ein.",
     "mw_update": "22:04",
     "spielerliste": "https://kickbase-bundesliga.github.io/data/marktwerte/bundesliga.json",
-    "worker_url": "",
+    "worker_url": "https://junkies-draft.stefan-poetukat.workers.dev",
     "_worker_url": "Adresse des Cloudflare Workers, z. B. https://junkies-draft.<name>.workers.dev - leer = Seite nur lesend",
     "ligen": [
       {
