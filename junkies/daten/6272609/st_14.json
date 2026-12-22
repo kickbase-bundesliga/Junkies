@@ -2,7 +2,7 @@
  "liga": "6272609",
  "spieltag": 14,
  "fertig": true,
- "abgerufen": "2026-12-22T13:02:37Z",
+ "abgerufen": "2026-12-22T23:18:49Z",
  "letzter_anstoss": "2026-12-20T18:30:00Z",
  "manager": [
   {
@@ -35,7 +35,7 @@
    "punkte": 557,
    "gesamt": 12217,
    "platz": 10,
-   "st_platz": 14,
+   "st_platz": 13,
    "teamwert": 178887885.0,
    "aufstellung_ids": [
     "72",
@@ -75,35 +75,12 @@
    ]
   },
   {
-   "id": "1165589",
-   "name": "Stammler9",
-   "admin": false,
-   "punkte": 688,
-   "gesamt": 12177,
-   "platz": 11,
-   "st_platz": 12,
-   "teamwert": 145036807.0,
-   "aufstellung_ids": [
-    "1590",
-    "7215",
-    "3759",
-    "7616",
-    "1540",
-    "6174",
-    "11162",
-    "2988",
-    "2714",
-    "3318",
-    "3471"
-   ]
-  },
-  {
    "id": "1408411",
    "name": "Harvey",
    "admin": false,
    "punkte": 767,
    "gesamt": 10286,
-   "platz": 14,
+   "platz": 13,
    "st_platz": 11,
    "teamwert": 144601489.0,
    "aufstellung_ids": [
@@ -195,7 +172,7 @@
    "admin": false,
    "punkte": 956,
    "gesamt": 11237,
-   "platz": 13,
+   "platz": 12,
    "st_platz": 7,
    "teamwert": 145986272.0,
    "aufstellung_ids": [
@@ -217,8 +194,8 @@
    "admin": true,
    "punkte": 0,
    "gesamt": 0,
-   "platz": 15,
-   "st_platz": 15,
+   "platz": 14,
+   "st_platz": 14,
    "teamwert": 0.0,
    "aufstellung_ids": []
   },
@@ -251,8 +228,8 @@
    "admin": false,
    "punkte": 566,
    "gesamt": 11419,
-   "platz": 12,
-   "st_platz": 13,
+   "platz": 11,
+   "st_platz": 12,
    "teamwert": 106598566.0,
    "aufstellung_ids": [
     "2195",
@@ -336,6 +313,30 @@
     "7737",
     "7158"
    ]
+  },
+  {
+   "id": "1165589",
+   "name": "Stammler9",
+   "admin": false,
+   "punkte": 688,
+   "gesamt": 12177,
+   "platz": 11,
+   "st_platz": 12,
+   "teamwert": 145036807.0,
+   "aufstellung_ids": [
+    "1590",
+    "7215",
+    "3759",
+    "7616",
+    "1540",
+    "6174",
+    "11162",
+    "2988",
+    "2714",
+    "3318",
+    "3471"
+   ],
+   "ausgetreten": true
   },
   {
    "id": "1703788",
@@ -605,84 +606,6 @@
      "name": "Marino",
      "verein": "29",
      "punkte": -41
-    }
-   ]
-  },
-  "1165589": {
-   "elf": [
-    {
-     "id": "1540",
-     "name": "Da Costa",
-     "verein": "18",
-     "punkte": 108
-    },
-    {
-     "id": "1590",
-     "name": "Zentner",
-     "verein": "18",
-     "punkte": 68
-    },
-    {
-     "id": "2714",
-     "name": "Beier",
-     "verein": "3",
-     "punkte": 15
-    },
-    {
-     "id": "2988",
-     "name": "Leweling",
-     "verein": "9",
-     "punkte": -13
-    },
-    {
-     "id": "3318",
-     "name": "Königsdörffer",
-     "verein": "18",
-     "punkte": 28
-    },
-    {
-     "id": "3471",
-     "name": "Hložek",
-     "verein": "14",
-     "punkte": 213
-    },
-    {
-     "id": "3759",
-     "name": "Gutiérrez",
-     "verein": "7",
-     "punkte": 80
-    },
-    {
-     "id": "6174",
-     "name": "Arthur",
-     "verein": "10",
-     "punkte": 81
-    },
-    {
-     "id": "7215",
-     "name": "Makengo",
-     "verein": "5",
-     "punkte": 0
-    },
-    {
-     "id": "7616",
-     "name": "ter Horst",
-     "verein": "29",
-     "punkte": -22
-    },
-    {
-     "id": "11162",
-     "name": "Avdullahu",
-     "verein": "14",
-     "punkte": 130
-    }
-   ],
-   "bank": [
-    {
-     "id": "2560",
-     "name": "Sander",
-     "verein": "15",
-     "punkte": 0
     }
    ]
   },
@@ -1460,6 +1383,84 @@
     }
    ],
    "bank": []
+  },
+  "1165589": {
+   "elf": [
+    {
+     "id": "1540",
+     "name": "Da Costa",
+     "verein": "18",
+     "punkte": 108
+    },
+    {
+     "id": "1590",
+     "name": "Zentner",
+     "verein": "18",
+     "punkte": 68
+    },
+    {
+     "id": "2714",
+     "name": "Beier",
+     "verein": "3",
+     "punkte": 15
+    },
+    {
+     "id": "2988",
+     "name": "Leweling",
+     "verein": "9",
+     "punkte": -13
+    },
+    {
+     "id": "3318",
+     "name": "Königsdörffer",
+     "verein": "18",
+     "punkte": 28
+    },
+    {
+     "id": "3471",
+     "name": "Hložek",
+     "verein": "14",
+     "punkte": 213
+    },
+    {
+     "id": "3759",
+     "name": "Gutiérrez",
+     "verein": "7",
+     "punkte": 80
+    },
+    {
+     "id": "6174",
+     "name": "Arthur",
+     "verein": "10",
+     "punkte": 81
+    },
+    {
+     "id": "7215",
+     "name": "Makengo",
+     "verein": "5",
+     "punkte": 0
+    },
+    {
+     "id": "7616",
+     "name": "ter Horst",
+     "verein": "29",
+     "punkte": -22
+    },
+    {
+     "id": "11162",
+     "name": "Avdullahu",
+     "verein": "14",
+     "punkte": 130
+    }
+   ],
+   "bank": [
+    {
+     "id": "2560",
+     "name": "Sander",
+     "verein": "15",
+     "punkte": 0
+    }
+   ]
   },
   "1703788": {
    "elf": [

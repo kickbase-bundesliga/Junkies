@@ -2,7 +2,7 @@
  "liga": "6272612",
  "spieltag": 14,
  "fertig": true,
- "abgerufen": "2026-12-22T13:05:06Z",
+ "abgerufen": "2026-12-22T23:21:21Z",
  "letzter_anstoss": "2026-12-20T18:30:00Z",
  "manager": [
   {
@@ -34,8 +34,8 @@
    "admin": false,
    "punkte": 251,
    "gesamt": 10921,
-   "platz": 11,
-   "st_platz": 15,
+   "platz": 10,
+   "st_platz": 13,
    "teamwert": 155624307.0,
    "aufstellung_ids": [
     "3218",
@@ -148,8 +148,8 @@
    "admin": false,
    "punkte": 460,
    "gesamt": 10289,
-   "platz": 14,
-   "st_platz": 14,
+   "platz": 13,
+   "st_platz": 12,
    "teamwert": 129130940.0,
    "aufstellung_ids": [
     "3019",
@@ -217,8 +217,8 @@
    "admin": false,
    "punkte": 810,
    "gesamt": 10889,
-   "platz": 12,
-   "st_platz": 11,
+   "platz": 11,
+   "st_platz": 10,
    "teamwert": 132806864.0,
    "aufstellung_ids": [
     "1863",
@@ -235,36 +235,13 @@
    ]
   },
   {
-   "id": "2171487",
-   "name": "Chris",
-   "admin": false,
-   "punkte": 482,
-   "gesamt": 8791,
-   "platz": 15,
-   "st_platz": 13,
-   "teamwert": 134767182.0,
-   "aufstellung_ids": [
-    "3072",
-    "3129",
-    "2247",
-    "4563",
-    "7441",
-    "8329",
-    "2876",
-    "78",
-    "10131",
-    "10106",
-    "3183"
-   ]
-  },
-  {
    "id": "2453055",
    "name": "Poeti Admin",
    "admin": true,
    "punkte": 0,
    "gesamt": 0,
-   "platz": 16,
-   "st_platz": 16,
+   "platz": 14,
+   "st_platz": 14,
    "teamwert": 0.0,
    "aufstellung_ids": []
   },
@@ -274,7 +251,7 @@
    "admin": false,
    "punkte": 1003,
    "gesamt": 10539,
-   "platz": 13,
+   "platz": 12,
    "st_platz": 7,
    "teamwert": 157696199.0,
    "aufstellung_ids": [
@@ -297,8 +274,8 @@
    "admin": false,
    "punkte": 719,
    "gesamt": 11548,
-   "platz": 10,
-   "st_platz": 12,
+   "platz": 9,
+   "st_platz": 11,
    "teamwert": 140589552.0,
    "aufstellung_ids": [
     "2279",
@@ -311,29 +288,6 @@
     "8252",
     "3304",
     "11959"
-   ]
-  },
-  {
-   "id": "2912849",
-   "name": "Toni41187",
-   "admin": false,
-   "punkte": 894,
-   "gesamt": 12326,
-   "platz": 9,
-   "st_platz": 10,
-   "teamwert": 185098776.0,
-   "aufstellung_ids": [
-    "524",
-    "7283",
-    "3102",
-    "2941",
-    "2498",
-    "2302",
-    "2358",
-    "16369",
-    "6168",
-    "2030",
-    "11675"
    ]
   },
   {
@@ -358,6 +312,54 @@
     "2275",
     "6183"
    ]
+  },
+  {
+   "id": "2171487",
+   "name": "Chris",
+   "admin": false,
+   "punkte": 482,
+   "gesamt": 8791,
+   "platz": 15,
+   "st_platz": 13,
+   "teamwert": 134767182.0,
+   "aufstellung_ids": [
+    "3072",
+    "3129",
+    "2247",
+    "4563",
+    "7441",
+    "8329",
+    "2876",
+    "78",
+    "10131",
+    "10106",
+    "3183"
+   ],
+   "ausgetreten": true
+  },
+  {
+   "id": "2912849",
+   "name": "Toni41187",
+   "admin": false,
+   "punkte": 894,
+   "gesamt": 12326,
+   "platz": 9,
+   "st_platz": 10,
+   "teamwert": 185098776.0,
+   "aufstellung_ids": [
+    "524",
+    "7283",
+    "3102",
+    "2941",
+    "2498",
+    "2302",
+    "2358",
+    "16369",
+    "6168",
+    "2030",
+    "11675"
+   ],
+   "ausgetreten": true
   }
  ],
  "aufstellungen": {
@@ -1156,96 +1158,6 @@
     }
    ]
   },
-  "2171487": {
-   "elf": [
-    {
-     "id": "78",
-     "name": "Hofmann",
-     "verein": "7",
-     "punkte": 0
-    },
-    {
-     "id": "2247",
-     "name": "Sosa",
-     "verein": "28",
-     "punkte": 63
-    },
-    {
-     "id": "2876",
-     "name": "Schallenberg",
-     "verein": "8",
-     "punkte": 0
-    },
-    {
-     "id": "3072",
-     "name": "Urbig",
-     "verein": "2",
-     "punkte": 163
-    },
-    {
-     "id": "3129",
-     "name": "Itakura",
-     "verein": "15",
-     "punkte": -22
-    },
-    {
-     "id": "3183",
-     "name": "Kade",
-     "verein": "13",
-     "punkte": 88
-    },
-    {
-     "id": "4563",
-     "name": "Badé",
-     "verein": "7",
-     "punkte": 0
-    },
-    {
-     "id": "7441",
-     "name": "Campbell",
-     "verein": "77",
-     "punkte": 0
-    },
-    {
-     "id": "8329",
-     "name": "Olise",
-     "verein": "2",
-     "punkte": 190
-    },
-    {
-     "id": "10106",
-     "name": "Ljubičić",
-     "verein": "40",
-     "punkte": 0
-    },
-    {
-     "id": "10131",
-     "name": "Stalmach",
-     "verein": "10",
-     "punkte": 0
-    }
-   ],
-   "bank": [
-    {
-     "id": "4598",
-     "name": "Juranović",
-     "verein": "40",
-     "punkte": 0
-    },
-    {
-     "id": "6292",
-     "name": "Hansen",
-     "verein": "29",
-     "punkte": 0
-    },
-    {
-     "id": "13479",
-     "name": "Ogundu",
-     "verein": "13",
-     "punkte": 0
-    }
-   ]
-  },
   "2664047": {
    "elf": [
     {
@@ -1382,6 +1294,174 @@
    ],
    "bank": []
   },
+  "3250420": {
+   "elf": [
+    {
+     "id": "2275",
+     "name": "Baumgartner",
+     "verein": "43",
+     "punkte": 178
+    },
+    {
+     "id": "2694",
+     "name": "Stiller",
+     "verein": "9",
+     "punkte": 27
+    },
+    {
+     "id": "3279",
+     "name": "Vušković",
+     "verein": "6",
+     "punkte": 78
+    },
+    {
+     "id": "6183",
+     "name": "Futkeu",
+     "verein": "77",
+     "punkte": 3
+    },
+    {
+     "id": "6209",
+     "name": "Treu",
+     "verein": "5",
+     "punkte": 92
+    },
+    {
+     "id": "7750",
+     "name": "Hranác",
+     "verein": "14",
+     "punkte": 90
+    },
+    {
+     "id": "8277",
+     "name": "Becker",
+     "verein": "8",
+     "punkte": 0
+    },
+    {
+     "id": "9513",
+     "name": "Hein",
+     "verein": "10",
+     "punkte": 95
+    },
+    {
+     "id": "9605",
+     "name": "Grønbæk",
+     "verein": "6",
+     "punkte": 129
+    },
+    {
+     "id": "11006",
+     "name": "Suzuki",
+     "verein": "5",
+     "punkte": 211
+    },
+    {
+     "id": "15211",
+     "name": "Gadou",
+     "verein": "3",
+     "punkte": 49
+    }
+   ],
+   "bank": [
+    {
+     "id": "2294",
+     "name": "Pieper",
+     "verein": "10",
+     "punkte": 71
+    }
+   ]
+  },
+  "2171487": {
+   "elf": [
+    {
+     "id": "78",
+     "name": "Hofmann",
+     "verein": "7",
+     "punkte": 0
+    },
+    {
+     "id": "2247",
+     "name": "Sosa",
+     "verein": "28",
+     "punkte": 63
+    },
+    {
+     "id": "2876",
+     "name": "Schallenberg",
+     "verein": "8",
+     "punkte": 0
+    },
+    {
+     "id": "3072",
+     "name": "Urbig",
+     "verein": "2",
+     "punkte": 163
+    },
+    {
+     "id": "3129",
+     "name": "Itakura",
+     "verein": "15",
+     "punkte": -22
+    },
+    {
+     "id": "3183",
+     "name": "Kade",
+     "verein": "13",
+     "punkte": 88
+    },
+    {
+     "id": "4563",
+     "name": "Badé",
+     "verein": "7",
+     "punkte": 0
+    },
+    {
+     "id": "7441",
+     "name": "Campbell",
+     "verein": "77",
+     "punkte": 0
+    },
+    {
+     "id": "8329",
+     "name": "Olise",
+     "verein": "2",
+     "punkte": 190
+    },
+    {
+     "id": "10106",
+     "name": "Ljubičić",
+     "verein": "40",
+     "punkte": 0
+    },
+    {
+     "id": "10131",
+     "name": "Stalmach",
+     "verein": "10",
+     "punkte": 0
+    }
+   ],
+   "bank": [
+    {
+     "id": "4598",
+     "name": "Juranović",
+     "verein": "40",
+     "punkte": 0
+    },
+    {
+     "id": "6292",
+     "name": "Hansen",
+     "verein": "29",
+     "punkte": 0
+    },
+    {
+     "id": "13479",
+     "name": "Ogundu",
+     "verein": "13",
+     "punkte": 0
+    }
+   ]
+  },
   "2912849": {
    "elf": [
     {
@@ -1475,84 +1555,6 @@
      "name": "Nguefack",
      "verein": "15",
      "punkte": 0
-    }
-   ]
-  },
-  "3250420": {
-   "elf": [
-    {
-     "id": "2275",
-     "name": "Baumgartner",
-     "verein": "43",
-     "punkte": 178
-    },
-    {
-     "id": "2694",
-     "name": "Stiller",
-     "verein": "9",
-     "punkte": 27
-    },
-    {
-     "id": "3279",
-     "name": "Vušković",
-     "verein": "6",
-     "punkte": 78
-    },
-    {
-     "id": "6183",
-     "name": "Futkeu",
-     "verein": "77",
-     "punkte": 3
-    },
-    {
-     "id": "6209",
-     "name": "Treu",
-     "verein": "5",
-     "punkte": 92
-    },
-    {
-     "id": "7750",
-     "name": "Hranác",
-     "verein": "14",
-     "punkte": 90
-    },
-    {
-     "id": "8277",
-     "name": "Becker",
-     "verein": "8",
-     "punkte": 0
-    },
-    {
-     "id": "9513",
-     "name": "Hein",
-     "verein": "10",
-     "punkte": 95
-    },
-    {
-     "id": "9605",
-     "name": "Grønbæk",
-     "verein": "6",
-     "punkte": 129
-    },
-    {
-     "id": "11006",
-     "name": "Suzuki",
-     "verein": "5",
-     "punkte": 211
-    },
-    {
-     "id": "15211",
-     "name": "Gadou",
-     "verein": "3",
-     "punkte": 49
-    }
-   ],
-   "bank": [
-    {
-     "id": "2294",
-     "name": "Pieper",
-     "verein": "10",
-     "punkte": 71
     }
    ]
   }
