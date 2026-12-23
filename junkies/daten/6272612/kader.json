@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-22T23:22:53Z",
+ "abgerufen": "2026-12-23T12:50:17Z",
  "kader": {
   "769136": [
    {
@@ -440,68 +440,6 @@
     "marktwert": 10219763
    }
   ],
-  "1684680": [
-   {
-    "id": "32",
-    "name": "Karius",
-    "marktwert": 16733558
-   },
-   {
-    "id": "3470",
-    "name": "Caci",
-    "marktwert": 19875834
-   },
-   {
-    "id": "7737",
-    "name": "Veerman",
-    "marktwert": 21977079
-   },
-   {
-    "id": "7717",
-    "name": "Prass",
-    "marktwert": 15633960
-   },
-   {
-    "id": "14300",
-    "name": "Okon-Engstler",
-    "marktwert": 4901557
-   },
-   {
-    "id": "1809",
-    "name": "Wolf",
-    "marktwert": 10900444
-   },
-   {
-    "id": "3120",
-    "name": "Bischof",
-    "marktwert": 25814328
-   },
-   {
-    "id": "3209",
-    "name": "Engelhardt",
-    "marktwert": 19436698
-   },
-   {
-    "id": "11956",
-    "name": "Fernández",
-    "marktwert": 19622291
-   },
-   {
-    "id": "2068",
-    "name": "Zagadou",
-    "marktwert": 4296243
-   },
-   {
-    "id": "670",
-    "name": "Karaman",
-    "marktwert": 8758539
-   },
-   {
-    "id": "2366",
-    "name": "Davies",
-    "marktwert": 21378241
-   }
-  ],
   "1688417": [
    {
     "id": "608",
@@ -807,6 +745,7 @@
     "marktwert": 8383937
    }
   ],
+  "1684680": [],
   "2171487": [],
   "2912849": []
  }

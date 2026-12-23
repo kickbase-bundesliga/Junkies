@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-22T23:26:02Z",
+ "abgerufen": "2026-12-23T12:53:14Z",
  "kader": {
   "418331": [
    {
@@ -66,6 +66,16 @@
     "id": "14241",
     "name": "Medina",
     "marktwert": 10683087
+   },
+   {
+    "id": "1815",
+    "name": "Kramarić",
+    "marktwert": 3441582
+   },
+   {
+    "id": "1978",
+    "name": "Torunarigha",
+    "marktwert": 1637342
    }
   ],
   "699062": [
@@ -205,6 +215,11 @@
     "id": "1257",
     "name": "Kübler",
     "marktwert": 1825120
+   },
+   {
+    "id": "7282",
+    "name": "Deman",
+    "marktwert": 6900437
    }
   ],
   "1212731": [
@@ -659,6 +674,11 @@
     "id": "6217",
     "name": "Philippe",
     "marktwert": 614515
+   },
+   {
+    "id": "2718",
+    "name": "Skhiri",
+    "marktwert": 596925
    }
   ],
   "1688417": [
@@ -927,6 +947,11 @@
     "id": "9995",
     "name": "Mokwa",
     "marktwert": 4247686
+   },
+   {
+    "id": "3124",
+    "name": "Wimmer",
+    "marktwert": 3655386
    }
   ],
   "2729462": [
@@ -1056,16 +1081,6 @@
     "id": "14251",
     "name": "Saibari",
     "marktwert": 5990204
-   },
-   {
-    "id": "89",
-    "name": "Günter",
-    "marktwert": 500000
-   },
-   {
-    "id": "16564",
-    "name": "Nguefack",
-    "marktwert": 500000
    }
   ]
  }
