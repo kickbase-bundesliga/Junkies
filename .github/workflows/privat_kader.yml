@@ -6,6 +6,9 @@ on:
       liga:
         description: "Teil des Liganamens"
         required: true
+      alle:
+        description: "alle = Kader aller Manager"
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -22,5 +25,6 @@ jobs:
           PRIVAT_EMAIL: ${{ secrets.PRIVAT_EMAIL }}
           PRIVAT_PASSWORT: ${{ secrets.PRIVAT_PASSWORT }}
           LIGA: ${{ inputs.liga }}
+          ALLE: ${{ inputs.alle }}
           PYTHONIOENCODING: utf-8
-        run: python scripts/privat_kader.py "$LIGA"
+        run: python scripts/privat_kader.py "$LIGA" "$ALLE"

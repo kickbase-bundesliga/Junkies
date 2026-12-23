@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Eigenen Kader aus einer privaten Liga ausgeben (Account aus PRIVAT_EMAIL/PRIVAT_PASSWORT).
-Aufruf: python scripts/privat_kader.py "NUR DER BVB"   - gibt nur Spieler-IDs, Namen, Positionen, Vereine, MW aus."""
+Aufruf: python scripts/privat_kader.py "NUR DER BVB" [alle]   - gibt nur Spieler-IDs, Namen, Positionen, Vereine, MW aus."""
 import json, sys
 sys.path.insert(0, "scripts")
 from kickbase import Api  # noqa: E402
@@ -20,6 +20,13 @@ if not d or d.get("_fehler"):
     d = api.get("/v4/leagues/%s/managers/%s/squad" % (lid, uid))
 spieler = d.get("it", []) if isinstance(d, dict) else []
 aus = [{k: s.get(k) for k in ("i", "n", "pos", "tid", "mv", "st", "ap", "p")} for s in spieler]
+alle = {}
+if len(sys.argv) > 2 and sys.argv[2] == "alle":
+    r = api.get("/v4/leagues/%s/ranking" % lid) or {}
+    for m in r.get("us", []) if isinstance(r, dict) else []:
+        mid = str(m.get("i"))
+        k = api.get("/v4/leagues/%s/managers/%s/squad" % (lid, mid)) or {}
+        alle[m.get("n") or mid] = [{x: s.get(x) for x in ("i", "n", "pos", "tid", "mv")} for s in (k.get("it", []) if isinstance(k, dict) else [])]
 print("===KADER===")
-print(json.dumps({"liga": treffer[0].get("n"), "spieler": aus}, ensure_ascii=False))
+print(json.dumps({"liga": treffer[0].get("n"), "spieler": aus, "alle": alle}, ensure_ascii=False))
 print("===ENDE===")
