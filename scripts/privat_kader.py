@@ -26,7 +26,8 @@ if len(sys.argv) > 2 and sys.argv[2] == "alle":
     for m in r.get("us", []) if isinstance(r, dict) else []:
         mid = str(m.get("i"))
         k = api.get("/v4/leagues/%s/managers/%s/squad" % (lid, mid)) or {}
-        alle[m.get("n") or mid] = [{x: s.get(x) for x in ("i", "n", "pos", "tid", "mv")} for s in (k.get("it", []) if isinstance(k, dict) else [])]
+        alle[m.get("n") or mid] = [{x: s.get(x) for x in ("i", "n", "pi", "pn", "pos", "tid", "mv", "p")} for s in (k.get("it", []) if isinstance(k, dict) else [])]
+        if not alle.get("_keys") and isinstance(k, dict) and k.get("it"): alle["_keys"] = list(k["it"][0].keys())
 print("===KADER===")
 print(json.dumps({"liga": treffer[0].get("n"), "spieler": aus, "alle": alle}, ensure_ascii=False))
 print("===ENDE===")
