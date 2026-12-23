@@ -4560,6 +4560,13 @@
    "art": 1,
    "preis": 8075454,
    "zeit": "2026-12-23T05:02:20Z"
+  },
+  {
+   "spieler_id": "1865",
+   "spieler": "Poulsen",
+   "art": 1,
+   "preis": 1600000,
+   "zeit": "2026-12-23T13:49:06Z"
   }
  ],
  "1212731": [
@@ -15004,6 +15011,13 @@
    "art": 1,
    "preis": 1421301,
    "zeit": "2026-12-23T02:56:00Z"
+  },
+  {
+   "spieler_id": "6199",
+   "spieler": "Machino",
+   "art": 2,
+   "preis": 3684793,
+   "zeit": "2026-12-23T21:50:25Z"
   }
  ],
  "1688417": [
@@ -26120,6 +26134,41 @@
    "art": 2,
    "preis": 500000,
    "zeit": "2026-12-23T01:24:34Z"
+  },
+  {
+   "spieler_id": "10114",
+   "spieler": "Chukwuemeka",
+   "art": 1,
+   "preis": 5888889,
+   "zeit": "2026-12-23T21:37:49Z"
+  },
+  {
+   "spieler_id": "9600",
+   "spieler": "Schlager",
+   "art": 2,
+   "preis": 500000,
+   "zeit": "2026-12-23T17:41:15Z"
+  },
+  {
+   "spieler_id": "3516",
+   "spieler": "Leopold",
+   "art": 2,
+   "preis": 500000,
+   "zeit": "2026-12-23T17:39:57Z"
+  },
+  {
+   "spieler_id": "9600",
+   "spieler": "Schlager",
+   "art": 1,
+   "preis": 500000,
+   "zeit": "2026-12-23T14:54:19Z"
+  },
+  {
+   "spieler_id": "3516",
+   "spieler": "Leopold",
+   "art": 1,
+   "preis": 500000,
+   "zeit": "2026-12-23T13:44:03Z"
   }
  ]
 }

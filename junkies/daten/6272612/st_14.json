@@ -2,7 +2,7 @@
  "liga": "6272612",
  "spieltag": 14,
  "fertig": true,
- "abgerufen": "2026-12-23T12:48:57Z",
+ "abgerufen": "2026-12-23T23:17:13Z",
  "letzter_anstoss": "2026-12-20T18:30:00Z",
  "manager": [
   {
@@ -35,7 +35,7 @@
    "punkte": 251,
    "gesamt": 10921,
    "platz": 9,
-   "st_platz": 12,
+   "st_platz": 11,
    "teamwert": 155624307.0,
    "aufstellung_ids": [
     "3218",
@@ -143,29 +143,6 @@
    ]
   },
   {
-   "id": "1623645",
-   "name": "Poet10",
-   "admin": false,
-   "punkte": 460,
-   "gesamt": 10289,
-   "platz": 12,
-   "st_platz": 11,
-   "teamwert": 129130940.0,
-   "aufstellung_ids": [
-    "3019",
-    "7325",
-    "14917",
-    "4606",
-    "11010",
-    "7320",
-    "11170",
-    "9224",
-    "7277",
-    "2939",
-    "2661"
-   ]
-  },
-  {
    "id": "1688417",
    "name": "Acke1899",
    "admin": false,
@@ -217,8 +194,8 @@
    "admin": true,
    "punkte": 0,
    "gesamt": 0,
-   "platz": 13,
-   "st_platz": 13,
+   "platz": 12,
+   "st_platz": 12,
    "teamwert": 0.0,
    "aufstellung_ids": []
   },
@@ -289,6 +266,30 @@
     "2275",
     "6183"
    ]
+  },
+  {
+   "id": "1623645",
+   "name": "Poet10",
+   "admin": false,
+   "punkte": 460,
+   "gesamt": 10289,
+   "platz": 12,
+   "st_platz": 11,
+   "teamwert": 129130940.0,
+   "aufstellung_ids": [
+    "3019",
+    "7325",
+    "14917",
+    "4606",
+    "11010",
+    "7320",
+    "11170",
+    "9224",
+    "7277",
+    "2939",
+    "2661"
+   ],
+   "ausgetreten": true
   },
   {
    "id": "1684680",
@@ -836,84 +837,6 @@
     }
    ]
   },
-  "1623645": {
-   "elf": [
-    {
-     "id": "2661",
-     "name": "Diaby",
-     "verein": "7",
-     "punkte": 123
-    },
-    {
-     "id": "2939",
-     "name": "Dinkçi",
-     "verein": "10",
-     "punkte": -3
-    },
-    {
-     "id": "3019",
-     "name": "Atubolu",
-     "verein": "4",
-     "punkte": 0
-    },
-    {
-     "id": "4606",
-     "name": "Kuruçay",
-     "verein": "8",
-     "punkte": 101
-    },
-    {
-     "id": "7277",
-     "name": "Chaïbi",
-     "verein": "4",
-     "punkte": 77
-    },
-    {
-     "id": "7320",
-     "name": "Scheller",
-     "verein": "29",
-     "punkte": 38
-    },
-    {
-     "id": "7325",
-     "name": "Baum",
-     "verein": "4",
-     "punkte": -50
-    },
-    {
-     "id": "9224",
-     "name": "Zimmerschied",
-     "verein": "77",
-     "punkte": 55
-    },
-    {
-     "id": "11010",
-     "name": "Diks",
-     "verein": "15",
-     "punkte": 113
-    },
-    {
-     "id": "11170",
-     "name": "Müller",
-     "verein": "29",
-     "punkte": 0
-    },
-    {
-     "id": "14917",
-     "name": "Van den Bosch",
-     "verein": "40",
-     "punkte": 6
-    }
-   ],
-   "bank": [
-    {
-     "id": "8166",
-     "name": "Chuki",
-     "verein": "10",
-     "punkte": -10
-    }
-   ]
-  },
   "1688417": {
    "elf": [
     {
@@ -1292,6 +1215,84 @@
      "name": "Pieper",
      "verein": "10",
      "punkte": 71
+    }
+   ]
+  },
+  "1623645": {
+   "elf": [
+    {
+     "id": "2661",
+     "name": "Diaby",
+     "verein": "7",
+     "punkte": 123
+    },
+    {
+     "id": "2939",
+     "name": "Dinkçi",
+     "verein": "10",
+     "punkte": -3
+    },
+    {
+     "id": "3019",
+     "name": "Atubolu",
+     "verein": "4",
+     "punkte": 0
+    },
+    {
+     "id": "4606",
+     "name": "Kuruçay",
+     "verein": "8",
+     "punkte": 101
+    },
+    {
+     "id": "7277",
+     "name": "Chaïbi",
+     "verein": "4",
+     "punkte": 77
+    },
+    {
+     "id": "7320",
+     "name": "Scheller",
+     "verein": "29",
+     "punkte": 38
+    },
+    {
+     "id": "7325",
+     "name": "Baum",
+     "verein": "4",
+     "punkte": -50
+    },
+    {
+     "id": "9224",
+     "name": "Zimmerschied",
+     "verein": "77",
+     "punkte": 55
+    },
+    {
+     "id": "11010",
+     "name": "Diks",
+     "verein": "15",
+     "punkte": 113
+    },
+    {
+     "id": "11170",
+     "name": "Müller",
+     "verein": "29",
+     "punkte": 0
+    },
+    {
+     "id": "14917",
+     "name": "Van den Bosch",
+     "verein": "40",
+     "punkte": 6
+    }
+   ],
+   "bank": [
+    {
+     "id": "8166",
+     "name": "Chuki",
+     "verein": "10",
+     "punkte": -10
     }
    ]
   },
