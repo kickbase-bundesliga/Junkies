@@ -18814,6 +18814,27 @@
    "art": 1,
    "preis": 2121399,
    "zeit": "2026-12-24T03:53:33Z"
+  },
+  {
+   "spieler_id": "4446",
+   "spieler": "Kemlein",
+   "art": 1,
+   "preis": 1345699,
+   "zeit": "2026-12-24T18:55:40Z"
+  },
+  {
+   "spieler_id": "8061",
+   "spieler": "Bakayoko",
+   "art": 1,
+   "preis": 777789,
+   "zeit": "2026-12-24T18:55:40Z"
+  },
+  {
+   "spieler_id": "4333",
+   "spieler": "Ullrich",
+   "art": 1,
+   "preis": 1239999,
+   "zeit": "2026-12-24T18:48:35Z"
   }
  ],
  "1708012": [
