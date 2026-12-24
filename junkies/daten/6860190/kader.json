@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-23T23:21:54Z",
+ "abgerufen": "2026-12-24T12:59:34Z",
  "kader": {
   "418331": [
    {
@@ -545,6 +545,11 @@
     "id": "1873",
     "name": "Kobel",
     "marktwert": 15471378
+   },
+   {
+    "id": "2074",
+    "name": "Hack",
+    "marktwert": 1780544
    }
   ],
   "1622434": [
@@ -731,6 +736,11 @@
     "id": "11161",
     "name": "Machida",
     "marktwert": 16861475
+   },
+   {
+    "id": "54",
+    "name": "Can",
+    "marktwert": 872924
    }
   ],
   "1708012": [
@@ -1086,6 +1096,11 @@
     "id": "10114",
     "name": "Chukwuemeka",
     "marktwert": 5708101
+   },
+   {
+    "id": "8355",
+    "name": "Banks",
+    "marktwert": 3534732
    }
   ]
  }
