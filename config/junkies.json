@@ -237,7 +237,8 @@
           1,
           5
         ],
-        "aktiv": true
+        "aktiv": true,
+        "termin": "2026-12-29T20:30:00+01:00"
       },
       {
         "key": "liga2",
@@ -246,7 +247,8 @@
           6,
           10
         ],
-        "aktiv": true
+        "aktiv": true,
+        "termin": "2026-12-27T20:00:00+01:00"
       },
       {
         "key": "liga3",
@@ -255,12 +257,30 @@
           11,
           15
         ],
-        "aktiv": false
+        "aktiv": false,
+        "_hinweis": "Kein Draft in der Rückrunde 26/27 (nicht genug Manager/kein Termin)"
       }
     ],
     "_ligen": "Teilnehmer = diese Plaetze jeder Liga A-C nach dem letzten Hinrunden-Spieltag. aktiv false = vorbereitet, aber auf der Seite nur fuer Admins sichtbar.",
-    "teilnehmer_aendern": {},
+    "teilnehmer_aendern": {
+      "liga2": {
+        "raus": [
+          "2669371"
+        ],
+        "rein": [
+          {
+            "id": "1165589",
+            "name": "Stammler9",
+            "herkunft": "Liga B · Platz 11 (Nachrücker für Lakaka)",
+            "gesamt": 12177
+          }
+        ],
+        "_grund": "Lakaka nicht erreichbar, ersetzt durch den punktbesten 11. (Stammler9) - Wunsch Poeti 25.12.2026"
+      }
+    },
     "_teilnehmer_aendern": "Nachruecker/Aussteiger je Liga, z. B. {\"liga1\": {\"raus\": [\"<id>\"], \"rein\": [{\"id\": \"<id>\", \"name\": \"Name\"}]}}",
-    "teilnehmer_vorlaeufig_erlaubt": false
+    "teilnehmer_vorlaeufig_erlaubt": false,
+    "teilnehmer_fest": true,
+    "_teilnehmer_fest": "Seit 25.12.2026: Teilnehmer aus der abgeschlossenen Hinrunde eingefroren (Ligen A-C werden geleert/umbenannt). Aenderungen nur noch ueber teilnehmer_aendern."
   }
 }

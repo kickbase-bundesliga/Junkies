@@ -2,6 +2,7 @@
  "stand_st": 14,
  "hinrunde_bis": 14,
  "endgueltig": true,
+ "fest": true,
  "ligen": {
   "liga1": [
    {
@@ -181,10 +182,10 @@
     "gesamt": 12326
    },
    {
-    "id": "2669371",
-    "name": "Lakaka",
-    "herkunft": "Liga C · Platz 10",
-    "gesamt": 11548
+    "id": "1165589",
+    "name": "Stammler9",
+    "herkunft": "Liga B · Platz 11 (Nachrücker für Lakaka)",
+    "gesamt": 12177
    }
   ],
   "liga3": [

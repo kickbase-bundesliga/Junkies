@@ -796,6 +796,27 @@ def draft_teilnehmer(erg=None, schreiben=False):
     stand = min([l["akt"] for l in q["ligen"]] or [0])
     aus = {"stand_st": stand, "hinrunde_bis": hb, "endgueltig": bool(q["ligen"]) and stand >= hb, "ligen": {}}
     aendern = dr.get("teilnehmer_aendern") or {}
+    alt = lesen(DRAFT_TEILNEHMER)
+    if dr.get("teilnehmer_fest") and alt and alt.get("endgueltig"):
+        # Hinrunde abgeschlossen, Ligen A-C werden geleert/umbenannt: gespeicherte Teilnehmer behalten,
+        # nur noch Aenderungen (raus/rein) anwenden
+        aus = {k: alt[k] for k in ("stand_st", "hinrunde_bis", "endgueltig")}
+        aus["fest"] = True
+        aus["ligen"] = {}
+        for dl in dr.get("ligen", []):
+            liste = list(alt.get("ligen", {}).get(dl["key"], []))
+            a = aendern.get(dl["key"]) or {}
+            raus = {str(x) for x in a.get("raus", [])}
+            liste = [x for x in liste if x["id"] not in raus]
+            da = {x["id"] for x in liste}
+            for x in a.get("rein", []):
+                if str(x["id"]) not in da:
+                    liste.append({"id": str(x["id"]), "name": x["name"], "herkunft": x.get("herkunft", "Nachrücker"), "gesamt": x.get("gesamt")})
+            aus["ligen"][dl["key"]] = liste
+        if schreiben and (alt.get("ligen") != aus["ligen"] or not alt.get("fest")):
+            with open(DRAFT_TEILNEHMER, "w", encoding="utf-8") as f:
+                json.dump(aus, f, ensure_ascii=False, indent=1)
+        return aus
     for dl in dr.get("ligen", []):
         von, bis = dl["plaetze"]
         liste = []
@@ -812,7 +833,6 @@ def draft_teilnehmer(erg=None, schreiben=False):
             liste.append({"id": str(x["id"]), "name": x["name"], "herkunft": x.get("herkunft", "Nachrücker"), "gesamt": None})
         aus["ligen"][dl["key"]] = liste
     if schreiben:
-        alt = lesen(DRAFT_TEILNEHMER)
         if (alt or {}).get("ligen") != aus["ligen"] or (alt or {}).get("endgueltig") != aus["endgueltig"]:
             with open(DRAFT_TEILNEHMER, "w", encoding="utf-8") as f:
                 json.dump(aus, f, ensure_ascii=False, indent=1)

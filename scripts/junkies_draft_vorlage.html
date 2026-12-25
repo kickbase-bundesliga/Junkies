@@ -361,7 +361,9 @@ function auslosung() {
   const nachNr = {}; Object.entries(lo.nummern).forEach(([m, nr]) => nachNr[nr] = m);
   const letzter1 = lo.folge[lo.folge.length - 1], letzterNr2 = lo.ziehung[lo.ziehung.length - 1];
   const frei1 = []; for (let i = 1; i <= n; i++) if (!Object.values(lo.nummern).includes(i)) frei1.push(i);
-  let h = `<section class="tafel losung"><h2><span class="tag">Losung 1</span>Nummern zulosen</h2>
+  const termin = ligaCfg().termin && l.status === "offen" ? new Date(ligaCfg().termin) : null;
+  let h = termin ? `<section class="tafel"><h2 style="margin:0">Termin: ${termin.toLocaleDateString("de-DE", {weekday: "short", day: "2-digit", month: "2-digit", year: "numeric"})}, ${termin.toLocaleTimeString("de-DE", {hour: "2-digit", minute: "2-digit"})} Uhr</h2><p class="hinweis" style="margin-bottom:0">Erst die Auslosung (Nummern, dann Reihenfolge), danach startet der Live-Draft.</p></section>` : "";
+  h += `<section class="tafel losung"><h2><span class="tag">Losung 1</span>Nummern zulosen</h2>
     <div class="ansage">${letzter1 ? `${esc(name(letzter1))} bekommt <span>Nr. ${lo.nummern[letzter1]}</span>` : ""}</div>
     <div class="trommel">${frei1.map(() => `<span class="ball leer">?</span>`).join("")}</div>
     <div class="raster">${ids.map(m => { const nr = lo.nummern[m];
