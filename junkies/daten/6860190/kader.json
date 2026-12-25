@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-24T23:11:23Z",
+ "abgerufen": "2026-12-25T12:50:43Z",
  "kader": {
   "418331": [
    {
@@ -349,6 +349,11 @@
     "id": "2749",
     "name": "Tigges",
     "marktwert": 4479132
+   },
+   {
+    "id": "16948",
+    "name": "Konstantelias",
+    "marktwert": 1538324
    }
   ],
   "1450470": [
@@ -408,11 +413,6 @@
     "marktwert": 4766882
    },
    {
-    "id": "1223",
-    "name": "Friedrich",
-    "marktwert": 2486525
-   },
-   {
     "id": "3318",
     "name": "Königsdörffer",
     "marktwert": 4873661
@@ -421,6 +421,11 @@
     "id": "3176",
     "name": "Ibrahimović",
     "marktwert": 4503217
+   },
+   {
+    "id": "8351",
+    "name": "Højlund",
+    "marktwert": 879262
    }
   ],
   "1502756": [
@@ -617,6 +622,11 @@
     "id": "849",
     "name": "Kleindienst",
     "marktwert": 7629208
+   },
+   {
+    "id": "1689",
+    "name": "Henrichs",
+    "marktwert": 6087640
    }
   ],
   "1667851": [
@@ -684,6 +694,11 @@
     "id": "2718",
     "name": "Skhiri",
     "marktwert": 1104385
+   },
+   {
+    "id": "620",
+    "name": "Schwolow",
+    "marktwert": 640074
    }
   ],
   "1688417": [
@@ -900,6 +915,11 @@
     "id": "10115",
     "name": "Svensson",
     "marktwert": 17147749
+   },
+   {
+    "id": "14048",
+    "name": "Goto",
+    "marktwert": 2357896
    }
   ],
   "2171487": [
@@ -1039,6 +1059,16 @@
     "id": "8367",
     "name": "Sambi Lokonga",
     "marktwert": 2530902
+   },
+   {
+    "id": "2400",
+    "name": "Trimmel",
+    "marktwert": 684782
+   },
+   {
+    "id": "11958",
+    "name": "Castro-Montes",
+    "marktwert": 639733
    }
   ],
   "2755846": [
