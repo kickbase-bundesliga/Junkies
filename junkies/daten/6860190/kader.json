@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-25T23:06:35Z",
+ "abgerufen": "2026-12-26T12:04:19Z",
  "kader": {
   "418331": [
    {
@@ -190,11 +190,6 @@
     "id": "15193",
     "name": "Rots",
     "marktwert": 8080875
-   },
-   {
-    "id": "7750",
-    "name": "Hranác",
-    "marktwert": 4612632
    },
    {
     "id": "7463",
@@ -555,6 +550,21 @@
     "id": "2074",
     "name": "Hack",
     "marktwert": 2319476
+   },
+   {
+    "id": "1996",
+    "name": "Friedl",
+    "marktwert": 16182222
+   },
+   {
+    "id": "7156",
+    "name": "Wöber",
+    "marktwert": 845643
+   },
+   {
+    "id": "17179",
+    "name": "Nakuzola",
+    "marktwert": 832211
    }
   ],
   "1622434": [
@@ -699,6 +709,11 @@
     "id": "620",
     "name": "Schwolow",
     "marktwert": 853370
+   },
+   {
+    "id": "9540",
+    "name": "Lidberg",
+    "marktwert": 824330
    }
   ],
   "1688417": [
@@ -771,6 +786,11 @@
     "id": "4446",
     "name": "Kemlein",
     "marktwert": 1219482
+   },
+   {
+    "id": "7216",
+    "name": "Rosenfelder",
+    "marktwert": 1534922
    }
   ],
   "1708012": [
@@ -1103,11 +1123,6 @@
     "marktwert": 22717146
    },
    {
-    "id": "2141",
-    "name": "Baku",
-    "marktwert": 20838646
-   },
-   {
     "id": "12321",
     "name": "Simpson-Pusey",
     "marktwert": 14163488
@@ -1151,6 +1166,11 @@
     "id": "8355",
     "name": "Banks",
     "marktwert": 4036337
+   },
+   {
+    "id": "8374",
+    "name": "Terrier",
+    "marktwert": 859802
    }
   ]
  }
