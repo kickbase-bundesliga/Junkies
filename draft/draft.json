@@ -678,6 +678,21 @@
      "zeit": "2026-12-27T19:37:13.335Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 40,
+     "runde": 3,
+     "m": "699062",
+     "manuell": false,
+     "pid": "1996",
+     "name": "Marco Friedl",
+     "verein": "SVW",
+     "pos": "ABW",
+     "mw": 16368240,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:37:36.214Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1144,6 +1159,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 39 BennetBvB – Chrislain Matsima"
+  },
+  {
+   "zeit": "2026-12-27T19:37:36.214Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 40 T800 – Marco Friedl"
   }
  ]
 }
