@@ -527,6 +527,21 @@
      "zeit": "2026-12-27T19:29:13.973Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 30,
+     "runde": 2,
+     "m": "2912849",
+     "manuell": false,
+     "pid": "7277",
+     "name": "Farès Chaïbi",
+     "verein": "SGE",
+     "pos": "MF",
+     "mw": 18468459,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:29:41.996Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -933,6 +948,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 29 Tillox96 – Adam Hložek"
+  },
+  {
+   "zeit": "2026-12-27T19:29:41.996Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 30 Toni41187 – Farès Chaïbi"
   }
  ]
 }
