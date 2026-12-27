@@ -1024,6 +1024,21 @@
      "zeit": "2026-12-27T19:53:28.548Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 63,
+     "runde": 5,
+     "m": "730586",
+     "manuell": false,
+     "pid": "6085",
+     "name": "Dennis Seimen",
+     "verein": "VFB",
+     "pos": "TW",
+     "mw": 11001538,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:54:49.349Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1628,6 +1643,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 62 Tillox96 – Olivier Deman"
+  },
+  {
+   "zeit": "2026-12-27T19:54:49.349Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 63 Philipp – Dennis Seimen"
   }
  ]
 }
