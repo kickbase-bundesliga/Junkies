@@ -1250,6 +1250,21 @@
      "zeit": "2026-12-27T20:26:41.277Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 78,
+     "runde": 6,
+     "m": "2555651",
+     "manuell": false,
+     "pid": "1590",
+     "name": "Robin Zentner",
+     "verein": "M05",
+     "pos": "TW",
+     "mw": 12123964,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:26:53.645Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1944,6 +1959,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 77 DimaL – Soufiane El-Faouzi"
+  },
+  {
+   "zeit": "2026-12-27T20:26:53.645Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 78 vanderfart – Robin Zentner"
   }
  ]
 }
