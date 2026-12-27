@@ -828,6 +828,21 @@
      "zeit": "2026-12-27T19:43:20.040Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 50,
+     "runde": 4,
+     "m": "478689",
+     "manuell": false,
+     "pid": "7224",
+     "name": "Lukeba Castello Jr.",
+     "verein": "RBL",
+     "pos": "ABW",
+     "mw": 20942473,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:43:53.446Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1354,6 +1369,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 49 Markus – Albert Grønbæk"
+  },
+  {
+   "zeit": "2026-12-27T19:43:53.446Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 50 John – Lukeba Castello Jr."
   }
  ]
 }
