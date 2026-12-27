@@ -1325,6 +1325,21 @@
      "zeit": "2026-12-27T20:27:26.294Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 83,
+     "runde": 6,
+     "m": "2587934",
+     "manuell": false,
+     "pid": "524",
+     "name": "Oliver Baumann",
+     "verein": "TSG",
+     "pos": "TW",
+     "mw": 12929561,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:27:37.471Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -2049,6 +2064,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 82 BennetBvB – Eric Martel"
+  },
+  {
+   "zeit": "2026-12-27T20:27:37.471Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 83 Jan Kiefer – Oliver Baumann"
   }
  ]
 }
