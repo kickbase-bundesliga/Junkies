@@ -439,7 +439,12 @@
      "mw_soll": "2026-12-27"
     }
    ],
-   "pausen": []
+   "pausen": [
+    {
+     "von": "2026-12-27T19:23:47.011Z",
+     "bis": null
+    }
+   ]
   }
  },
  "log": [
@@ -778,6 +783,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 23 Jan Kiefer – Igor Matanović"
+  },
+  {
+   "zeit": "2026-12-27T19:23:47.011Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Uhr pausiert"
   }
  ]
 }
