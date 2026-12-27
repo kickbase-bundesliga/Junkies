@@ -5,11 +5,13 @@
    "losung": {
     "nummern": {
      "2240874": 4,
+     "2252575": 10,
      "2555651": 5
     },
     "folge": [
      "2555651",
-     "2240874"
+     "2240874",
+     "2252575"
     ],
     "ziehung": [],
     "teilnehmer": [
@@ -48,6 +50,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 1: DimaL → Nr. 4"
+  },
+  {
+   "zeit": "2026-12-27T19:04:01.361Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 1: Snerti → Nr. 10"
   }
  ]
 }
