@@ -4,6 +4,7 @@
    "status": "auslosung",
    "losung": {
     "nummern": {
+     "478689": 13,
      "699062": 9,
      "730586": 7,
      "1451237": 12,
@@ -23,7 +24,8 @@
      "2587934",
      "730586",
      "1677028",
-     "1622434"
+     "1622434",
+     "478689"
     ],
     "ziehung": [],
     "teilnehmer": [
@@ -104,6 +106,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 1: Markus → Nr. 11"
+  },
+  {
+   "zeit": "2026-12-27T19:04:24.081Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 1: John → Nr. 13"
   }
  ]
 }
