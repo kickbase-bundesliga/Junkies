@@ -467,6 +467,21 @@
      "zeit": "2026-12-27T19:25:31.891Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 26,
+     "runde": 2,
+     "m": "1688417",
+     "manuell": false,
+     "pid": "11959",
+     "name": "Adam Daghim",
+     "verein": "TSG",
+     "pos": "ST",
+     "mw": 15290663,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:26:19.264Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -849,6 +864,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 25 marcothebaumi – Ezequiél Fernández"
+  },
+  {
+   "zeit": "2026-12-27T19:26:19.264Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 26 Acke1899 – Adam Daghim"
   }
  ]
 }
