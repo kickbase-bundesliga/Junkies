@@ -1084,6 +1084,21 @@
      "zeit": "2026-12-27T19:58:27.788Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 67,
+     "runde": 5,
+     "m": "1165589",
+     "manuell": false,
+     "pid": "72",
+     "name": "Mark Flekken",
+     "verein": "B04",
+     "pos": "TW",
+     "mw": 11292930,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:58:37.512Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1712,6 +1727,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 66 marcothebaumi – Noël Aséko"
+  },
+  {
+   "zeit": "2026-12-27T19:58:37.512Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 67 Stammler9 – Mark Flekken"
   }
  ]
 }
