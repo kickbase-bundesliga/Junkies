@@ -1039,6 +1039,21 @@
      "zeit": "2026-12-27T19:54:49.349Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 64,
+     "runde": 5,
+     "m": "2252575",
+     "manuell": false,
+     "pid": "6160",
+     "name": "Nicolas Kristof",
+     "verein": "ELV",
+     "pos": "TW",
+     "mw": 10623186,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:55:48.520Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1649,6 +1664,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 63 Philipp – Dennis Seimen"
+  },
+  {
+   "zeit": "2026-12-27T19:55:48.520Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 64 Snerti – Nicolas Kristof"
   }
  ]
 }
