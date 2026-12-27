@@ -1190,6 +1190,21 @@
      "zeit": "2026-12-27T20:25:58.454Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 74,
+     "runde": 5,
+     "m": "2240874",
+     "manuell": false,
+     "pid": "1873",
+     "name": "Gregor Kobel",
+     "verein": "BVB",
+     "pos": "TW",
+     "mw": 15891328,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:26:14.983Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1860,6 +1875,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 73 vanderfart – Wouter Burger"
+  },
+  {
+   "zeit": "2026-12-27T20:26:14.983Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 74 DimaL – Gregor Kobel"
   }
  ]
 }
