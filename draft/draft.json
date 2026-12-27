@@ -457,7 +457,7 @@
    "pausen": [
     {
      "von": "2026-12-27T19:23:47.011Z",
-     "bis": null
+     "bis": "2026-12-27T19:24:49.549Z"
     }
    ]
   }
@@ -822,6 +822,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 24 Stammler9 – Igor Matanović"
+  },
+  {
+   "zeit": "2026-12-27T19:24:49.549Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Uhr läuft weiter"
   }
  ]
 }
