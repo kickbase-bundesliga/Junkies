@@ -4,6 +4,7 @@
    "status": "auslosung",
    "losung": {
     "nummern": {
+     "1451237": 12,
      "2240874": 4,
      "2252575": 10,
      "2555651": 5
@@ -11,7 +12,8 @@
     "folge": [
      "2555651",
      "2240874",
-     "2252575"
+     "2252575",
+     "1451237"
     ],
     "ziehung": [],
     "teilnehmer": [
@@ -56,6 +58,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 1: Snerti → Nr. 10"
+  },
+  {
+   "zeit": "2026-12-27T19:04:04.018Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 1: marcothebaumi → Nr. 12"
   }
  ]
 }
