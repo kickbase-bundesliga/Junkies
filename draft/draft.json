@@ -918,6 +918,21 @@
      "zeit": "2026-12-27T19:47:00.601Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 56,
+     "runde": 4,
+     "m": "1688417",
+     "manuell": false,
+     "pid": "9684",
+     "name": "Alexis Claude-Maurice",
+     "verein": "FCA",
+     "pos": "MF",
+     "mw": 10975651,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:47:46.880Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1480,6 +1495,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 55 marcothebaumi – Juma Bah"
+  },
+  {
+   "zeit": "2026-12-27T19:47:46.880Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 56 Acke1899 – Alexis Claude-Maurice"
   }
  ]
 }
