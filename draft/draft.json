@@ -994,6 +994,21 @@
      "zeit": "2026-12-27T19:52:01.702Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 61,
+     "runde": 5,
+     "m": "2912849",
+     "manuell": false,
+     "pid": "12284",
+     "name": "Keita Kosugi",
+     "verein": "SGE",
+     "pos": "ABW",
+     "mw": 3405774,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:52:13.687Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1586,6 +1601,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 60 Toni41187 – Tom Krauß"
+  },
+  {
+   "zeit": "2026-12-27T19:52:13.687Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 61 Toni41187 – Keita Kosugi"
   }
  ]
 }
