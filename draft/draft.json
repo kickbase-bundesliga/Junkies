@@ -1160,6 +1160,21 @@
      "zeit": "2026-12-27T20:25:24.403Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 72,
+     "runde": 5,
+     "m": "1622434",
+     "manuell": false,
+     "pid": "3019",
+     "name": "Noah Atubolu",
+     "verein": "SGE",
+     "pos": "TW",
+     "mw": 16121165,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:25:49.259Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1818,6 +1833,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 71 John – Daniel Batz"
+  },
+  {
+   "zeit": "2026-12-27T20:25:49.259Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 72 Markus – Noah Atubolu"
   }
  ]
 }
