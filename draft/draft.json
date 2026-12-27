@@ -422,21 +422,6 @@
      "zeit": "2026-12-27T19:23:10.535Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
-    },
-    {
-     "nr": 23,
-     "runde": 2,
-     "m": "2587934",
-     "manuell": false,
-     "pid": "3304",
-     "name": "Igor Matanović",
-     "verein": "SCF",
-     "pos": "ST",
-     "mw": 30301475,
-     "mw_stand": "2026-12-27",
-     "zeit": "2026-12-27T19:23:44.462Z",
-     "von": "Poeti",
-     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -789,6 +774,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Uhr pausiert"
+  },
+  {
+   "zeit": "2026-12-27T19:24:06.569Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 23 gelöscht (Igor Matanović)"
   }
  ]
 }
