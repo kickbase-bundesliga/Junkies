@@ -42,7 +42,8 @@
      2,
      7,
      10,
-     15
+     15,
+     12
     ],
     "teilnehmer": [
      "2555651",
@@ -188,6 +189,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 5 → Nr. 15 (Acke1899)"
+  },
+  {
+   "zeit": "2026-12-27T19:05:37.560Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 6 → Nr. 12 (marcothebaumi)"
   }
  ]
 }
