@@ -1,7 +1,7 @@
 {
  "ligen": {
   "liga2": {
-   "status": "bereit",
+   "status": "laeuft",
    "losung": {
     "nummern": {
      "478689": 13,
@@ -89,7 +89,7 @@
     "2240874",
     "1677028"
    ],
-   "start": null,
+   "start": "2026-12-27T19:08:21.115Z",
    "picks": [],
    "pausen": []
   }
@@ -274,6 +274,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 15 → Nr. 8 (Kasper)"
+  },
+  {
+   "zeit": "2026-12-27T19:08:21.115Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Draft gestartet"
   }
  ]
 }
