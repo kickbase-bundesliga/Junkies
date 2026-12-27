@@ -347,6 +347,21 @@
      "zeit": "2026-12-27T19:20:34.144Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 18,
+     "runde": 2,
+     "m": "2555651",
+     "manuell": false,
+     "pid": "1961",
+     "name": "Serge Gnabry",
+     "verein": "FCB",
+     "pos": "MF",
+     "mw": 13425520,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:21:07.984Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -652,6 +667,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 17 DimaL – Felix Nmecha"
+  },
+  {
+   "zeit": "2026-12-27T19:21:07.984Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 18 vanderfart – Serge Gnabry"
   }
  ]
 }
