@@ -1,20 +1,175 @@
 {
- "abgerufen": "2026-12-27T12:12:55Z",
+ "abgerufen": "2026-12-27T22:28:03Z",
  "kader": {
   "338218": [],
-  "478689": [],
-  "730586": [],
+  "478689": [
+   {
+    "id": "15199",
+    "name": "Moreira",
+    "marktwert": 23399117
+   },
+   {
+    "id": "2383",
+    "name": "Schlotterbeck",
+    "marktwert": 34645677
+   },
+   {
+    "id": "3190",
+    "name": "Chabot",
+    "marktwert": 14811315
+   },
+   {
+    "id": "577",
+    "name": "Batz",
+    "marktwert": 12076325
+   },
+   {
+    "id": "8301",
+    "name": "Sirch",
+    "marktwert": 3375907
+   },
+   {
+    "id": "7224",
+    "name": "Castello Jr.",
+    "marktwert": 21085337
+   }
+  ],
+  "730586": [
+   {
+    "id": "9507",
+    "name": "Nusa",
+    "marktwert": 37355155
+   },
+   {
+    "id": "11955",
+    "name": "El Khannouss",
+    "marktwert": 21584028
+   },
+   {
+    "id": "6081",
+    "name": "Uzun",
+    "marktwert": 25648620
+   },
+   {
+    "id": "15193",
+    "name": "Rots",
+    "marktwert": 8612349
+   },
+   {
+    "id": "6085",
+    "name": "Seimen",
+    "marktwert": 11114476
+   },
+   {
+    "id": "2863",
+    "name": "Knauff",
+    "marktwert": 12130113
+   }
+  ],
   "1408411": [],
   "1450470": [],
-  "1622434": [],
+  "1622434": [
+   {
+    "id": "2661",
+    "name": "Diaby",
+    "marktwert": 21554739
+   },
+   {
+    "id": "3158",
+    "name": "Asllani",
+    "marktwert": 19563471
+   },
+   {
+    "id": "3279",
+    "name": "Vušković",
+    "marktwert": 12510241
+   },
+   {
+    "id": "9605",
+    "name": "Grønbæk",
+    "marktwert": 15509581
+   },
+   {
+    "id": "3019",
+    "name": "Atubolu",
+    "marktwert": 16184075
+   },
+   {
+    "id": "1246",
+    "name": "Orban",
+    "marktwert": 33173094
+   }
+  ],
   "1677028": [],
   "1997392": [],
-  "2587934": [],
+  "2587934": [
+   {
+    "id": "4199",
+    "name": "García",
+    "marktwert": 43253596
+   },
+   {
+    "id": "524",
+    "name": "Baumann",
+    "marktwert": 13039239
+   },
+   {
+    "id": "2300",
+    "name": "Stanišić",
+    "marktwert": 20820231
+   },
+   {
+    "id": "17288",
+    "name": "Regeer",
+    "marktwert": 10467730
+   },
+   {
+    "id": "1257",
+    "name": "Kübler",
+    "marktwert": 3573882
+   },
+   {
+    "id": "6183",
+    "name": "Futkeu",
+    "marktwert": 9780604
+   }
+  ],
   "2589813": [],
   "2598323": [],
   "2646552": [],
   "2729462": [],
-  "1165589": [],
+  "1165589": [
+   {
+    "id": "6080",
+    "name": "Pavlović",
+    "marktwert": 40861575
+   },
+   {
+    "id": "3304",
+    "name": "Matanović",
+    "marktwert": 30399670
+   },
+   {
+    "id": "2373",
+    "name": "Kabak",
+    "marktwert": 12856362
+   },
+   {
+    "id": "6174",
+    "name": "Arthur",
+    "marktwert": 10085602
+   },
+   {
+    "id": "72",
+    "name": "Flekken",
+    "marktwert": 11404128
+   },
+   {
+    "id": "2214",
+    "name": "Karazor",
+    "marktwert": 7904173
+   }
+  ],
   "1703788": []
  }
 }
