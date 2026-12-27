@@ -40,7 +40,8 @@
     "ziehung": [
      14,
      2,
-     7
+     7,
+     10
     ],
     "teilnehmer": [
      "2555651",
@@ -174,6 +175,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 3 → Nr. 7 (Philipp)"
+  },
+  {
+   "zeit": "2026-12-27T19:05:25.824Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 4 → Nr. 10 (Snerti)"
   }
  ]
 }
