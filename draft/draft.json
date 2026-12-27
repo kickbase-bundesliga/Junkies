@@ -1,7 +1,7 @@
 {
  "ligen": {
   "liga2": {
-   "status": "laeuft",
+   "status": "fertig",
    "losung": {
     "nummern": {
      "478689": 13,
@@ -1430,6 +1430,21 @@
      "zeit": "2026-12-27T20:28:37.765Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 90,
+     "runde": 6,
+     "m": "2912849",
+     "manuell": false,
+     "pid": "1863",
+     "name": "Daniel Heuer Fernandes",
+     "verein": "HSV",
+     "pos": "TW",
+     "mw": 11528147,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:28:45.338Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1437,7 +1452,8 @@
      "von": "2026-12-27T19:23:47.011Z",
      "bis": "2026-12-27T19:24:49.549Z"
     }
-   ]
+   ],
+   "ende": "2026-12-27T20:28:45.338Z"
   }
  },
  "log": [
@@ -2196,6 +2212,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 89 Tillox96 – Jens Stage"
+  },
+  {
+   "zeit": "2026-12-27T20:28:45.338Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 90 Toni41187 – Daniel Heuer Fernandes"
   }
  ]
 }
