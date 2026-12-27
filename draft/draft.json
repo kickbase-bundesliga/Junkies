@@ -588,6 +588,21 @@
      "von": "Poeti",
      "zeit_ueber": 16,
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 34,
+     "runde": 3,
+     "m": "2252575",
+     "manuell": false,
+     "pid": "11748",
+     "name": "Wael Mohya",
+     "verein": "BMG",
+     "pos": "MF",
+     "mw": 15057505,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:34:49.196Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1018,6 +1033,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 33 Philipp – Can Uzun"
+  },
+  {
+   "zeit": "2026-12-27T19:34:49.196Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 34 Snerti – Wael Mohya"
   }
  ]
 }
