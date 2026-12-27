@@ -241,7 +241,7 @@ async function standLaden() {
 }
 function takt() { // Abruf alle 2 s, solange irgendwo Auslosung/Draft laeuft, sonst alle 5 s (Tab im Hintergrund: 30 s)
   const aktiv = Object.values(DR.ligen || {}).some(x => x.status === "auslosung" || x.status === "laeuft" || x.status === "bereit");
-  const pause = document.visibilityState === "hidden" ? 30000 : aktiv ? 2000 : 5000;
+  const pause = document.visibilityState === "hidden" ? 60000 : aktiv ? (ich ? 3000 : 5000) : 15000;
   standLaden().finally(() => setTimeout(takt, pause));
 }
 async function senden(pfad, koerper) {
