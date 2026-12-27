@@ -1009,6 +1009,21 @@
      "zeit": "2026-12-27T19:52:13.687Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 62,
+     "runde": 5,
+     "m": "1406025",
+     "manuell": false,
+     "pid": "7282",
+     "name": "Olivier Deman",
+     "verein": "SVW",
+     "pos": "ABW",
+     "mw": 7123245,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:53:28.548Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1607,6 +1622,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 61 Toni41187 – Keita Kosugi"
+  },
+  {
+   "zeit": "2026-12-27T19:53:28.548Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 62 Tillox96 – Olivier Deman"
   }
  ]
 }
