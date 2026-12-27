@@ -91,23 +91,27 @@ button.klein { padding: 4px 9px; font-size: .8rem }
 
 /* Board */
 .board-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface) }
-table.board { border-collapse: separate; border-spacing: 0; min-width: 100%; font-size: .8rem }
+table.board { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 960px; table-layout: fixed; font-size: .8rem }
 table.board th, table.board td { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0; vertical-align: top }
-table.board thead th { position: sticky; top: 0; background: var(--surface-2); z-index: 2; padding: 8px 6px; min-width: 112px; text-align: left; font-weight: 600; white-space: nowrap }
+table.board thead th { position: sticky; top: 0; background: var(--surface-2); z-index: 2; padding: 7px 5px; text-align: left; font-weight: 600; white-space: normal; overflow-wrap: anywhere; line-height: 1.2; font-size: .76rem }
 table.board .rd { position: sticky; left: 0; background: var(--surface-2); z-index: 3; min-width: 44px; width: 44px; text-align: center; font: 800 1.1rem var(--font-display); padding: 6px 2px; vertical-align: middle }
 table.board .rd small { display: block; font: 500 .7rem var(--font-body); color: var(--muted) }
 table.board thead .rd { z-index: 4 }
-.zelle { position: relative; min-height: 62px; padding: 6px 7px 6px 10px; display: grid; gap: 1px; align-content: start }
+.zelle { position: relative; min-height: 62px; padding: 5px 4px 5px 8px; display: grid; gap: 1px; align-content: start }
 .zelle::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px }
 .zelle.TW::before { background: var(--p-tw) } .zelle.ABW::before { background: var(--p-abw) } .zelle.MF::before { background: var(--p-mf) } .zelle.ST::before { background: var(--p-st) }
 .zelle .nr { font-size: .66rem; color: var(--muted); display: flex; justify-content: space-between; gap: 4px }
-.zelle .sn { font-weight: 600; font-size: .86rem; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 130px }
-.zelle .vn { color: var(--muted); font-size: .74rem; display: flex; gap: 4px; align-items: center; white-space: nowrap }
+.zelle .sn { font-weight: 600; font-size: .8rem; line-height: 1.15; overflow-wrap: anywhere; hyphens: auto }
+.zelle .vn { color: var(--muted); font-size: .7rem; display: flex; flex-wrap: wrap; gap: 2px 4px; align-items: center }
 .zelle.leer .sn { color: var(--muted); font-weight: 400 }
 .zelle.dran { background: var(--lime-soft); outline: 2px solid var(--lime); outline-offset: -2px; animation: puls 2s ease-in-out infinite }
 .zelle.manuell { background-image: repeating-linear-gradient(135deg, transparent 0 8px, color-mix(in srgb, var(--muted) 10%, transparent) 8px 10px) }
 .zelle.neu { animation: pop .5s ease-out }
 @keyframes puls { 50% { background: transparent } }
+#miniUhr { position: fixed; right: 14px; bottom: 14px; z-index: 50; display: none; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; background: var(--surface); border: 2px solid var(--lime); box-shadow: 0 6px 20px rgba(0,0,0,.35); font-size: .82rem; max-width: calc(100vw - 28px) }
+#miniUhr.an { display: flex }
+#miniUhr b.t { font: 800 1.5rem/1 var(--font-display); font-variant-numeric: tabular-nums }
+#miniUhr b.t.knapp { color: var(--warn) } #miniUhr b.t.vorbei { color: var(--bad) }
 table.board tfoot td { background: var(--surface-2); padding: 6px 7px; font-size: .76rem }
 
 /* Spieler */
@@ -173,6 +177,7 @@ footer { color: var(--muted); font-size: .8rem; margin: 30px 0 }
   <section class="tafel admin" id="admin" hidden></section>
   <div class="leiste"><div class="chips" id="unterreiter"></div><span class="leise klein" id="liveinfo"></span></div>
   <main id="inhalt"></main>
+  <div id="miniUhr" role="status" aria-live="off"></div>
   <footer id="fuss"></footer>
 </div>
 <datalist id="poolListe"></datalist>
@@ -305,8 +310,20 @@ function zeichneStatus() {
   }
   el.innerHTML = h;
 }
+// Kleine Uhr unten rechts, sobald die Status-Tafel aus dem Bild gescrollt ist
+let statusSichtbar = true;
+function miniUhr() {
+  const el = document.getElementById("miniUhr"); if (!el) return;
+  const l = L(), st = l.status === "laeuft" ? DraftLogik.stand(E, l, jetzt()) : null;
+  if (!st || !st.aktuell || statusSichtbar) { el.className = ""; return; }
+  const kl = st.rest < 0 ? "vorbei" : st.rest < 20000 ? "knapp" : "";
+  el.className = "an";
+  el.innerHTML = `<span><span class="leise klein">Pick ${st.aktuell.nr} · Rd. ${st.aktuell.runde}${st.pausiert ? " · Pause" : ""}</span><br><b>${esc(name(st.aktuell.m))}</b></span><b class="t ${kl}">${sek(st.rest)}</b>`;
+}
+if ("IntersectionObserver" in window) new IntersectionObserver(e => { statusSichtbar = e[0].isIntersecting; miniUhr(); }).observe(document.getElementById("status"));
 // Uhr jede Sekunde neu (nur die Status-Tafel), ohne die Eingabe im Schnell-Pick zu verlieren
 setInterval(() => {
+  miniUhr();
   if (L().status !== "laeuft") return;
   const inp = document.getElementById("schnell"), wert = inp && inp.value, fokus = document.activeElement === inp;
   const uhr = document.querySelector("#status .uhr");
@@ -523,7 +540,10 @@ const SEITEN = {auslosung, board, spieler: spielerListe, kader: kaderSeite, verl
 function zeichnen() {
   const fokus = document.activeElement && document.activeElement.id, wert = fokus && document.activeElement.value, pos = fokus && document.activeElement.selectionStart;
   zeichneKopf(); zeichneStatus(); zeichneAdmin(); zeichneUnterreiter(); liveInfo();
+  const bw = document.querySelector(".board-wrap"), sx = bw ? bw.scrollLeft : 0, sy = bw ? bw.scrollTop : 0;
   document.getElementById("inhalt").innerHTML = (SEITEN[ansicht.tab] || board)();
+  const bw2 = document.querySelector(".board-wrap"); if (bw2 && bw) { bw2.scrollLeft = sx; bw2.scrollTop = sy; }
+  miniUhr();
   if (fokus) { const el = document.getElementById(fokus); if (el) { el.focus(); if (wert != null && "value" in el) el.value = wert; try { el.setSelectionRange(pos, pos); } catch (e) {} } }
   // merken, was schon da war (Animation nur fuer Neues)
   const l = L(), key = ligaCfg().key, pk = {}; l.picks.forEach(p => pk[p.nr] = 1);
