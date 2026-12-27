@@ -1145,6 +1145,21 @@
      "zeit": "2026-12-27T20:25:14.085Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 71,
+     "runde": 5,
+     "m": "478689",
+     "manuell": false,
+     "pid": "577",
+     "name": "Daniel Batz",
+     "verein": "BMG",
+     "pos": "TW",
+     "mw": 11907386,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:25:24.403Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1797,6 +1812,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 70 T800 – Frederik Rönnow"
+  },
+  {
+   "zeit": "2026-12-27T20:25:24.403Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 71 John – Daniel Batz"
   }
  ]
 }
