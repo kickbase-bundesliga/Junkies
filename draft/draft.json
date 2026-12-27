@@ -49,7 +49,8 @@
      3,
      9,
      13,
-     11
+     11,
+     5
     ],
     "teilnehmer": [
      "2555651",
@@ -237,6 +238,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 12 → Nr. 11 (Markus)"
+  },
+  {
+   "zeit": "2026-12-27T19:06:25.003Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 13 → Nr. 5 (vanderfart)"
   }
  ]
 }
