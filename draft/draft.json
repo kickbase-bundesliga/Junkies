@@ -37,7 +37,9 @@
      "2912849",
      "1165589"
     ],
-    "ziehung": [],
+    "ziehung": [
+     14
+    ],
     "teilnehmer": [
      "2555651",
      "2240874",
@@ -152,6 +154,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 1: Stammler9 → Nr. 1"
+  },
+  {
+   "zeit": "2026-12-27T19:05:06.097Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 1 → Nr. 14 (Toni41187)"
   }
  ]
 }
