@@ -572,6 +572,22 @@
      "zeit": "2026-12-27T19:31:55.554Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 33,
+     "runde": 3,
+     "m": "730586",
+     "manuell": false,
+     "pid": "6081",
+     "name": "Can Uzun",
+     "verein": "SGE",
+     "pos": "MF",
+     "mw": 25551162,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:33:41.571Z",
+     "von": "Poeti",
+     "zeit_ueber": 16,
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -996,6 +1012,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 32 Tillox96 – Chris Führich"
+  },
+  {
+   "zeit": "2026-12-27T19:33:41.571Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 33 Philipp – Can Uzun"
   }
  ]
 }
