@@ -1130,6 +1130,21 @@
      "zeit": "2026-12-27T20:25:06.182Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 70,
+     "runde": 5,
+     "m": "699062",
+     "manuell": false,
+     "pid": "2279",
+     "name": "Frederik Rönnow",
+     "verein": "FCU",
+     "pos": "TW",
+     "mw": 12819669,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:25:14.085Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1776,6 +1791,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 69 BennetBvB – Robin Koch"
+  },
+  {
+   "zeit": "2026-12-27T20:25:14.085Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 70 T800 – Frederik Rönnow"
   }
  ]
 }
