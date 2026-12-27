@@ -482,6 +482,21 @@
      "zeit": "2026-12-27T19:26:19.264Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 27,
+     "runde": 2,
+     "m": "2252575",
+     "manuell": false,
+     "pid": "493",
+     "name": "Michael Gregoritsch",
+     "verein": "FCA",
+     "pos": "ST",
+     "mw": 21360717,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:27:26.668Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -870,6 +885,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 26 Acke1899 – Adam Daghim"
+  },
+  {
+   "zeit": "2026-12-27T19:27:26.668Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 27 Snerti – Michael Gregoritsch"
   }
  ]
 }
