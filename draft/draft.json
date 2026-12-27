@@ -272,6 +272,21 @@
      "von": "Poeti",
      "zeit_ueber": 25,
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 13,
+     "runde": 1,
+     "m": "2555651",
+     "manuell": false,
+     "pid": "4596",
+     "name": "Brajan Gruda",
+     "verein": "RBL",
+     "pos": "MF",
+     "mw": 27571371,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:17:54.004Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -547,6 +562,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 12 Markus – Moussa Diaby"
+  },
+  {
+   "zeit": "2026-12-27T19:17:54.004Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 13 vanderfart – Brajan Gruda"
   }
  ]
 }
