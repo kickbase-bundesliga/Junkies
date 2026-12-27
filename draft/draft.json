@@ -1175,6 +1175,21 @@
      "zeit": "2026-12-27T20:25:49.259Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 73,
+     "runde": 5,
+     "m": "2555651",
+     "manuell": false,
+     "pid": "11631",
+     "name": "Wouter Burger",
+     "verein": "TSG",
+     "pos": "MF",
+     "mw": 9868606,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:25:58.454Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1839,6 +1854,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 72 Markus – Noah Atubolu"
+  },
+  {
+   "zeit": "2026-12-27T20:25:58.454Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 73 vanderfart – Wouter Burger"
   }
  ]
 }
