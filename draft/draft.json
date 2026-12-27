@@ -738,6 +738,21 @@
      "zeit": "2026-12-27T19:39:06.096Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 44,
+     "runde": 3,
+     "m": "2240874",
+     "manuell": false,
+     "pid": "849",
+     "name": "Tim Kleindienst",
+     "verein": "BMG",
+     "pos": "ST",
+     "mw": 8193512,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:40:19.838Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1228,6 +1243,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 43 vanderfart – Facundo Medina"
+  },
+  {
+   "zeit": "2026-12-27T19:40:19.838Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 44 DimaL – Tim Kleindienst"
   }
  ]
 }
