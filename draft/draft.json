@@ -783,6 +783,21 @@
      "zeit": "2026-12-27T19:41:00.039Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 47,
+     "runde": 4,
+     "m": "2240874",
+     "manuell": false,
+     "pid": "2897",
+     "name": "Rocco Reitz",
+     "verein": "RBL",
+     "pos": "MF",
+     "mw": 9313427,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:41:31.330Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1291,6 +1306,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 46 Kasper – Filippo Mane"
+  },
+  {
+   "zeit": "2026-12-27T19:41:31.330Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 47 DimaL – Rocco Reitz"
   }
  ]
 }
