@@ -47,7 +47,8 @@
      1,
      6,
      3,
-     9
+     9,
+     13
     ],
     "teilnehmer": [
      "2555651",
@@ -223,6 +224,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 10 → Nr. 9 (T800)"
+  },
+  {
+   "zeit": "2026-12-27T19:06:11.138Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 11 → Nr. 13 (John)"
   }
  ]
 }
