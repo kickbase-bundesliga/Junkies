@@ -1069,6 +1069,21 @@
      "zeit": "2026-12-27T19:57:04.025Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 66,
+     "runde": 5,
+     "m": "1451237",
+     "manuell": false,
+     "pid": "7417",
+     "name": "Noël Aséko",
+     "verein": "SGE",
+     "pos": "MF",
+     "mw": 4815733,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:58:27.788Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1691,6 +1706,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 65 Acke1899 – Mio Backhaus"
+  },
+  {
+   "zeit": "2026-12-27T19:58:27.788Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 66 marcothebaumi – Noël Aséko"
   }
  ]
 }
