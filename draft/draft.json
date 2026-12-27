@@ -210,6 +210,21 @@
      "zeit": "2026-12-27T19:13:13.303Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 9,
+     "runde": 1,
+     "m": "1371179",
+     "manuell": false,
+     "pid": "7676",
+     "name": "Fabian Rieder",
+     "verein": "FCA",
+     "pos": "MF",
+     "mw": 28018476,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:13:28.737Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -449,6 +464,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 8 Jan Kiefer – Aleix García"
+  },
+  {
+   "zeit": "2026-12-27T19:13:28.737Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 9 BennetBvB – Fabian Rieder"
   }
  ]
 }
