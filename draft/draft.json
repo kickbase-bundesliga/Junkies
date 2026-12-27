@@ -933,6 +933,21 @@
      "zeit": "2026-12-27T19:47:46.880Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 57,
+     "runde": 4,
+     "m": "2252575",
+     "manuell": false,
+     "pid": "12321",
+     "name": "Jahmai Simpson-Pusey",
+     "verein": "KOE",
+     "pos": "ABW",
+     "mw": 14340510,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:49:16.087Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1501,6 +1516,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 56 Acke1899 – Alexis Claude-Maurice"
+  },
+  {
+   "zeit": "2026-12-27T19:49:16.087Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 57 Snerti – Jahmai Simpson-Pusey"
   }
  ]
 }
