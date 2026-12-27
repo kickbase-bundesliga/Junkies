@@ -557,6 +557,21 @@
      "zeit": "2026-12-27T19:30:48.573Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 32,
+     "runde": 3,
+     "m": "1406025",
+     "manuell": false,
+     "pid": "2172",
+     "name": "Chris Führich",
+     "verein": "VFB",
+     "pos": "MF",
+     "mw": 24170525,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:31:55.554Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -975,6 +990,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 31 Toni41187 – Maximilian Beier"
+  },
+  {
+   "zeit": "2026-12-27T19:31:55.554Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 32 Tillox96 – Chris Führich"
   }
  ]
 }
