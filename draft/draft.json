@@ -858,6 +858,21 @@
      "zeit": "2026-12-27T19:44:44.379Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 52,
+     "runde": 4,
+     "m": "1371179",
+     "manuell": false,
+     "pid": "9683",
+     "name": "Andrej Ilic",
+     "verein": "FCU",
+     "pos": "ST",
+     "mw": 4305489,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:45:04.582Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1396,6 +1411,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 51 T800 – Ludovit Reis"
+  },
+  {
+   "zeit": "2026-12-27T19:45:04.582Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 52 BennetBvB – Andrej Ilic"
   }
  ]
 }
