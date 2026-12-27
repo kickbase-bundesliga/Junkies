@@ -120,6 +120,21 @@
      "zeit": "2026-12-27T19:09:29.157Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 3,
+     "runde": 1,
+     "m": "730586",
+     "manuell": false,
+     "pid": "9507",
+     "name": "Antonio Nusa",
+     "verein": "RBL",
+     "pos": "MF",
+     "mw": 37208089,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:10:45.982Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -323,6 +338,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 2 Tillox96 – Joshua Kimmich"
+  },
+  {
+   "zeit": "2026-12-27T19:10:45.982Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 3 Philipp – Antonio Nusa"
   }
  ]
 }
