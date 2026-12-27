@@ -241,6 +241,21 @@
      "von": "Poeti",
      "zeit_ueber": 14,
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 11,
+     "runde": 1,
+     "m": "478689",
+     "manuell": false,
+     "pid": "15199",
+     "name": "Afonso Moreira",
+     "verein": "B04",
+     "pos": "ST",
+     "mw": 23156586,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:15:33.417Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -504,6 +519,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 10 T800 – Miguel Gutiérrez"
+  },
+  {
+   "zeit": "2026-12-27T19:15:33.417Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 11 John – Afonso Moreira"
   }
  ]
 }
