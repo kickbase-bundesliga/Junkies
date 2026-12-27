@@ -362,6 +362,21 @@
      "zeit": "2026-12-27T19:21:07.984Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 19,
+     "runde": 2,
+     "m": "1622434",
+     "manuell": false,
+     "pid": "3158",
+     "name": "Fisnik Asllani",
+     "verein": "TSG",
+     "pos": "ST",
+     "mw": 19354840,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:21:36.610Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -673,6 +688,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 18 vanderfart – Serge Gnabry"
+  },
+  {
+   "zeit": "2026-12-27T19:21:36.610Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 19 Markus – Fisnik Asllani"
   }
  ]
 }
