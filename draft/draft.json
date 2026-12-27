@@ -422,6 +422,21 @@
      "zeit": "2026-12-27T19:23:10.535Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 23,
+     "runde": 2,
+     "m": "2587934",
+     "manuell": false,
+     "pid": "2300",
+     "name": "Josip Stanišić",
+     "verein": "FCB",
+     "pos": "ABW",
+     "mw": 20661007,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:24:19.623Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -780,6 +795,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 23 gelöscht (Igor Matanović)"
+  },
+  {
+   "zeit": "2026-12-27T19:24:19.623Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 23 Jan Kiefer – Josip Stanišić"
   }
  ]
 }
