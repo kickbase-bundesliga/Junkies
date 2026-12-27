@@ -693,6 +693,21 @@
      "zeit": "2026-12-27T19:37:36.214Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 41,
+     "runde": 3,
+     "m": "478689",
+     "manuell": false,
+     "pid": "3190",
+     "name": "Jeff Chabot",
+     "verein": "VFB",
+     "pos": "ABW",
+     "mw": 14685471,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:38:06.408Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1165,6 +1180,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 40 T800 – Marco Friedl"
+  },
+  {
+   "zeit": "2026-12-27T19:38:06.408Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 41 John – Jeff Chabot"
   }
  ]
 }
