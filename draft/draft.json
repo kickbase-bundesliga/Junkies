@@ -1099,6 +1099,22 @@
      "zeit": "2026-12-27T19:58:37.512Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 68,
+     "runde": 5,
+     "m": "2587934",
+     "manuell": false,
+     "pid": "6183",
+     "name": "Noel Futkeu",
+     "verein": "ELV",
+     "pos": "ST",
+     "mw": 9520396,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:24:53.140Z",
+     "von": "Poeti",
+     "zeit_ueber": 1396,
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1733,6 +1749,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 67 Stammler9 – Mark Flekken"
+  },
+  {
+   "zeit": "2026-12-27T20:24:53.140Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 68 Jan Kiefer – Noel Futkeu"
   }
  ]
 }
