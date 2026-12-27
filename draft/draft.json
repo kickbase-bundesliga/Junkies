@@ -979,6 +979,21 @@
      "zeit": "2026-12-27T19:51:24.020Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 60,
+     "runde": 4,
+     "m": "2912849",
+     "manuell": false,
+     "pid": "2358",
+     "name": "Tom Krauß",
+     "verein": "KOE",
+     "pos": "MF",
+     "mw": 7763338,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:52:01.702Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1565,6 +1580,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 59 Tillox96 – Konstantinos Karetsas"
+  },
+  {
+   "zeit": "2026-12-27T19:52:01.702Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 60 Toni41187 – Tom Krauß"
   }
  ]
 }
