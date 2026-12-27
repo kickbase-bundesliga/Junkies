@@ -903,6 +903,21 @@
      "zeit": "2026-12-27T19:46:17.475Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 55,
+     "runde": 4,
+     "m": "1451237",
+     "manuell": false,
+     "pid": "9754",
+     "name": "Juma Bah",
+     "verein": "FCA",
+     "pos": "ABW",
+     "mw": 13464337,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:47:00.601Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1459,6 +1474,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 54 Stammler9 – Arthur"
+  },
+  {
+   "zeit": "2026-12-27T19:47:00.601Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 55 marcothebaumi – Juma Bah"
   }
  ]
 }
