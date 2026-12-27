@@ -105,6 +105,21 @@
      "zeit": "2026-12-27T19:08:41.521Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 2,
+     "runde": 1,
+     "m": "1406025",
+     "manuell": false,
+     "pid": "1685",
+     "name": "Joshua Kimmich",
+     "verein": "FCB",
+     "pos": "MF",
+     "mw": 53602429,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:09:29.157Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -302,6 +317,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 1 Toni41187 – Michael Olise"
+  },
+  {
+   "zeit": "2026-12-27T19:09:29.157Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 2 Tillox96 – Joshua Kimmich"
   }
  ]
 }
