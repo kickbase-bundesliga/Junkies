@@ -1115,6 +1115,21 @@
      "von": "Poeti",
      "zeit_ueber": 1396,
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 69,
+     "runde": 5,
+     "m": "1371179",
+     "manuell": false,
+     "pid": "2144",
+     "name": "Robin Koch",
+     "verein": "SGE",
+     "pos": "ABW",
+     "mw": 16897216,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:25:06.182Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1755,6 +1770,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 68 Jan Kiefer – Noel Futkeu"
+  },
+  {
+   "zeit": "2026-12-27T20:25:06.182Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 69 BennetBvB – Robin Koch"
   }
  ]
 }
