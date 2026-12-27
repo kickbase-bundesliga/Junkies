@@ -195,6 +195,21 @@
      "zeit": "2026-12-27T19:12:47.123Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 8,
+     "runde": 1,
+     "m": "2587934",
+     "manuell": false,
+     "pid": "4199",
+     "name": "Aleix García",
+     "verein": "B04",
+     "pos": "MF",
+     "mw": 43128651,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:13:13.303Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -428,6 +443,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 7 Stammler9 – Aleksandar Pavlović"
+  },
+  {
+   "zeit": "2026-12-27T19:13:13.303Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 8 Jan Kiefer – Aleix García"
   }
  ]
 }
