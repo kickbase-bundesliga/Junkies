@@ -948,6 +948,22 @@
      "zeit": "2026-12-27T19:49:16.087Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 58,
+     "runde": 4,
+     "m": "730586",
+     "manuell": false,
+     "pid": "15193",
+     "name": "Mats Rots",
+     "verein": "TSG",
+     "pos": "ABW",
+     "mw": 8351752,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:50:58.487Z",
+     "von": "Poeti",
+     "zeit_ueber": 12,
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1522,6 +1538,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 57 Snerti – Jahmai Simpson-Pusey"
+  },
+  {
+   "zeit": "2026-12-27T19:50:58.487Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 58 Philipp – Mats Rots"
   }
  ]
 }
