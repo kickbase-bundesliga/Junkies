@@ -663,6 +663,21 @@
      "zeit": "2026-12-27T19:36:32.357Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 39,
+     "runde": 3,
+     "m": "1371179",
+     "manuell": false,
+     "pid": "9642",
+     "name": "Chrislain Matsima",
+     "verein": "FCA",
+     "pos": "ABW",
+     "mw": 10768378,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:37:13.335Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1123,6 +1138,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 38 Jan Kiefer – Youri Regeer"
+  },
+  {
+   "zeit": "2026-12-27T19:37:13.335Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 39 BennetBvB – Chrislain Matsima"
   }
  ]
 }
