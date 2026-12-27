@@ -46,7 +46,8 @@
      12,
      1,
      6,
-     3
+     3,
+     9
     ],
     "teilnehmer": [
      "2555651",
@@ -216,6 +217,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 9 → Nr. 3 (BennetBvB)"
+  },
+  {
+   "zeit": "2026-12-27T19:06:05.941Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 10 → Nr. 9 (T800)"
   }
  ]
 }
