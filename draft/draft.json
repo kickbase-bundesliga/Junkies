@@ -392,6 +392,21 @@
      "zeit": "2026-12-27T19:22:11.463Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 21,
+     "runde": 2,
+     "m": "699062",
+     "manuell": false,
+     "pid": "608",
+     "name": "Niclas Füllkrug",
+     "verein": "SVW",
+     "pos": "ST",
+     "mw": 28843092,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:22:45.377Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -715,6 +730,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 20 John – Nico Schlotterbeck"
+  },
+  {
+   "zeit": "2026-12-27T19:22:45.377Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 21 T800 – Niclas Füllkrug"
   }
  ]
 }
