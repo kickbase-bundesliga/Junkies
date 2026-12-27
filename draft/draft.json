@@ -648,6 +648,21 @@
      "zeit": "2026-12-27T19:36:02.262Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 38,
+     "runde": 3,
+     "m": "2587934",
+     "manuell": false,
+     "pid": "17288",
+     "name": "Youri Regeer",
+     "verein": "SVW",
+     "pos": "MF",
+     "mw": 10334927,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:36:32.357Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1102,6 +1117,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 37 Stammler9 – Ozan Kabak"
+  },
+  {
+   "zeit": "2026-12-27T19:36:32.357Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 38 Jan Kiefer – Youri Regeer"
   }
  ]
 }
