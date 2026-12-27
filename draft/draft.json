@@ -768,6 +768,21 @@
      "zeit": "2026-12-27T19:40:43.213Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 46,
+     "runde": 4,
+     "m": "1677028",
+     "manuell": false,
+     "pid": "9440",
+     "name": "Filippo Mane",
+     "verein": "BVB",
+     "pos": "ABW",
+     "mw": 3537246,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:41:00.039Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1270,6 +1285,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 45 Kasper – Derry Scherhant"
+  },
+  {
+   "zeit": "2026-12-27T19:41:00.039Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 46 Kasper – Filippo Mane"
   }
  ]
 }
