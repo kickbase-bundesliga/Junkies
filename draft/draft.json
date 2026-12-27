@@ -813,6 +813,21 @@
      "zeit": "2026-12-27T19:43:01.110Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 49,
+     "runde": 4,
+     "m": "1622434",
+     "manuell": false,
+     "pid": "9605",
+     "name": "Albert Grønbæk",
+     "verein": "HSV",
+     "pos": "MF",
+     "mw": 15391480,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:43:20.040Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1333,6 +1348,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 48 vanderfart – Calvin Brackelmann"
+  },
+  {
+   "zeit": "2026-12-27T19:43:20.040Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 49 Markus – Albert Grønbæk"
   }
  ]
 }
