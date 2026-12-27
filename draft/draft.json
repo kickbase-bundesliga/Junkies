@@ -165,6 +165,21 @@
      "zeit": "2026-12-27T19:11:52.114Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 6,
+     "runde": 1,
+     "m": "1451237",
+     "manuell": false,
+     "pid": "11675",
+     "name": "Luis Díaz",
+     "verein": "FCB",
+     "pos": "ST",
+     "mw": 45639131,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:12:17.934Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -386,6 +401,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 5 Acke1899 – Patrik Schick"
+  },
+  {
+   "zeit": "2026-12-27T19:12:17.934Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 6 marcothebaumi – Luis Díaz"
   }
  ]
 }
