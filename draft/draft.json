@@ -723,6 +723,21 @@
      "zeit": "2026-12-27T19:38:42.938Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 43,
+     "runde": 3,
+     "m": "2555651",
+     "manuell": false,
+     "pid": "14241",
+     "name": "Facundo Medina",
+     "verein": "B04",
+     "pos": "ABW",
+     "mw": 11529942,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:39:06.096Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1207,6 +1222,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 42 Markus – Mario Vušković"
+  },
+  {
+   "zeit": "2026-12-27T19:39:06.096Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 43 vanderfart – Facundo Medina"
   }
  ]
 }
