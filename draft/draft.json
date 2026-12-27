@@ -1310,6 +1310,21 @@
      "zeit": "2026-12-27T20:27:17.038Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 82,
+     "runde": 6,
+     "m": "1371179",
+     "manuell": false,
+     "pid": "2702",
+     "name": "Eric Martel",
+     "verein": "M05",
+     "pos": "MF",
+     "mw": 5768636,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:27:26.294Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -2028,6 +2043,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 81 T800 – Han-Noah Massengo"
+  },
+  {
+   "zeit": "2026-12-27T20:27:26.294Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 82 BennetBvB – Eric Martel"
   }
  ]
 }
