@@ -332,6 +332,21 @@
      "zeit": "2026-12-27T19:20:13.865Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 17,
+     "runde": 2,
+     "m": "2240874",
+     "manuell": false,
+     "pid": "3069",
+     "name": "Felix Nmecha",
+     "verein": "BVB",
+     "pos": "MF",
+     "mw": 34198363,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:20:34.144Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -631,6 +646,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 16 Kasper – Joey Veerman"
+  },
+  {
+   "zeit": "2026-12-27T19:20:34.144Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 17 DimaL – Felix Nmecha"
   }
  ]
 }
