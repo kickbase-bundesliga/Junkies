@@ -497,6 +497,21 @@
      "zeit": "2026-12-27T19:27:26.668Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 28,
+     "runde": 2,
+     "m": "730586",
+     "manuell": false,
+     "pid": "11955",
+     "name": "Bilal El Khannouss",
+     "verein": "VFB",
+     "pos": "MF",
+     "mw": 21421018,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:28:19.853Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -891,6 +906,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 27 Snerti – Michael Gregoritsch"
+  },
+  {
+   "zeit": "2026-12-27T19:28:19.853Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 28 Philipp – Bilal El Khannouss"
   }
  ]
 }
