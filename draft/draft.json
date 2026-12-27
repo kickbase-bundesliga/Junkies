@@ -150,6 +150,21 @@
      "zeit": "2026-12-27T19:11:17.014Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 5,
+     "runde": 1,
+     "m": "1688417",
+     "manuell": false,
+     "pid": "2746",
+     "name": "Patrik Schick",
+     "verein": "B04",
+     "pos": "ST",
+     "mw": 36916786,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:11:52.114Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -365,6 +380,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 4 Snerti – Ibrahim Maza"
+  },
+  {
+   "zeit": "2026-12-27T19:11:52.114Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 5 Acke1899 – Patrik Schick"
   }
  ]
 }
