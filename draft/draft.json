@@ -603,6 +603,21 @@
      "zeit": "2026-12-27T19:34:49.196Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 35,
+     "runde": 3,
+     "m": "1688417",
+     "manuell": false,
+     "pid": "2275",
+     "name": "Christoph Baumgartner",
+     "verein": "RBL",
+     "pos": "MF",
+     "mw": 18640546,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:35:18.685Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1039,6 +1054,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 34 Snerti – Wael Mohya"
+  },
+  {
+   "zeit": "2026-12-27T19:35:18.685Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 35 Acke1899 – Christoph Baumgartner"
   }
  ]
 }
