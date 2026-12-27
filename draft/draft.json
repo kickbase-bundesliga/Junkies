@@ -452,6 +452,21 @@
      "zeit": "2026-12-27T19:24:31.048Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 25,
+     "runde": 2,
+     "m": "1451237",
+     "manuell": false,
+     "pid": "11956",
+     "name": "Ezequiél Fernández",
+     "verein": "B04",
+     "pos": "MF",
+     "mw": 20488904,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:25:31.891Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -828,6 +843,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Uhr läuft weiter"
+  },
+  {
+   "zeit": "2026-12-27T19:25:31.891Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 25 marcothebaumi – Ezequiél Fernández"
   }
  ]
 }
