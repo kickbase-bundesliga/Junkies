@@ -1,7 +1,7 @@
 {
  "ligen": {
   "liga2": {
-   "status": "auslosung",
+   "status": "bereit",
    "losung": {
     "nummern": {
      "478689": 13,
@@ -51,7 +51,8 @@
      13,
      11,
      5,
-     4
+     4,
+     8
     ],
     "teilnehmer": [
      "2555651",
@@ -71,7 +72,23 @@
      "1165589"
     ]
    },
-   "reihenfolge": [],
+   "reihenfolge": [
+    "2912849",
+    "1406025",
+    "730586",
+    "2252575",
+    "1688417",
+    "1451237",
+    "1165589",
+    "2587934",
+    "1371179",
+    "699062",
+    "478689",
+    "1622434",
+    "2555651",
+    "2240874",
+    "1677028"
+   ],
    "start": null,
    "picks": [],
    "pausen": []
@@ -251,6 +268,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 14 → Nr. 4 (DimaL)"
+  },
+  {
+   "zeit": "2026-12-27T19:06:34.544Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 15 → Nr. 8 (Kasper)"
   }
  ]
 }
