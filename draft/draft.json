@@ -1054,6 +1054,21 @@
      "zeit": "2026-12-27T19:55:48.520Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 65,
+     "runde": 5,
+     "m": "1688417",
+     "manuell": false,
+     "pid": "3218",
+     "name": "Mio Backhaus",
+     "verein": "SCF",
+     "pos": "TW",
+     "mw": 12048092,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:57:04.025Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1670,6 +1685,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 64 Snerti – Nicolas Kristof"
+  },
+  {
+   "zeit": "2026-12-27T19:57:04.025Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 65 Acke1899 – Mio Backhaus"
   }
  ]
 }
