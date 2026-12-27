@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-26T22:05:45Z",
+ "abgerufen": "2026-12-27T12:17:36Z",
  "kader": {
   "418331": [
    {
@@ -56,11 +56,6 @@
     "id": "11631",
     "name": "Burger",
     "marktwert": 9868606
-   },
-   {
-    "id": "11186",
-    "name": "Maluze",
-    "marktwert": 10735334
    },
    {
     "id": "14241",
@@ -125,16 +120,6 @@
     "marktwert": 10312120
    },
    {
-    "id": "3081",
-    "name": "Vidović",
-    "marktwert": 3017585
-   },
-   {
-    "id": "15472",
-    "name": "Daka",
-    "marktwert": 3272664
-   },
-   {
     "id": "6081",
     "name": "Uzun",
     "marktwert": 25551162
@@ -148,6 +133,11 @@
     "id": "10134",
     "name": "Schmetgens",
     "marktwert": 5334685
+   },
+   {
+    "id": "2822",
+    "name": "Silas",
+    "marktwert": 1072555
    }
   ],
   "841764": [
@@ -935,11 +925,6 @@
     "id": "2068",
     "name": "Zagadou",
     "marktwert": 5370475
-   },
-   {
-    "id": "15256",
-    "name": "Wójcik",
-    "marktwert": 3416834
    },
    {
     "id": "10115",
