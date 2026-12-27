@@ -1415,6 +1415,21 @@
      "zeit": "2026-12-27T20:28:29.630Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 89,
+     "runde": 6,
+     "m": "1406025",
+     "manuell": false,
+     "pid": "3481",
+     "name": "Jens Stage",
+     "verein": "SVW",
+     "pos": "MF",
+     "mw": 3156894,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:28:37.765Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -2175,6 +2190,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 88 Philipp – Ansgar Knauff"
+  },
+  {
+   "zeit": "2026-12-27T20:28:37.765Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 89 Tillox96 – Jens Stage"
   }
  ]
 }
