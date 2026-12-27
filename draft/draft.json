@@ -377,6 +377,21 @@
      "zeit": "2026-12-27T19:21:36.610Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 20,
+     "runde": 2,
+     "m": "478689",
+     "manuell": false,
+     "pid": "2383",
+     "name": "Nico Schlotterbeck",
+     "verein": "BVB",
+     "pos": "ABW",
+     "mw": 34512368,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:22:11.463Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -694,6 +709,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 19 Markus – Fisnik Asllani"
+  },
+  {
+   "zeit": "2026-12-27T19:22:11.463Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 20 John – Nico Schlotterbeck"
   }
  ]
 }
