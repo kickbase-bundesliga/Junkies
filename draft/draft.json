@@ -1385,6 +1385,21 @@
      "zeit": "2026-12-27T20:28:07.693Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 87,
+     "runde": 6,
+     "m": "2252575",
+     "manuell": false,
+     "pid": "7463",
+     "name": "Francis Onyeka",
+     "verein": "ELV",
+     "pos": "MF",
+     "mw": 11107156,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:28:19.682Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -2133,6 +2148,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 86 Acke1899 – Stefan Posch"
+  },
+  {
+   "zeit": "2026-12-27T20:28:19.682Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 87 Snerti – Francis Onyeka"
   }
  ]
 }
