@@ -38,7 +38,8 @@
      "1165589"
     ],
     "ziehung": [
-     14
+     14,
+     2
     ],
     "teilnehmer": [
      "2555651",
@@ -160,6 +161,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Losung 2: Pick 1 → Nr. 14 (Toni41187)"
+  },
+  {
+   "zeit": "2026-12-27T19:05:15.357Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Losung 2: Pick 2 → Nr. 2 (Tillox96)"
   }
  ]
 }
