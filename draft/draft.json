@@ -1235,6 +1235,21 @@
      "zeit": "2026-12-27T20:26:29.798Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 77,
+     "runde": 6,
+     "m": "2240874",
+     "manuell": false,
+     "pid": "2967",
+     "name": "Soufiane El-Faouzi",
+     "verein": "S04",
+     "pos": "MF",
+     "mw": 7918043,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:26:41.277Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1923,6 +1938,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 76 Kasper – Marvin Schwäbe"
+  },
+  {
+   "zeit": "2026-12-27T20:26:41.277Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 77 DimaL – Soufiane El-Faouzi"
   }
  ]
 }
