@@ -1265,6 +1265,21 @@
      "zeit": "2026-12-27T20:26:53.645Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 79,
+     "runde": 6,
+     "m": "1622434",
+     "manuell": false,
+     "pid": "1246",
+     "name": "Willi Orban",
+     "verein": "RBL",
+     "pos": "ABW",
+     "mw": 33090163,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:27:01.905Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1965,6 +1980,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 78 vanderfart – Robin Zentner"
+  },
+  {
+   "zeit": "2026-12-27T20:27:01.905Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 79 Markus – Willi Orban"
   }
  ]
 }
