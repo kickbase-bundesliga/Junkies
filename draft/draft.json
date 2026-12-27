@@ -873,6 +873,21 @@
      "zeit": "2026-12-27T19:45:04.582Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 53,
+     "runde": 4,
+     "m": "2587934",
+     "manuell": false,
+     "pid": "1257",
+     "name": "Lukas Kübler",
+     "verein": "SCF",
+     "pos": "ABW",
+     "mw": 3232915,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:45:27.872Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -1417,6 +1432,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 52 BennetBvB – Andrej Ilic"
+  },
+  {
+   "zeit": "2026-12-27T19:45:27.872Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 53 Jan Kiefer – Lukas Kübler"
   }
  ]
 }
