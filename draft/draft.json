@@ -225,6 +225,22 @@
      "zeit": "2026-12-27T19:13:28.737Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 10,
+     "runde": 1,
+     "m": "699062",
+     "manuell": false,
+     "pid": "3759",
+     "name": "Miguel Gutiérrez",
+     "verein": "B04",
+     "pos": "ABW",
+     "mw": 31016590,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:15:12.324Z",
+     "von": "Poeti",
+     "zeit_ueber": 14,
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": []
@@ -482,6 +498,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 10 gelöscht (Maximilian Mittelstädt)"
+  },
+  {
+   "zeit": "2026-12-27T19:15:12.324Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 10 T800 – Miguel Gutiérrez"
   }
  ]
 }
