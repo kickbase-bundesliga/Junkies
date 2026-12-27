@@ -512,6 +512,21 @@
      "zeit": "2026-12-27T19:28:19.853Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 29,
+     "runde": 2,
+     "m": "1406025",
+     "manuell": false,
+     "pid": "3471",
+     "name": "Adam Hložek",
+     "verein": "TSG",
+     "pos": "ST",
+     "mw": 10511376,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T19:29:13.973Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -912,6 +927,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 28 Philipp – Bilal El Khannouss"
+  },
+  {
+   "zeit": "2026-12-27T19:29:13.973Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 29 Tillox96 – Adam Hložek"
   }
  ]
 }
