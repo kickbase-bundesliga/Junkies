@@ -1400,6 +1400,21 @@
      "zeit": "2026-12-27T20:28:19.682Z",
      "von": "Poeti",
      "mw_soll": "2026-12-27"
+    },
+    {
+     "nr": 88,
+     "runde": 6,
+     "m": "730586",
+     "manuell": false,
+     "pid": "2863",
+     "name": "Ansgar Knauff",
+     "verein": "SGE",
+     "pos": "MF",
+     "mw": 11962214,
+     "mw_stand": "2026-12-27",
+     "zeit": "2026-12-27T20:28:29.630Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-27"
     }
    ],
    "pausen": [
@@ -2154,6 +2169,12 @@
    "admin": "Poeti",
    "liga": "liga2",
    "text": "Pick 87 Snerti – Francis Onyeka"
+  },
+  {
+   "zeit": "2026-12-27T20:28:29.630Z",
+   "admin": "Poeti",
+   "liga": "liga2",
+   "text": "Pick 88 Philipp – Ansgar Knauff"
   }
  ]
 }
