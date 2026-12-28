@@ -140,12 +140,6 @@
     "gesamt": 13333
    },
    {
-    "id": "1677028",
-    "name": "Kasper",
-    "herkunft": "Liga B · Platz 8",
-    "gesamt": 12663
-   },
-   {
     "id": "1622434",
     "name": "Markus",
     "herkunft": "Liga B · Platz 9",
@@ -186,6 +180,12 @@
     "name": "Stammler9",
     "herkunft": "Liga B · Platz 11 (Nachrücker für Lakaka)",
     "gesamt": 12177
+   },
+   {
+    "id": "1818625",
+    "name": "Schalker1987",
+    "herkunft": "Liga A · Platz 11 (übernimmt für Kasper)",
+    "gesamt": 11955
    }
   ],
   "liga3": [
