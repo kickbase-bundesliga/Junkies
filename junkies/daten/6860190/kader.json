@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-27T22:32:11Z",
+ "abgerufen": "2026-12-28T00:19:52Z",
  "kader": {
   "418331": [
    {
@@ -115,11 +115,6 @@
     "marktwert": 1308703
    },
    {
-    "id": "2261",
-    "name": "Neuhaus",
-    "marktwert": 10402180
-   },
-   {
     "id": "6081",
     "name": "Uzun",
     "marktwert": 25648620
@@ -138,11 +133,6 @@
     "id": "2822",
     "name": "Silas",
     "marktwert": 1325016
-   },
-   {
-    "id": "12317",
-    "name": "Adam",
-    "marktwert": 1068427
    },
    {
     "id": "3559",
@@ -220,6 +210,11 @@
     "id": "17288",
     "name": "Regeer",
     "marktwert": 10467730
+   },
+   {
+    "id": "3754",
+    "name": "Vázquez",
+    "marktwert": 1880734
    }
   ],
   "1212731": [
