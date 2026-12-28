@@ -810,6 +810,10 @@ def draft_teilnehmer(erg=None, schreiben=False):
             liste = [x for x in liste if x["id"] not in raus]
             da = {x["id"] for x in liste}
             for x in a.get("rein", []):
+                for y in liste:   # Name/Herkunft eines schon eingetragenen Nachrueckers aktualisieren
+                    if y["id"] == str(x["id"]):
+                        y["name"] = x["name"]
+                        y["herkunft"] = x.get("herkunft", y.get("herkunft"))
                 if str(x["id"]) not in da:
                     liste.append({"id": str(x["id"]), "name": x["name"], "herkunft": x.get("herkunft", "Nachrücker"), "gesamt": x.get("gesamt")})
             aus["ligen"][dl["key"]] = liste
