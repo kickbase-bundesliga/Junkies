@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-28T00:15:06Z",
+ "abgerufen": "2026-12-28T14:55:49Z",
  "kader": {
   "338218": [],
   "478689": [
@@ -32,6 +32,21 @@
     "id": "7224",
     "name": "Castello Jr.",
     "marktwert": 21085337
+   },
+   {
+    "id": "2126",
+    "name": "Kühn",
+    "marktwert": 500000
+   },
+   {
+    "id": "8289",
+    "name": "Petersson",
+    "marktwert": 500000
+   },
+   {
+    "id": "6199",
+    "name": "Machino",
+    "marktwert": 3269630
    }
   ],
   "730586": [
@@ -98,6 +113,11 @@
     "id": "1246",
     "name": "Orban",
     "marktwert": 33173094
+   },
+   {
+    "id": "15589",
+    "name": "Otávio",
+    "marktwert": 500000
    }
   ],
   "1677028": [],
@@ -168,6 +188,11 @@
     "id": "2214",
     "name": "Karazor",
     "marktwert": 7904173
+   },
+   {
+    "id": "15181",
+    "name": "Leszczynski",
+    "marktwert": 2229543
    }
   ],
   "1703788": []

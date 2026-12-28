@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-28T00:19:52Z",
+ "abgerufen": "2026-12-28T15:00:33Z",
  "kader": {
   "418331": [
    {
@@ -344,6 +344,11 @@
     "id": "16948",
     "name": "Konstantelias",
     "marktwert": 2355958
+   },
+   {
+    "id": "2449",
+    "name": "Hwang",
+    "marktwert": 5844472
    }
   ],
   "1450470": [
@@ -406,11 +411,6 @@
     "id": "3318",
     "name": "Königsdörffer",
     "marktwert": 5527634
-   },
-   {
-    "id": "3176",
-    "name": "Ibrahimović",
-    "marktwert": 4926919
    },
    {
     "id": "8351",
