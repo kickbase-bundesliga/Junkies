@@ -2359,6 +2359,22 @@
      "zeit": "2026-12-29T20:16:16.241Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 55,
+     "runde": 4,
+     "m": "769136",
+     "manuell": false,
+     "pid": "15193",
+     "name": "Mats Rots",
+     "verein": "TSG",
+     "pos": "ABW",
+     "mw": 8865585,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:18:08.714Z",
+     "von": "Poeti",
+     "zeit_ueber": 22,
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3642,6 +3658,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 54 TravisSkov – Derry Scherhant"
+  },
+  {
+   "zeit": "2026-12-29T20:18:08.714Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 55 Benyos24 – Mats Rots"
   }
  ]
 }
