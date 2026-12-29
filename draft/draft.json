@@ -2480,6 +2480,21 @@
      "zeit": "2026-12-29T20:22:14.926Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 63,
+     "runde": 5,
+     "m": "338218",
+     "manuell": false,
+     "pid": "2702",
+     "name": "Eric Martel",
+     "verein": "M05",
+     "pos": "MF",
+     "mw": 6197622,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:22:29.722Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3811,6 +3826,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 62 Daniel_Niederlande – Robin Zentner"
+  },
+  {
+   "zeit": "2026-12-29T20:22:29.722Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 63 Budiii – Eric Martel"
   }
  ]
 }
