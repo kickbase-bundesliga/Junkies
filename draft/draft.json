@@ -2390,6 +2390,21 @@
      "zeit": "2026-12-29T20:18:40.191Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 57,
+     "runde": 4,
+     "m": "2598323",
+     "manuell": false,
+     "pid": "1257",
+     "name": "Lukas Kübler",
+     "verein": "SCF",
+     "pos": "ABW",
+     "mw": 3925306,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:19:33.025Z",
+     "von": "Admin 1",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3685,6 +3700,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 56 sandro1879 – Leon Avdullahu"
+  },
+  {
+   "zeit": "2026-12-29T20:19:33.025Z",
+   "admin": "Admin 1",
+   "liga": "liga1",
+   "text": "Pick 57 Kevin Manthey – Lukas Kübler"
   }
  ]
 }
