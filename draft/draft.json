@@ -2540,6 +2540,21 @@
      "zeit": "2026-12-29T20:25:40.117Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 67,
+     "runde": 5,
+     "m": "202239",
+     "manuell": false,
+     "pid": "3190",
+     "name": "Jeff Chabot",
+     "verein": "VFB",
+     "pos": "ABW",
+     "mw": 14926641,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:25:52.982Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3895,6 +3910,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 66 Benyos24 – Finn Dahmen"
+  },
+  {
+   "zeit": "2026-12-29T20:25:52.982Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 67 TravisSkov – Jeff Chabot"
   }
  ]
 }
