@@ -2329,6 +2329,21 @@
      "zeit": "2026-12-29T20:14:54.034Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 53,
+     "runde": 4,
+     "m": "2729462",
+     "manuell": false,
+     "pid": "16378",
+     "name": "Konstantinos Karetsas",
+     "verein": "BVB",
+     "pos": "MF",
+     "mw": 15386678,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:16:04.345Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3600,6 +3615,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 52 Christian78cs – Noel Futkeu"
+  },
+  {
+   "zeit": "2026-12-29T20:16:04.345Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 53 itscalledsoccer – Konstantinos Karetsas"
   }
  ]
 }
