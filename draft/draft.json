@@ -2645,6 +2645,21 @@
      "zeit": "2026-12-29T20:31:01.848Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 74,
+     "runde": 5,
+     "m": "2646552",
+     "manuell": false,
+     "pid": "12284",
+     "name": "Keita Kosugi",
+     "verein": "SGE",
+     "pos": "ABW",
+     "mw": 3955776,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:31:31.707Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4042,6 +4057,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 73 David9 – András Schäfer"
+  },
+  {
+   "zeit": "2026-12-29T20:31:31.707Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 74 dmp – Keita Kosugi"
   }
  ]
 }
