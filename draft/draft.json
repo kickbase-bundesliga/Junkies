@@ -2765,6 +2765,21 @@
      "zeit": "2026-12-29T20:39:19.154Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 82,
+     "runde": 6,
+     "m": "2543617",
+     "manuell": false,
+     "pid": "3481",
+     "name": "Jens Stage",
+     "verein": "SVW",
+     "pos": "MF",
+     "mw": 3811886,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:39:29.068Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4210,6 +4225,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 81 uli – Chuki"
+  },
+  {
+   "zeit": "2026-12-29T20:39:29.068Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 82 Christian78cs – Jens Stage"
   }
  ]
 }
