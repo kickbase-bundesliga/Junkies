@@ -2690,6 +2690,21 @@
      "zeit": "2026-12-29T20:32:29.525Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 77,
+     "runde": 6,
+     "m": "2646552",
+     "manuell": false,
+     "pid": "1873",
+     "name": "Gregor Kobel",
+     "verein": "BVB",
+     "pos": "TW",
+     "mw": 16171058,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:33:26.962Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4105,6 +4120,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 76 Sportfan13 – Felix Götze"
+  },
+  {
+   "zeit": "2026-12-29T20:33:26.962Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 77 dmp – Gregor Kobel"
   }
  ]
 }
