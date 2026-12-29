@@ -1756,6 +1756,21 @@
      "zeit": "2026-12-29T19:43:33.778Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 15,
+     "runde": 1,
+     "m": "1567969",
+     "manuell": false,
+     "pid": "3304",
+     "name": "Igor Matanović",
+     "verein": "SCF",
+     "pos": "ST",
+     "mw": 30492225,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:44:31.240Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2799,6 +2814,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 14 dmp – David Raum"
+  },
+  {
+   "zeit": "2026-12-29T19:44:31.240Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 15 Sportfan13 – Igor Matanović"
   }
  ]
 }
