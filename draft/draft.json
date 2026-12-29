@@ -1771,6 +1771,21 @@
      "zeit": "2026-12-29T19:44:31.240Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 16,
+     "runde": 2,
+     "m": "1567969",
+     "manuell": false,
+     "pid": "3069",
+     "name": "Felix Nmecha",
+     "verein": "BVB",
+     "pos": "MF",
+     "mw": 34470878,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:44:56.671Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2820,6 +2835,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 15 Sportfan13 – Igor Matanović"
+  },
+  {
+   "zeit": "2026-12-29T19:44:56.671Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 16 Sportfan13 – Felix Nmecha"
   }
  ]
 }
