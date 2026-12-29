@@ -1861,6 +1861,21 @@
      "zeit": "2026-12-29T19:49:58.621Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 22,
+     "runde": 2,
+     "m": "2543617",
+     "manuell": false,
+     "pid": "1246",
+     "name": "Willi Orban",
+     "verein": "RBL",
+     "pos": "ABW",
+     "mw": 33250647,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:50:37.396Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2946,6 +2961,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 21 uli – Moussa Diaby"
+  },
+  {
+   "zeit": "2026-12-29T19:50:37.396Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 22 Christian78cs – Willi Orban"
   }
  ]
 }
