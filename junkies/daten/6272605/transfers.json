@@ -1315,6 +1315,55 @@
    "art": 2,
    "preis": 7999999,
    "zeit": "2026-12-18T15:36:12Z"
+  },
+  {
+   "spieler_id": "11186",
+   "spieler": "Maluze",
+   "art": 1,
+   "preis": 13378989,
+   "zeit": "2026-12-29T21:16:15Z"
+  },
+  {
+   "spieler_id": "15181",
+   "spieler": "Leszczynski",
+   "art": 1,
+   "preis": 2525720,
+   "zeit": "2026-12-29T20:41:28Z"
+  },
+  {
+   "spieler_id": "3190",
+   "spieler": "Chabot",
+   "art": 1,
+   "preis": 14926641,
+   "zeit": "2026-12-29T20:26:36Z"
+  },
+  {
+   "spieler_id": "4335",
+   "spieler": "Scherhant",
+   "art": 1,
+   "preis": 18255631,
+   "zeit": "2026-12-29T20:17:17Z"
+  },
+  {
+   "spieler_id": "11959",
+   "spieler": "Daghim",
+   "art": 1,
+   "preis": 15737781,
+   "zeit": "2026-12-29T20:03:33Z"
+  },
+  {
+   "spieler_id": "2366",
+   "spieler": "Davies",
+   "art": 1,
+   "preis": 22695904,
+   "zeit": "2026-12-29T19:58:16Z"
+  },
+  {
+   "spieler_id": "6080",
+   "spieler": "Pavlović",
+   "art": 1,
+   "preis": 40974785,
+   "zeit": "2026-12-29T19:39:55Z"
   }
  ],
  "699062": [
@@ -11741,6 +11790,48 @@
    "art": 1,
    "preis": 12999000,
    "zeit": "2026-12-18T06:55:31Z"
+  },
+  {
+   "spieler_id": "3063",
+   "spieler": "Chiarodia",
+   "art": 1,
+   "preis": 6872840,
+   "zeit": "2026-12-29T20:32:54Z"
+  },
+  {
+   "spieler_id": "1964",
+   "spieler": "Götze",
+   "art": 1,
+   "preis": 4466761,
+   "zeit": "2026-12-29T20:32:43Z"
+  },
+  {
+   "spieler_id": "11955",
+   "spieler": "El Khannouss",
+   "art": 1,
+   "preis": 21743710,
+   "zeit": "2026-12-29T20:09:36Z"
+  },
+  {
+   "spieler_id": "10789",
+   "spieler": "Karl",
+   "art": 1,
+   "preis": 23245208,
+   "zeit": "2026-12-29T20:09:24Z"
+  },
+  {
+   "spieler_id": "3069",
+   "spieler": "Nmecha",
+   "art": 1,
+   "preis": 34470878,
+   "zeit": "2026-12-29T19:45:12Z"
+  },
+  {
+   "spieler_id": "3304",
+   "spieler": "Matanović",
+   "art": 1,
+   "preis": 30492225,
+   "zeit": "2026-12-29T19:44:43Z"
   }
  ],
  "1808207": [
@@ -14463,6 +14554,48 @@
    "art": 2,
    "preis": 33223151,
    "zeit": "2026-12-15T09:40:03Z"
+  },
+  {
+   "spieler_id": "11006",
+   "spieler": "Suzuki",
+   "art": 1,
+   "preis": 24050278,
+   "zeit": "2026-12-29T20:44:57Z"
+  },
+  {
+   "spieler_id": "1590",
+   "spieler": "Zentner",
+   "art": 1,
+   "preis": 12352361,
+   "zeit": "2026-12-29T20:22:46Z"
+  },
+  {
+   "spieler_id": "7745",
+   "spieler": "Coufal",
+   "art": 1,
+   "preis": 25225947,
+   "zeit": "2026-12-29T20:21:10Z"
+  },
+  {
+   "spieler_id": "3471",
+   "spieler": "Hložek",
+   "art": 1,
+   "preis": 10962164,
+   "zeit": "2026-12-29T20:01:25Z"
+  },
+  {
+   "spieler_id": "7721",
+   "spieler": "Grüll",
+   "art": 1,
+   "preis": 22018797,
+   "zeit": "2026-12-29T20:00:26Z"
+  },
+  {
+   "spieler_id": "1961",
+   "spieler": "Gnabry",
+   "art": 1,
+   "preis": 13869995,
+   "zeit": "2026-12-29T19:41:31Z"
   }
  ],
  "2240874": [
@@ -21035,6 +21168,48 @@
    "art": 2,
    "preis": 10275389,
    "zeit": "2026-12-17T18:05:50Z"
+  },
+  {
+   "spieler_id": "3481",
+   "spieler": "Stage",
+   "art": 1,
+   "preis": 3811886,
+   "zeit": "2026-12-29T20:40:10Z"
+  },
+  {
+   "spieler_id": "3218",
+   "spieler": "Backhaus",
+   "art": 1,
+   "preis": 12309120,
+   "zeit": "2026-12-29T20:27:53Z"
+  },
+  {
+   "spieler_id": "6183",
+   "spieler": "Futkeu",
+   "art": 1,
+   "preis": 10037072,
+   "zeit": "2026-12-29T20:15:51Z"
+  },
+  {
+   "spieler_id": "2694",
+   "spieler": "Stiller",
+   "art": 1,
+   "preis": 23912199,
+   "zeit": "2026-12-29T20:04:13Z"
+  },
+  {
+   "spieler_id": "1246",
+   "spieler": "Orban",
+   "art": 1,
+   "preis": 33250647,
+   "zeit": "2026-12-29T19:57:07Z"
+  },
+  {
+   "spieler_id": "4199",
+   "spieler": "García",
+   "art": 1,
+   "preis": 43374188,
+   "zeit": "2026-12-29T19:40:29Z"
   }
  ],
  "2555651": [
@@ -23699,6 +23874,48 @@
    "art": 2,
    "preis": 5656599,
    "zeit": "2026-12-15T09:55:43Z"
+  },
+  {
+   "spieler_id": "60",
+   "spieler": "Kohr",
+   "art": 1,
+   "preis": 2395178,
+   "zeit": "2026-12-29T20:45:12Z"
+  },
+  {
+   "spieler_id": "9440",
+   "spieler": "Mane",
+   "art": 1,
+   "preis": 4053430,
+   "zeit": "2026-12-29T20:22:03Z"
+  },
+  {
+   "spieler_id": "14241",
+   "spieler": "Medina",
+   "art": 1,
+   "preis": 11878970,
+   "zeit": "2026-12-29T20:21:54Z"
+  },
+  {
+   "spieler_id": "577",
+   "spieler": "Batz",
+   "art": 1,
+   "preis": 12251728,
+   "zeit": "2026-12-29T20:01:13Z"
+  },
+  {
+   "spieler_id": "2373",
+   "spieler": "Kabak",
+   "art": 1,
+   "preis": 13094470,
+   "zeit": "2026-12-29T20:00:56Z"
+  },
+  {
+   "spieler_id": "8329",
+   "spieler": "Olise",
+   "art": 1,
+   "preis": 66942978,
+   "zeit": "2026-12-29T19:38:16Z"
   }
  ],
  "3332630": [

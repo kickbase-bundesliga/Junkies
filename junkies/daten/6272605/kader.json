@@ -1,20 +1,180 @@
 {
- "abgerufen": "2026-12-29T14:01:54Z",
+ "abgerufen": "2026-12-29T23:46:15Z",
  "kader": {
-  "202239": [],
+  "202239": [
+   {
+    "id": "6080",
+    "name": "Pavlović",
+    "marktwert": 41084607
+   },
+   {
+    "id": "2366",
+    "name": "Davies",
+    "marktwert": 22896142
+   },
+   {
+    "id": "11959",
+    "name": "Daghim",
+    "marktwert": 15954328
+   },
+   {
+    "id": "4335",
+    "name": "Scherhant",
+    "marktwert": 18461181
+   },
+   {
+    "id": "3190",
+    "name": "Chabot",
+    "marktwert": 15036448
+   },
+   {
+    "id": "15181",
+    "name": "Leszczynski",
+    "marktwert": 2806672
+   },
+   {
+    "id": "11186",
+    "name": "Maluze",
+    "marktwert": 11103564
+   }
+  ],
   "699062": [],
   "1027810": [],
   "1212731": [],
   "1451237": [],
-  "1567969": [],
+  "1567969": [
+   {
+    "id": "3304",
+    "name": "Matanović",
+    "marktwert": 30580041
+   },
+   {
+    "id": "3069",
+    "name": "Nmecha",
+    "marktwert": 34606517
+   },
+   {
+    "id": "10789",
+    "name": "Karl",
+    "marktwert": 23297853
+   },
+   {
+    "id": "11955",
+    "name": "El Khannouss",
+    "marktwert": 21907093
+   },
+   {
+    "id": "1964",
+    "name": "Götze",
+    "marktwert": 4699531
+   },
+   {
+    "id": "3063",
+    "name": "Chiarodia",
+    "marktwert": 7004323
+   }
+  ],
   "1808207": [],
   "1818625": [],
-  "1981519": [],
+  "1981519": [
+   {
+    "id": "1961",
+    "name": "Gnabry",
+    "marktwert": 14098139
+   },
+   {
+    "id": "7721",
+    "name": "Grüll",
+    "marktwert": 22134017
+   },
+   {
+    "id": "3471",
+    "name": "Hložek",
+    "marktwert": 11176627
+   },
+   {
+    "id": "7745",
+    "name": "Coufal",
+    "marktwert": 25289171
+   },
+   {
+    "id": "1590",
+    "name": "Zentner",
+    "marktwert": 12470913
+   },
+   {
+    "id": "11006",
+    "name": "Suzuki",
+    "marktwert": 24172832
+   }
+  ],
   "2240874": [],
   "2252575": [],
-  "2543617": [],
+  "2543617": [
+   {
+    "id": "4199",
+    "name": "García",
+    "marktwert": 43494477
+   },
+   {
+    "id": "1246",
+    "name": "Orban",
+    "marktwert": 33323935
+   },
+   {
+    "id": "2694",
+    "name": "Stiller",
+    "marktwert": 23945547
+   },
+   {
+    "id": "6183",
+    "name": "Futkeu",
+    "marktwert": 10207337
+   },
+   {
+    "id": "3218",
+    "name": "Backhaus",
+    "marktwert": 12432180
+   },
+   {
+    "id": "3481",
+    "name": "Stage",
+    "marktwert": 4136573
+   }
+  ],
   "2555651": [],
-  "3275140": [],
+  "3275140": [
+   {
+    "id": "8329",
+    "name": "Olise",
+    "marktwert": 66977848
+   },
+   {
+    "id": "2373",
+    "name": "Kabak",
+    "marktwert": 13338788
+   },
+   {
+    "id": "577",
+    "name": "Batz",
+    "marktwert": 12427227
+   },
+   {
+    "id": "14241",
+    "name": "Medina",
+    "marktwert": 12033037
+   },
+   {
+    "id": "9440",
+    "name": "Mane",
+    "marktwert": 4315291
+   },
+   {
+    "id": "60",
+    "name": "Kohr",
+    "marktwert": 2668018
+   }
+  ],
   "3332630": []
  }
 }
