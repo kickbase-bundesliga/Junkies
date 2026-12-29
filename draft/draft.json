@@ -1997,6 +1997,21 @@
      "zeit": "2026-12-29T19:56:26.334Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 31,
+     "runde": 3,
+     "m": "3275140",
+     "manuell": false,
+     "pid": "577",
+     "name": "Daniel Batz",
+     "verein": "BMG",
+     "pos": "TW",
+     "mw": 12251728,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:56:46.657Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3136,6 +3151,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 30 Marcelo1848 – Ozan Kabak"
+  },
+  {
+   "zeit": "2026-12-29T19:56:46.657Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 31 Marcelo1848 – Daniel Batz"
   }
  ]
 }
