@@ -2570,6 +2570,21 @@
      "zeit": "2026-12-29T20:26:54.068Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 69,
+     "runde": 5,
+     "m": "2543617",
+     "manuell": false,
+     "pid": "3218",
+     "name": "Mio Backhaus",
+     "verein": "SCF",
+     "pos": "TW",
+     "mw": 12309120,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:27:27.689Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3937,6 +3952,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 68 itscalledsoccer – Nicolas Kristof"
+  },
+  {
+   "zeit": "2026-12-29T20:27:27.689Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 69 Christian78cs – Mio Backhaus"
   }
  ]
 }
