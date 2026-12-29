@@ -2615,6 +2615,21 @@
      "zeit": "2026-12-29T20:29:08.680Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 72,
+     "runde": 5,
+     "m": "1450470",
+     "manuell": false,
+     "pid": "14251",
+     "name": "Ismael Saibari",
+     "verein": "FCB",
+     "pos": "ST",
+     "mw": 8022732,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:29:52.058Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4000,6 +4015,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 71 Seando – Dennis Seimen"
+  },
+  {
+   "zeit": "2026-12-29T20:29:52.058Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 72 Meister – Ismael Saibari"
   }
  ]
 }
