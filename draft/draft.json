@@ -2750,6 +2750,21 @@
      "zeit": "2026-12-29T20:36:31.079Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 81,
+     "runde": 6,
+     "m": "3250420",
+     "manuell": false,
+     "pid": "8166",
+     "name": "Chuki",
+     "verein": "SVW",
+     "pos": "MF",
+     "mw": 10382498,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:39:19.154Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4189,6 +4204,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 80 Seando – Arthur"
+  },
+  {
+   "zeit": "2026-12-29T20:39:19.154Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 81 uli – Chuki"
   }
  ]
 }
