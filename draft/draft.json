@@ -1801,6 +1801,21 @@
      "zeit": "2026-12-29T19:45:38.212Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 18,
+     "runde": 2,
+     "m": "1233547",
+     "manuell": false,
+     "pid": "2383",
+     "name": "Nico Schlotterbeck",
+     "verein": "BVB",
+     "pos": "ABW",
+     "mw": 34773513,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:46:27.874Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2862,6 +2877,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 17 dmp – Brajan Gruda"
+  },
+  {
+   "zeit": "2026-12-29T19:46:27.874Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 18 David9 – Nico Schlotterbeck"
   }
  ]
 }
