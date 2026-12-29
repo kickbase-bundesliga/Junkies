@@ -2375,6 +2375,21 @@
      "von": "Poeti",
      "zeit_ueber": 22,
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 56,
+     "runde": 4,
+     "m": "1576400",
+     "manuell": false,
+     "pid": "11162",
+     "name": "Leon Avdullahu",
+     "verein": "TSG",
+     "pos": "MF",
+     "mw": 13952718,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:18:40.191Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3664,6 +3679,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 55 Benyos24 – Mats Rots"
+  },
+  {
+   "zeit": "2026-12-29T20:18:40.191Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 56 sandro1879 – Leon Avdullahu"
   }
  ]
 }
