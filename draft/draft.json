@@ -1816,6 +1816,21 @@
      "zeit": "2026-12-29T19:46:27.874Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 19,
+     "runde": 2,
+     "m": "1450470",
+     "manuell": false,
+     "pid": "3543",
+     "name": "Nathaniel Brown",
+     "verein": "FCB",
+     "pos": "ABW",
+     "mw": 26213253,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:47:57.342Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2883,6 +2898,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 18 David9 – Nico Schlotterbeck"
+  },
+  {
+   "zeit": "2026-12-29T19:47:57.342Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 19 Meister – Nathaniel Brown"
   }
  ]
 }
