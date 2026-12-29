@@ -1545,7 +1545,23 @@
     "1567969"
    ],
    "start": "2026-12-29T19:34:25.638Z",
-   "picks": [],
+   "picks": [
+    {
+     "nr": 1,
+     "runde": 1,
+     "m": "3275140",
+     "manuell": false,
+     "pid": "8329",
+     "name": "Michael Olise",
+     "verein": "FCB",
+     "pos": "MF",
+     "mw": 66942978,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:34:56.954Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
+    }
+   ],
    "pausen": []
   }
  },
@@ -2503,6 +2519,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Draft gestartet"
+  },
+  {
+   "zeit": "2026-12-29T19:34:56.954Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 1 Marcelo1848 – Michael Olise"
   }
  ]
 }
