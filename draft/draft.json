@@ -2073,6 +2073,21 @@
      "zeit": "2026-12-29T20:00:38.485Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 36,
+     "runde": 3,
+     "m": "769136",
+     "manuell": false,
+     "pid": "17288",
+     "name": "Youri Regeer",
+     "verein": "SVW",
+     "pos": "MF",
+     "mw": 10603934,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:02:00.904Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3242,6 +3257,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 35 sandro1879 – Frederik Rönnow"
+  },
+  {
+   "zeit": "2026-12-29T20:02:00.904Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 36 Benyos24 – Youri Regeer"
   }
  ]
 }
