@@ -2435,6 +2435,21 @@
      "zeit": "2026-12-29T20:20:50.638Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 60,
+     "runde": 4,
+     "m": "3275140",
+     "manuell": false,
+     "pid": "14241",
+     "name": "Facundo Medina",
+     "verein": "B04",
+     "pos": "ABW",
+     "mw": 11878970,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:21:18.479Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3748,6 +3763,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 59 Daniel_Niederlande – Vladimír Coufal"
+  },
+  {
+   "zeit": "2026-12-29T20:21:18.479Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 60 Marcelo1848 – Facundo Medina"
   }
  ]
 }
