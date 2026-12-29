@@ -2193,6 +2193,21 @@
      "zeit": "2026-12-29T20:06:59.393Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 44,
+     "runde": 3,
+     "m": "2646552",
+     "manuell": false,
+     "pid": "9684",
+     "name": "Alexis Claude-Maurice",
+     "verein": "FCA",
+     "pos": "MF",
+     "mw": 11368906,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:07:26.655Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3410,6 +3425,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 43 David9 – Christopher Nkunku"
+  },
+  {
+   "zeit": "2026-12-29T20:07:26.655Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 44 dmp – Alexis Claude-Maurice"
   }
  ]
 }
