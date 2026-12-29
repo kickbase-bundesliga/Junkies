@@ -2163,6 +2163,21 @@
      "zeit": "2026-12-29T20:04:46.199Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 42,
+     "runde": 3,
+     "m": "1450470",
+     "manuell": false,
+     "pid": "9642",
+     "name": "Chrislain Matsima",
+     "verein": "FCA",
+     "pos": "ABW",
+     "mw": 11078940,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:05:59.523Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3368,6 +3383,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 41 Seando – Anton Kade"
+  },
+  {
+   "zeit": "2026-12-29T20:05:59.523Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 42 Meister – Chrislain Matsima"
   }
  ]
 }
