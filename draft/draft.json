@@ -1605,6 +1605,21 @@
      "zeit": "2026-12-29T19:36:31.090Z",
      "von": "Admin 1",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 5,
+     "runde": 1,
+     "m": "1576400",
+     "manuell": false,
+     "pid": "11675",
+     "name": "Luis Díaz",
+     "verein": "FCB",
+     "pos": "ST",
+     "mw": 45874849,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:37:45.577Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2588,6 +2603,12 @@
    "admin": "Admin 1",
    "liga": "liga1",
    "text": "Pick 4 Kevin Manthey – Maximilian Mittelstädt"
+  },
+  {
+   "zeit": "2026-12-29T19:37:45.577Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 5 sandro1879 – Luis Díaz"
   }
  ]
 }
