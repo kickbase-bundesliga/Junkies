@@ -1499,7 +1499,8 @@
      10,
      6,
      12,
-     7
+     7,
+     15
     ],
     "teilnehmer": [
      "2543617",
@@ -2425,6 +2426,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Losung 2: Pick 7 → Nr. 7 (TravisSkov)"
+  },
+  {
+   "zeit": "2026-12-29T19:33:11.856Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Losung 2: Pick 8 → Nr. 15 (itscalledsoccer)"
   }
  ]
 }
