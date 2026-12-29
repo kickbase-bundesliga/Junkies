@@ -1952,6 +1952,21 @@
      "zeit": "2026-12-29T19:54:58.589Z",
      "von": "Admin 1",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 28,
+     "runde": 2,
+     "m": "338218",
+     "manuell": false,
+     "pid": "3158",
+     "name": "Fisnik Asllani",
+     "verein": "TSG",
+     "pos": "ST",
+     "mw": 19761913,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:55:30.472Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3073,6 +3088,12 @@
    "admin": "Admin 1",
    "liga": "liga1",
    "text": "Pick 27 Kevin Manthey – Miguel Gutiérrez"
+  },
+  {
+   "zeit": "2026-12-29T19:55:30.472Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 28 Budiii – Fisnik Asllani"
   }
  ]
 }
