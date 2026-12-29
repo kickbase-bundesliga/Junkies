@@ -2118,6 +2118,21 @@
      "zeit": "2026-12-29T20:02:36.102Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 39,
+     "runde": 3,
+     "m": "2543617",
+     "manuell": false,
+     "pid": "2694",
+     "name": "Angelo Stiller",
+     "verein": "VFB",
+     "pos": "MF",
+     "mw": 23912199,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:03:18.222Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3305,6 +3320,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 38 itscalledsoccer – Tim Kleindienst"
+  },
+  {
+   "zeit": "2026-12-29T20:03:18.222Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 39 Christian78cs – Angelo Stiller"
   }
  ]
 }
