@@ -2284,6 +2284,21 @@
      "von": "Poeti",
      "zeit_ueber": 60,
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 50,
+     "runde": 4,
+     "m": "1684680",
+     "manuell": false,
+     "pid": "9754",
+     "name": "Juma Bah",
+     "verein": "FCA",
+     "pos": "ABW",
+     "mw": 13833448,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:13:35.757Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3537,6 +3552,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 49 Meister – Mikey Moore"
+  },
+  {
+   "zeit": "2026-12-29T20:13:35.757Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 50 Seando – Juma Bah"
   }
  ]
 }
