@@ -1907,6 +1907,21 @@
      "zeit": "2026-12-29T19:52:41.193Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 25,
+     "runde": 2,
+     "m": "769136",
+     "manuell": false,
+     "pid": "608",
+     "name": "Niclas Füllkrug",
+     "verein": "SVW",
+     "pos": "ST",
+     "mw": 29099073,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:53:59.949Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3010,6 +3025,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 24 TravisSkov – Alphonso Davies"
+  },
+  {
+   "zeit": "2026-12-29T19:53:59.949Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 25 Benyos24 – Niclas Füllkrug"
   }
  ]
 }
