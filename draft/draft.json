@@ -2238,6 +2238,21 @@
      "zeit": "2026-12-29T20:08:16.006Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 47,
+     "runde": 4,
+     "m": "2646552",
+     "manuell": false,
+     "pid": "1920",
+     "name": "Serhou Guirassy",
+     "verein": "BVB",
+     "pos": "ST",
+     "mw": 36308780,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:09:11.779Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3473,6 +3488,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 46 Sportfan13 – Bilal El Khannouss"
+  },
+  {
+   "zeit": "2026-12-29T20:09:11.779Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 47 dmp – Serhou Guirassy"
   }
  ]
 }
