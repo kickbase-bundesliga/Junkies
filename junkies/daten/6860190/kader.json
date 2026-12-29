@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-29T04:04:27Z",
+ "abgerufen": "2026-12-29T14:08:32Z",
  "kader": {
   "418331": [
    {
@@ -215,6 +215,11 @@
     "id": "3754",
     "name": "Vázquez",
     "marktwert": 2167741
+   },
+   {
+    "id": "3190",
+    "name": "Chabot",
+    "marktwert": 14926641
    }
   ],
   "1212731": [
@@ -642,6 +647,11 @@
     "id": "1689",
     "name": "Henrichs",
     "marktwert": 7054812
+   },
+   {
+    "id": "670",
+    "name": "Karaman",
+    "marktwert": 9994707
    }
   ],
   "1667851": [
