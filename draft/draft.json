@@ -2148,6 +2148,21 @@
      "zeit": "2026-12-29T20:03:55.034Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 41,
+     "runde": 3,
+     "m": "1684680",
+     "manuell": false,
+     "pid": "3183",
+     "name": "Anton Kade",
+     "verein": "FCA",
+     "pos": "ST",
+     "mw": 18584012,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:04:46.199Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3347,6 +3362,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 40 uli – Christoph Baumgartner"
+  },
+  {
+   "zeit": "2026-12-29T20:04:46.199Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 41 Seando – Anton Kade"
   }
  ]
 }
