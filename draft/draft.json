@@ -2223,6 +2223,21 @@
      "zeit": "2026-12-29T20:07:54.921Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 46,
+     "runde": 4,
+     "m": "1567969",
+     "manuell": false,
+     "pid": "11955",
+     "name": "Bilal El Khannouss",
+     "verein": "VFB",
+     "pos": "MF",
+     "mw": 21743710,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:08:16.006Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3452,6 +3467,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 45 Sportfan13 – Lennart Karl"
+  },
+  {
+   "zeit": "2026-12-29T20:08:16.006Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 46 Sportfan13 – Bilal El Khannouss"
   }
  ]
 }
