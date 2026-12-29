@@ -2405,6 +2405,21 @@
      "zeit": "2026-12-29T20:19:33.025Z",
      "von": "Admin 1",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 58,
+     "runde": 4,
+     "m": "338218",
+     "manuell": false,
+     "pid": "1991",
+     "name": "Dayot Upamecano",
+     "verein": "FCB",
+     "pos": "ABW",
+     "mw": 35861474,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:20:36.482Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3706,6 +3721,12 @@
    "admin": "Admin 1",
    "liga": "liga1",
    "text": "Pick 57 Kevin Manthey – Lukas Kübler"
+  },
+  {
+   "zeit": "2026-12-29T20:20:36.482Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 58 Budiii – Dayot Upamecano"
   }
  ]
 }
