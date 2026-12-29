@@ -2314,6 +2314,21 @@
      "zeit": "2026-12-29T20:14:04.564Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 52,
+     "runde": 4,
+     "m": "2543617",
+     "manuell": false,
+     "pid": "6183",
+     "name": "Noel Futkeu",
+     "verein": "ELV",
+     "pos": "ST",
+     "mw": 10037072,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:14:54.034Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3579,6 +3594,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 51 uli – Oliver Baumann"
+  },
+  {
+   "zeit": "2026-12-29T20:14:54.034Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 52 Christian78cs – Noel Futkeu"
   }
  ]
 }
