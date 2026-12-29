@@ -1575,6 +1575,21 @@
      "zeit": "2026-12-29T19:35:32.286Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 3,
+     "runde": 1,
+     "m": "338218",
+     "manuell": false,
+     "pid": "1685",
+     "name": "Joshua Kimmich",
+     "verein": "FCB",
+     "pos": "MF",
+     "mw": 53682572,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:35:49.711Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2546,6 +2561,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 2 Daniel_Niederlande – Serge Gnabry"
+  },
+  {
+   "zeit": "2026-12-29T19:35:49.711Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 3 Budiii – Joshua Kimmich"
   }
  ]
 }
