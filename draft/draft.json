@@ -1635,6 +1635,21 @@
      "zeit": "2026-12-29T19:38:51.355Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 7,
+     "runde": 1,
+     "m": "202239",
+     "manuell": false,
+     "pid": "6080",
+     "name": "Aleksandar Pavlović",
+     "verein": "FCB",
+     "pos": "MF",
+     "mw": 40974785,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:39:08.798Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2630,6 +2645,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 6 Benyos24 – Antonio Nusa"
+  },
+  {
+   "zeit": "2026-12-29T19:39:08.798Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 7 TravisSkov – Aleksandar Pavlović"
   }
  ]
 }
