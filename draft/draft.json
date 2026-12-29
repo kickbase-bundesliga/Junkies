@@ -2450,6 +2450,21 @@
      "zeit": "2026-12-29T20:21:18.479Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 61,
+     "runde": 5,
+     "m": "3275140",
+     "manuell": false,
+     "pid": "9440",
+     "name": "Filippo Mane",
+     "verein": "BVB",
+     "pos": "ABW",
+     "mw": 4053430,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:21:27.015Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3769,6 +3784,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 60 Marcelo1848 – Facundo Medina"
+  },
+  {
+   "zeit": "2026-12-29T20:21:27.015Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 61 Marcelo1848 – Filippo Mane"
   }
  ]
 }
