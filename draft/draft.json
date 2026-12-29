@@ -1459,10 +1459,12 @@
    "status": "auslosung",
    "losung": {
     "nummern": {
+     "1981519": 3,
      "2543617": 11
     },
     "folge": [
-     "2543617"
+     "2543617",
+     "1981519"
     ],
     "ziehung": [],
     "teilnehmer": [
@@ -2263,6 +2265,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Losung 1: Christian78cs → Nr. 11"
+  },
+  {
+   "zeit": "2026-12-29T19:30:37.836Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Losung 1: Daniel_Niederlande → Nr. 3"
   }
  ]
 }
