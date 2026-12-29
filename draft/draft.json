@@ -1505,7 +1505,8 @@
      9,
      14,
      13,
-     4
+     4,
+     5
     ],
     "teilnehmer": [
      "2543617",
@@ -2467,6 +2468,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Losung 2: Pick 13 → Nr. 4 (David9)"
+  },
+  {
+   "zeit": "2026-12-29T19:33:48.489Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Losung 2: Pick 14 → Nr. 5 (dmp)"
   }
  ]
 }
