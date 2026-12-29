@@ -2027,6 +2027,21 @@
      "zeit": "2026-12-29T19:57:37.935Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 33,
+     "runde": 3,
+     "m": "338218",
+     "manuell": false,
+     "pid": "11631",
+     "name": "Wouter Burger",
+     "verein": "TSG",
+     "pos": "MF",
+     "mw": 10232376,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:57:58.396Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3178,6 +3193,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 32 Daniel_Niederlande – Adam Hložek"
+  },
+  {
+   "zeit": "2026-12-29T19:57:58.396Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 33 Budiii – Wouter Burger"
   }
  ]
 }
