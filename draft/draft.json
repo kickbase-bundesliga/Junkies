@@ -1726,6 +1726,21 @@
      "von": "Poeti",
      "zeit_ueber": 13,
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 13,
+     "runde": 1,
+     "m": "1233547",
+     "manuell": false,
+     "pid": "2746",
+     "name": "Patrik Schick",
+     "verein": "B04",
+     "pos": "ST",
+     "mw": 37216846,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:43:10.691Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2757,6 +2772,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 12 Meister – Fabian Rieder"
+  },
+  {
+   "zeit": "2026-12-29T19:43:10.691Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 13 David9 – Patrik Schick"
   }
  ]
 }
