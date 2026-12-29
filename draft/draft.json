@@ -2103,6 +2103,21 @@
      "zeit": "2026-12-29T20:02:12.605Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 38,
+     "runde": 3,
+     "m": "2729462",
+     "manuell": false,
+     "pid": "849",
+     "name": "Tim Kleindienst",
+     "verein": "BMG",
+     "pos": "ST",
+     "mw": 8742999,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:02:36.102Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3284,6 +3299,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 37 TravisSkov – Adam Daghim"
+  },
+  {
+   "zeit": "2026-12-29T20:02:36.102Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 38 itscalledsoccer – Tim Kleindienst"
   }
  ]
 }
