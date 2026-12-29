@@ -2780,6 +2780,21 @@
      "zeit": "2026-12-29T20:39:29.068Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 83,
+     "runde": 6,
+     "m": "2729462",
+     "manuell": false,
+     "pid": "7283",
+     "name": "Calvin Brackelmann",
+     "verein": "FCA",
+     "pos": "ABW",
+     "mw": 12663275,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:40:19.883Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4231,6 +4246,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 82 Christian78cs – Jens Stage"
+  },
+  {
+   "zeit": "2026-12-29T20:40:19.883Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 83 itscalledsoccer – Calvin Brackelmann"
   }
  ]
 }
