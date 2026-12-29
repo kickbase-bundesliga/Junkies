@@ -1560,6 +1560,21 @@
      "zeit": "2026-12-29T19:34:56.954Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 2,
+     "runde": 1,
+     "m": "1981519",
+     "manuell": false,
+     "pid": "1961",
+     "name": "Serge Gnabry",
+     "verein": "FCB",
+     "pos": "MF",
+     "mw": 13869995,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:35:32.286Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2525,6 +2540,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 1 Marcelo1848 – Michael Olise"
+  },
+  {
+   "zeit": "2026-12-29T19:35:32.286Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 2 Daniel_Niederlande – Serge Gnabry"
   }
  ]
 }
