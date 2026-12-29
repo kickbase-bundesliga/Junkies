@@ -1494,7 +1494,8 @@
     ],
     "ziehung": [
      8,
-     3
+     3,
+     1
     ],
     "teilnehmer": [
      "2543617",
@@ -2390,6 +2391,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Losung 2: Pick 2 → Nr. 3 (Daniel_Niederlande)"
+  },
+  {
+   "zeit": "2026-12-29T19:31:56.085Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Losung 2: Pick 3 → Nr. 1 (Budiii)"
   }
  ]
 }
