@@ -2525,6 +2525,21 @@
      "zeit": "2026-12-29T20:24:23.569Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 66,
+     "runde": 5,
+     "m": "769136",
+     "manuell": false,
+     "pid": "2195",
+     "name": "Finn Dahmen",
+     "verein": "FCA",
+     "pos": "TW",
+     "mw": 16140755,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:25:40.117Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3874,6 +3889,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 65 sandro1879 – Luka Lochoshvili"
+  },
+  {
+   "zeit": "2026-12-29T20:25:40.117Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 66 Benyos24 – Finn Dahmen"
   }
  ]
 }
