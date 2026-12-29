@@ -2253,6 +2253,21 @@
      "zeit": "2026-12-29T20:09:11.779Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 48,
+     "runde": 4,
+     "m": "1233547",
+     "manuell": false,
+     "pid": "2006",
+     "name": "Stefan Posch",
+     "verein": "M05",
+     "pos": "ABW",
+     "mw": 12368949,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:10:26.758Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3494,6 +3509,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 47 dmp – Serhou Guirassy"
+  },
+  {
+   "zeit": "2026-12-29T20:10:26.758Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 48 David9 – Stefan Posch"
   }
  ]
 }
