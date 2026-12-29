@@ -2012,6 +2012,21 @@
      "zeit": "2026-12-29T19:56:46.657Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 32,
+     "runde": 3,
+     "m": "1981519",
+     "manuell": false,
+     "pid": "3471",
+     "name": "Adam Hložek",
+     "verein": "TSG",
+     "pos": "ST",
+     "mw": 10962164,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:57:37.935Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3157,6 +3172,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 31 Marcelo1848 – Daniel Batz"
+  },
+  {
+   "zeit": "2026-12-29T19:57:37.935Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 32 Daniel_Niederlande – Adam Hložek"
   }
  ]
 }
