@@ -2510,6 +2510,21 @@
      "zeit": "2026-12-29T20:23:24.486Z",
      "von": "Admin 1",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 65,
+     "runde": 5,
+     "m": "1576400",
+     "manuell": false,
+     "pid": "8001",
+     "name": "Luka Lochoshvili",
+     "verein": "KOE",
+     "pos": "ABW",
+     "mw": 6859956,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:24:23.569Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3853,6 +3868,12 @@
    "admin": "Admin 1",
    "liga": "liga1",
    "text": "Pick 64 Kevin Manthey – Mark Flekken"
+  },
+  {
+   "zeit": "2026-12-29T20:24:23.569Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 65 sandro1879 – Luka Lochoshvili"
   }
  ]
 }
