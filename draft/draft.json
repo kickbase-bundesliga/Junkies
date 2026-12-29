@@ -1831,6 +1831,21 @@
      "zeit": "2026-12-29T19:47:57.342Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 20,
+     "runde": 2,
+     "m": "1684680",
+     "manuell": false,
+     "pid": "2300",
+     "name": "Josip Stanišić",
+     "verein": "FCB",
+     "pos": "ABW",
+     "mw": 20981199,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:49:04.639Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2904,6 +2919,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 19 Meister – Nathaniel Brown"
+  },
+  {
+   "zeit": "2026-12-29T19:49:04.639Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 20 Seando – Josip Stanišić"
   }
  ]
 }
