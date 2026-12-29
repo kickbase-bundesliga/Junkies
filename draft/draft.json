@@ -2495,6 +2495,21 @@
      "zeit": "2026-12-29T20:22:29.722Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 64,
+     "runde": 5,
+     "m": "2598323",
+     "manuell": false,
+     "pid": "72",
+     "name": "Mark Flekken",
+     "verein": "B04",
+     "pos": "TW",
+     "mw": 11508222,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:23:24.486Z",
+     "von": "Admin 1",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3832,6 +3847,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 63 Budiii – Eric Martel"
+  },
+  {
+   "zeit": "2026-12-29T20:23:24.486Z",
+   "admin": "Admin 1",
+   "liga": "liga1",
+   "text": "Pick 64 Kevin Manthey – Mark Flekken"
   }
  ]
 }
