@@ -1967,6 +1967,21 @@
      "zeit": "2026-12-29T19:55:30.472Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 29,
+     "runde": 2,
+     "m": "1981519",
+     "manuell": false,
+     "pid": "7721",
+     "name": "Marco Grüll",
+     "verein": "SVW",
+     "pos": "MF",
+     "mw": 22018797,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:55:55.595Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3094,6 +3109,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 28 Budiii – Fisnik Asllani"
+  },
+  {
+   "zeit": "2026-12-29T19:55:55.595Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 29 Daniel_Niederlande – Marco Grüll"
   }
  ]
 }
