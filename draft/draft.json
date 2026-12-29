@@ -1590,6 +1590,21 @@
      "zeit": "2026-12-29T19:35:49.711Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 4,
+     "runde": 1,
+     "m": "2598323",
+     "manuell": false,
+     "pid": "1664",
+     "name": "Maximilian Mittelstädt",
+     "verein": "VFB",
+     "pos": "ABW",
+     "mw": 34554541,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:36:31.090Z",
+     "von": "Admin 1",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2567,6 +2582,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 3 Budiii – Joshua Kimmich"
+  },
+  {
+   "zeit": "2026-12-29T19:36:31.090Z",
+   "admin": "Admin 1",
+   "liga": "liga1",
+   "text": "Pick 4 Kevin Manthey – Maximilian Mittelstädt"
   }
  ]
 }
