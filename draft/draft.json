@@ -2344,6 +2344,21 @@
      "zeit": "2026-12-29T20:16:04.345Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 54,
+     "runde": 4,
+     "m": "202239",
+     "manuell": false,
+     "pid": "4335",
+     "name": "Derry Scherhant",
+     "verein": "SCF",
+     "pos": "MF",
+     "mw": 18255631,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:16:16.241Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3621,6 +3636,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 53 itscalledsoccer – Konstantinos Karetsas"
+  },
+  {
+   "zeit": "2026-12-29T20:16:16.241Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 54 TravisSkov – Derry Scherhant"
   }
  ]
 }
