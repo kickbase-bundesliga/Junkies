@@ -2585,6 +2585,21 @@
      "zeit": "2026-12-29T20:27:27.689Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 70,
+     "runde": 5,
+     "m": "3250420",
+     "manuell": false,
+     "pid": "1996",
+     "name": "Marco Friedl",
+     "verein": "SVW",
+     "pos": "ABW",
+     "mw": 16714192,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:28:42.183Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3958,6 +3973,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 69 Christian78cs – Mio Backhaus"
+  },
+  {
+   "zeit": "2026-12-29T20:28:42.183Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 70 uli – Marco Friedl"
   }
  ]
 }
