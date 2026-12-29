@@ -2299,6 +2299,21 @@
      "zeit": "2026-12-29T20:13:35.757Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 51,
+     "runde": 4,
+     "m": "3250420",
+     "manuell": false,
+     "pid": "524",
+     "name": "Oliver Baumann",
+     "verein": "TSG",
+     "pos": "TW",
+     "mw": 13139328,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:14:04.564Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3558,6 +3573,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 50 Seando – Juma Bah"
+  },
+  {
+   "zeit": "2026-12-29T20:14:04.564Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 51 uli – Oliver Baumann"
   }
  ]
 }
