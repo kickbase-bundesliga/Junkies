@@ -2420,6 +2420,21 @@
      "zeit": "2026-12-29T20:20:36.482Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 59,
+     "runde": 4,
+     "m": "1981519",
+     "manuell": false,
+     "pid": "7745",
+     "name": "Vladimír Coufal",
+     "verein": "TSG",
+     "pos": "ABW",
+     "mw": 25225947,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:20:50.638Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3727,6 +3742,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 58 Budiii – Dayot Upamecano"
+  },
+  {
+   "zeit": "2026-12-29T20:20:50.638Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 59 Daniel_Niederlande – Vladimír Coufal"
   }
  ]
 }
