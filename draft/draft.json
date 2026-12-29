@@ -2600,6 +2600,21 @@
      "zeit": "2026-12-29T20:28:42.183Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 71,
+     "runde": 5,
+     "m": "1684680",
+     "manuell": false,
+     "pid": "6085",
+     "name": "Dennis Seimen",
+     "verein": "VFB",
+     "pos": "TW",
+     "mw": 11222733,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:29:08.680Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3979,6 +3994,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 70 uli – Marco Friedl"
+  },
+  {
+   "zeit": "2026-12-29T20:29:08.680Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 71 Seando – Dennis Seimen"
   }
  ]
 }
