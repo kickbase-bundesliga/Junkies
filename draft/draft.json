@@ -1620,6 +1620,21 @@
      "zeit": "2026-12-29T19:37:45.577Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 6,
+     "runde": 1,
+     "m": "769136",
+     "manuell": false,
+     "pid": "9507",
+     "name": "Antonio Nusa",
+     "verein": "RBL",
+     "pos": "MF",
+     "mw": 37501696,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:38:51.355Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2609,6 +2624,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 5 sandro1879 – Luis Díaz"
+  },
+  {
+   "zeit": "2026-12-29T19:38:51.355Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 6 Benyos24 – Antonio Nusa"
   }
  ]
 }
