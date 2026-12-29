@@ -1460,13 +1460,15 @@
    "losung": {
     "nummern": {
      "202239": 7,
+     "1567969": 2,
      "1981519": 3,
      "2543617": 11
     },
     "folge": [
      "2543617",
      "1981519",
-     "202239"
+     "202239",
+     "1567969"
     ],
     "ziehung": [],
     "teilnehmer": [
@@ -2279,6 +2281,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Losung 1: TravisSkov → Nr. 7"
+  },
+  {
+   "zeit": "2026-12-29T19:30:46.464Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Losung 1: Sportfan13 → Nr. 2"
   }
  ]
 }
