@@ -2795,6 +2795,21 @@
      "zeit": "2026-12-29T20:40:19.883Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 84,
+     "runde": 6,
+     "m": "202239",
+     "manuell": false,
+     "pid": "15181",
+     "name": "Jan Leszczynski",
+     "verein": "BMG",
+     "pos": "ABW",
+     "mw": 2525720,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:40:30.455Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4252,6 +4267,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 83 itscalledsoccer – Calvin Brackelmann"
+  },
+  {
+   "zeit": "2026-12-29T20:40:30.455Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 84 TravisSkov – Jan Leszczynski"
   }
  ]
 }
