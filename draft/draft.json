@@ -1695,6 +1695,21 @@
      "zeit": "2026-12-29T19:40:14.218Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 11,
+     "runde": 1,
+     "m": "1684680",
+     "manuell": false,
+     "pid": "7737",
+     "name": "Joey Veerman",
+     "verein": "BVB",
+     "pos": "MF",
+     "mw": 23346841,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:40:52.297Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2714,6 +2729,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 10 uli – Afonso Moreira"
+  },
+  {
+   "zeit": "2026-12-29T19:40:52.297Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 11 Seando – Joey Veerman"
   }
  ]
 }
