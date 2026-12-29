@@ -2178,6 +2178,21 @@
      "zeit": "2026-12-29T20:05:59.523Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 43,
+     "runde": 3,
+     "m": "1233547",
+     "manuell": false,
+     "pid": "2687",
+     "name": "Christopher Nkunku",
+     "verein": "RBL",
+     "pos": "ST",
+     "mw": 30114386,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:06:59.393Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3389,6 +3404,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 42 Meister – Chrislain Matsima"
+  },
+  {
+   "zeit": "2026-12-29T20:06:59.393Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 43 David9 – Christopher Nkunku"
   }
  ]
 }
