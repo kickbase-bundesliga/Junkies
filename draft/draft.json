@@ -2042,6 +2042,22 @@
      "zeit": "2026-12-29T19:57:58.396Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 34,
+     "runde": 3,
+     "m": "2598323",
+     "manuell": false,
+     "pid": "6081",
+     "name": "Can Uzun",
+     "verein": "SGE",
+     "pos": "MF",
+     "mw": 25740387,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:59:57.568Z",
+     "von": "Admin 1",
+     "zeit_ueber": 29,
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3199,6 +3215,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 33 Budiii – Wouter Burger"
+  },
+  {
+   "zeit": "2026-12-29T19:59:57.568Z",
+   "admin": "Admin 1",
+   "liga": "liga1",
+   "text": "Pick 34 Kevin Manthey – Can Uzun"
   }
  ]
 }
