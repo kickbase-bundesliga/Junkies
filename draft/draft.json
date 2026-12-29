@@ -2268,6 +2268,22 @@
      "zeit": "2026-12-29T20:10:26.758Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 49,
+     "runde": 4,
+     "m": "1450470",
+     "manuell": false,
+     "pid": "17282",
+     "name": "Mikey Moore",
+     "verein": "KOE",
+     "pos": "MF",
+     "mw": 12125069,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:12:56.380Z",
+     "von": "Poeti",
+     "zeit_ueber": 60,
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3515,6 +3531,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 48 David9 – Stefan Posch"
+  },
+  {
+   "zeit": "2026-12-29T20:12:56.380Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 49 Meister – Mikey Moore"
   }
  ]
 }
