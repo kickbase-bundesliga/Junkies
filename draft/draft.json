@@ -2058,6 +2058,21 @@
      "von": "Admin 1",
      "zeit_ueber": 29,
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 35,
+     "runde": 3,
+     "m": "1576400",
+     "manuell": false,
+     "pid": "2279",
+     "name": "Frederik Rönnow",
+     "verein": "FCU",
+     "pos": "TW",
+     "mw": 13094205,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:00:38.485Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3221,6 +3236,12 @@
    "admin": "Admin 1",
    "liga": "liga1",
    "text": "Pick 34 Kevin Manthey – Can Uzun"
+  },
+  {
+   "zeit": "2026-12-29T20:00:38.485Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 35 sandro1879 – Frederik Rönnow"
   }
  ]
 }
