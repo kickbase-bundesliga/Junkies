@@ -1680,6 +1680,21 @@
      "zeit": "2026-12-29T19:39:43.231Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 10,
+     "runde": 1,
+     "m": "3250420",
+     "manuell": false,
+     "pid": "15199",
+     "name": "Afonso Moreira",
+     "verein": "B04",
+     "pos": "ST",
+     "mw": 23641356,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:40:14.218Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2693,6 +2708,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 9 Christian78cs – Aleix García"
+  },
+  {
+   "zeit": "2026-12-29T19:40:14.218Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 10 uli – Afonso Moreira"
   }
  ]
 }
