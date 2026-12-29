@@ -1502,7 +1502,8 @@
      7,
      15,
      11,
-     9
+     9,
+     14
     ],
     "teilnehmer": [
      "2543617",
@@ -2446,6 +2447,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Losung 2: Pick 10 → Nr. 9 (uli)"
+  },
+  {
+   "zeit": "2026-12-29T19:33:28.710Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Losung 2: Pick 11 → Nr. 14 (Seando)"
   }
  ]
 }
