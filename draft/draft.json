@@ -1846,6 +1846,21 @@
      "zeit": "2026-12-29T19:49:04.639Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 21,
+     "runde": 2,
+     "m": "3250420",
+     "manuell": false,
+     "pid": "2661",
+     "name": "Moussa Diaby",
+     "verein": "B04",
+     "pos": "ST",
+     "mw": 21726351,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:49:58.621Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2925,6 +2940,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 20 Seando – Josip Stanišić"
+  },
+  {
+   "zeit": "2026-12-29T19:49:58.621Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 21 uli – Moussa Diaby"
   }
  ]
 }
