@@ -1922,6 +1922,21 @@
      "zeit": "2026-12-29T19:53:59.949Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 26,
+     "runde": 2,
+     "m": "1576400",
+     "manuell": false,
+     "pid": "11956",
+     "name": "Ezequiél Fernández",
+     "verein": "B04",
+     "pos": "MF",
+     "mw": 20876720,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:54:43.461Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -3031,6 +3046,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 25 Benyos24 – Niclas Füllkrug"
+  },
+  {
+   "zeit": "2026-12-29T19:54:43.461Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 26 sandro1879 – Ezequiél Fernández"
   }
  ]
 }
