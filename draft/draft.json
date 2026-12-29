@@ -2660,6 +2660,21 @@
      "zeit": "2026-12-29T20:31:31.707Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 75,
+     "runde": 5,
+     "m": "1567969",
+     "manuell": false,
+     "pid": "3063",
+     "name": "Fabio Chiarodia",
+     "verein": "BMG",
+     "pos": "ABW",
+     "mw": 6872840,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T20:32:21.174Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -4063,6 +4078,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 74 dmp – Keita Kosugi"
+  },
+  {
+   "zeit": "2026-12-29T20:32:21.174Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 75 Sportfan13 – Fabio Chiarodia"
   }
  ]
 }
