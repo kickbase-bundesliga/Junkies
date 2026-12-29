@@ -1741,6 +1741,21 @@
      "zeit": "2026-12-29T19:43:10.691Z",
      "von": "Poeti",
      "mw_soll": "2026-12-29"
+    },
+    {
+     "nr": 14,
+     "runde": 1,
+     "m": "2646552",
+     "manuell": false,
+     "pid": "2522",
+     "name": "David Raum",
+     "verein": "RBL",
+     "pos": "ABW",
+     "mw": 34402734,
+     "mw_stand": "2026-12-29",
+     "zeit": "2026-12-29T19:43:33.778Z",
+     "von": "Poeti",
+     "mw_soll": "2026-12-29"
     }
    ],
    "pausen": []
@@ -2778,6 +2793,12 @@
    "admin": "Poeti",
    "liga": "liga1",
    "text": "Pick 13 David9 – Patrik Schick"
+  },
+  {
+   "zeit": "2026-12-29T19:43:33.778Z",
+   "admin": "Poeti",
+   "liga": "liga1",
+   "text": "Pick 14 dmp – David Raum"
   }
  ]
 }
