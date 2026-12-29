@@ -1,37 +1,37 @@
 {
- "abgerufen": "2026-12-28T14:55:49Z",
+ "abgerufen": "2026-12-29T02:01:17Z",
  "kader": {
   "338218": [],
   "478689": [
    {
     "id": "15199",
     "name": "Moreira",
-    "marktwert": 23399117
+    "marktwert": 23641356
    },
    {
     "id": "2383",
     "name": "Schlotterbeck",
-    "marktwert": 34645677
+    "marktwert": 34773513
    },
    {
     "id": "3190",
     "name": "Chabot",
-    "marktwert": 14811315
+    "marktwert": 14926641
    },
    {
     "id": "577",
     "name": "Batz",
-    "marktwert": 12076325
+    "marktwert": 12251728
    },
    {
     "id": "8301",
     "name": "Sirch",
-    "marktwert": 3375907
+    "marktwert": 3669586
    },
    {
     "id": "7224",
     "name": "Castello Jr.",
-    "marktwert": 21085337
+    "marktwert": 21227905
    },
    {
     "id": "2126",
@@ -46,39 +46,44 @@
    {
     "id": "6199",
     "name": "Machino",
-    "marktwert": 3269630
+    "marktwert": 3152675
+   },
+   {
+    "id": "3318",
+    "name": "Königsdörffer",
+    "marktwert": 5697244
    }
   ],
   "730586": [
    {
     "id": "9507",
     "name": "Nusa",
-    "marktwert": 37355155
+    "marktwert": 37501696
    },
    {
     "id": "11955",
     "name": "El Khannouss",
-    "marktwert": 21584028
+    "marktwert": 21743710
    },
    {
     "id": "6081",
     "name": "Uzun",
-    "marktwert": 25648620
+    "marktwert": 25740387
    },
    {
     "id": "15193",
     "name": "Rots",
-    "marktwert": 8612349
+    "marktwert": 8865585
    },
    {
     "id": "6085",
     "name": "Seimen",
-    "marktwert": 11114476
+    "marktwert": 11222733
    },
    {
     "id": "2863",
     "name": "Knauff",
-    "marktwert": 12130113
+    "marktwert": 12296088
    }
   ],
   "1408411": [],
@@ -87,36 +92,46 @@
    {
     "id": "2661",
     "name": "Diaby",
-    "marktwert": 21554739
+    "marktwert": 21726351
    },
    {
     "id": "3158",
     "name": "Asllani",
-    "marktwert": 19563471
+    "marktwert": 19761913
    },
    {
     "id": "3279",
     "name": "Vušković",
-    "marktwert": 12510241
+    "marktwert": 12706746
    },
    {
     "id": "9605",
     "name": "Grønbæk",
-    "marktwert": 15509581
+    "marktwert": 15622595
    },
    {
     "id": "3019",
     "name": "Atubolu",
-    "marktwert": 16184075
+    "marktwert": 16233790
    },
    {
     "id": "1246",
     "name": "Orban",
-    "marktwert": 33173094
+    "marktwert": 33250647
    },
    {
     "id": "15589",
     "name": "Otávio",
+    "marktwert": 500000
+   },
+   {
+    "id": "3516",
+    "name": "Leopold",
+    "marktwert": 500000
+   },
+   {
+    "id": "9615",
+    "name": "Al Dakhil",
     "marktwert": 500000
    }
   ],
@@ -126,32 +141,32 @@
    {
     "id": "4199",
     "name": "García",
-    "marktwert": 43253596
+    "marktwert": 43374188
    },
    {
     "id": "524",
     "name": "Baumann",
-    "marktwert": 13039239
+    "marktwert": 13139328
    },
    {
     "id": "2300",
     "name": "Stanišić",
-    "marktwert": 20820231
+    "marktwert": 20981199
    },
    {
     "id": "17288",
     "name": "Regeer",
-    "marktwert": 10467730
+    "marktwert": 10603934
    },
    {
     "id": "1257",
     "name": "Kübler",
-    "marktwert": 3573882
+    "marktwert": 3925306
    },
    {
     "id": "6183",
     "name": "Futkeu",
-    "marktwert": 9780604
+    "marktwert": 10037072
    }
   ],
   "2589813": [],
@@ -162,37 +177,37 @@
    {
     "id": "6080",
     "name": "Pavlović",
-    "marktwert": 40861575
+    "marktwert": 40974785
    },
    {
     "id": "3304",
     "name": "Matanović",
-    "marktwert": 30399670
+    "marktwert": 30492225
    },
    {
     "id": "2373",
     "name": "Kabak",
-    "marktwert": 12856362
+    "marktwert": 13094470
    },
    {
     "id": "6174",
     "name": "Arthur",
-    "marktwert": 10085602
+    "marktwert": 10251280
    },
    {
     "id": "72",
     "name": "Flekken",
-    "marktwert": 11404128
+    "marktwert": 11508222
    },
    {
     "id": "2214",
     "name": "Karazor",
-    "marktwert": 7904173
+    "marktwert": 8138669
    },
    {
     "id": "15181",
     "name": "Leszczynski",
-    "marktwert": 2229543
+    "marktwert": 2525720
    }
   ],
   "1703788": []
