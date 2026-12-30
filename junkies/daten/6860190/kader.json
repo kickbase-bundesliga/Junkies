@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-29T23:52:06Z",
+ "abgerufen": "2026-12-30T13:19:48Z",
  "kader": {
   "418331": [
    {
@@ -354,6 +354,11 @@
     "id": "2449",
     "name": "Hwang",
     "marktwert": 6279439
+   },
+   {
+    "id": "2803",
+    "name": "Lemperle",
+    "marktwert": 4956725
    }
   ],
   "1450470": [
@@ -411,11 +416,6 @@
     "id": "15202",
     "name": "Uno",
     "marktwert": 5703175
-   },
-   {
-    "id": "3318",
-    "name": "Königsdörffer",
-    "marktwert": 5833152
    },
    {
     "id": "8351",
@@ -868,6 +868,11 @@
     "id": "2302",
     "name": "Jeong",
     "marktwert": 2306409
+   },
+   {
+    "id": "3027",
+    "name": "Pieringer",
+    "marktwert": 2161021
    }
   ],
   "1881506": [
@@ -1014,11 +1019,6 @@
     "marktwert": 5447960
    },
    {
-    "id": "9995",
-    "name": "Mokwa",
-    "marktwert": 3665096
-   },
-   {
     "id": "3124",
     "name": "Wimmer",
     "marktwert": 5500463
@@ -1108,11 +1108,6 @@
     "marktwert": 26286162
    },
    {
-    "id": "10004",
-    "name": "Ebnoutalib",
-    "marktwert": 26876373
-   },
-   {
     "id": "11099",
     "name": "Bellingham",
     "marktwert": 23418558
@@ -1176,6 +1171,11 @@
     "id": "1671",
     "name": "Prömel",
     "marktwert": 12054760
+   },
+   {
+    "id": "3129",
+    "name": "Itakura",
+    "marktwert": 2308047
    }
   ]
  }
