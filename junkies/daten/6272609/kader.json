@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-30T23:46:24Z",
+ "abgerufen": "2026-12-31T13:33:29Z",
  "kader": {
   "338218": [],
   "478689": [
@@ -99,6 +99,11 @@
     "id": "2491",
     "name": "Skarke",
     "marktwert": 1987942
+   },
+   {
+    "id": "3307",
+    "name": "Bachmann",
+    "marktwert": 1665117
    }
   ],
   "1408411": [],
@@ -187,6 +192,11 @@
     "id": "6183",
     "name": "Futkeu",
     "marktwert": 10361751
+   },
+   {
+    "id": "2725",
+    "name": "Bornauw",
+    "marktwert": 12867843
    }
   ],
   "2589813": [],
@@ -243,6 +253,11 @@
     "id": "11958",
     "name": "Castro-Montes",
     "marktwert": 2035519
+   },
+   {
+    "id": "12368",
+    "name": "Tangvik",
+    "marktwert": 2966562
    }
   ],
   "1703788": []

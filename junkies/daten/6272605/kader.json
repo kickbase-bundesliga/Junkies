@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-30T23:44:38Z",
+ "abgerufen": "2026-12-31T13:31:51Z",
  "kader": {
   "202239": [
    {
@@ -51,6 +51,21 @@
     "id": "2762",
     "name": "Becker",
     "marktwert": 2672940
+   },
+   {
+    "id": "8235",
+    "name": "Gantenbein",
+    "marktwert": 500000
+   },
+   {
+    "id": "4292",
+    "name": "Herold",
+    "marktwert": 500000
+   },
+   {
+    "id": "7774",
+    "name": "Konoplia",
+    "marktwert": 500000
    }
   ],
   "699062": [],
@@ -131,6 +146,11 @@
     "id": "6209",
     "name": "Treu",
     "marktwert": 15866195
+   },
+   {
+    "id": "54",
+    "name": "Can",
+    "marktwert": 2831172
    }
   ],
   "2240874": [],
@@ -180,6 +200,11 @@
     "id": "9615",
     "name": "Al Dakhil",
     "marktwert": 500000
+   },
+   {
+    "id": "14048",
+    "name": "Goto",
+    "marktwert": 3936577
    }
   ],
   "2555651": [],

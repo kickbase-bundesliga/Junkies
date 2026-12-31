@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-30T23:50:55Z",
+ "abgerufen": "2026-12-31T13:37:37Z",
  "kader": {
   "418331": [
    {
@@ -220,6 +220,11 @@
     "id": "3190",
     "name": "Chabot",
     "marktwert": 15144871
+   },
+   {
+    "id": "14908",
+    "name": "Abraha",
+    "marktwert": 2017717
    }
   ],
   "1212731": [
@@ -801,6 +806,11 @@
     "id": "7216",
     "name": "Rosenfelder",
     "marktwert": 2921743
+   },
+   {
+    "id": "9440",
+    "name": "Mane",
+    "marktwert": 4594744
    }
   ],
   "1708012": [
@@ -1071,9 +1081,9 @@
     "marktwert": 53758357
    },
    {
-    "id": "8381",
-    "name": "Burcu",
-    "marktwert": 2391632
+    "id": "7219",
+    "name": "Jóhannesson",
+    "marktwert": 5511710
    },
    {
     "id": "7167",
@@ -1136,11 +1146,6 @@
     "id": "2214",
     "name": "Karazor",
     "marktwert": 8639007
-   },
-   {
-    "id": "7219",
-    "name": "Jóhannesson",
-    "marktwert": 5511710
    },
    {
     "id": "2125",
