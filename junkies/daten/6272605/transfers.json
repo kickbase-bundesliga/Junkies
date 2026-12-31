@@ -11881,6 +11881,20 @@
    "art": 1,
    "preis": 998787,
    "zeit": "2026-12-30T18:06:21Z"
+  },
+  {
+   "spieler_id": "3026",
+   "spieler": "Günther",
+   "art": 1,
+   "preis": 12451651,
+   "zeit": "2026-12-31T22:06:49Z"
+  },
+  {
+   "spieler_id": "6111",
+   "spieler": "Hollerbach",
+   "art": 1,
+   "preis": 876543,
+   "zeit": "2026-12-31T19:28:49Z"
   }
  ],
  "1808207": [
