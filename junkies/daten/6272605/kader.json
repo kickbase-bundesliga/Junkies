@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-31T23:43:17Z",
+ "abgerufen": "2027-01-01T14:00:01Z",
  "kader": {
   "202239": [
    {
@@ -66,6 +66,11 @@
     "id": "7774",
     "name": "Konoplia",
     "marktwert": 500000
+   },
+   {
+    "id": "3559",
+    "name": "Ulrich",
+    "marktwert": 2243410
    }
   ],
   "699062": [],
@@ -117,6 +122,16 @@
     "id": "3026",
     "name": "Günther",
     "marktwert": 10070760
+   },
+   {
+    "id": "2722",
+    "name": "Osterhage",
+    "marktwert": 500000
+   },
+   {
+    "id": "4",
+    "name": "Blaswich",
+    "marktwert": 500000
    }
   ],
   "1808207": [],
@@ -215,6 +230,16 @@
     "id": "14048",
     "name": "Goto",
     "marktwert": 4171767
+   },
+   {
+    "id": "12243",
+    "name": "Fleck",
+    "marktwert": 500000
+   },
+   {
+    "id": "2247",
+    "name": "Sosa",
+    "marktwert": 16729728
    }
   ],
   "2555651": [],

@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-12-31T23:45:10Z",
+ "abgerufen": "2027-01-01T14:01:39Z",
  "kader": {
   "338218": [],
   "478689": [
@@ -109,6 +109,16 @@
     "id": "2068",
     "name": "Zagadou",
     "marktwert": 6161891
+   },
+   {
+    "id": "2302",
+    "name": "Jeong",
+    "marktwert": 2748715
+   },
+   {
+    "id": "513",
+    "name": "Götze",
+    "marktwert": 1878146
    }
   ],
   "1408411": [],
@@ -168,6 +178,16 @@
     "id": "2120",
     "name": "Nartey",
     "marktwert": 4945398
+   },
+   {
+    "id": "2718",
+    "name": "Skhiri",
+    "marktwert": 2869469
+   },
+   {
+    "id": "4606",
+    "name": "Kuruçay",
+    "marktwert": 10978301
    }
   ],
   "1677028": [],
@@ -268,6 +288,11 @@
     "id": "12368",
     "name": "Tangvik",
     "marktwert": 3181956
+   },
+   {
+    "id": "1978",
+    "name": "Torunarigha",
+    "marktwert": 3886650
    }
   ],
   "1703788": []
