@@ -1,5 +1,5 @@
 {
- "abgerufen": "2027-01-01T23:49:58Z",
+ "abgerufen": "2027-01-02T12:41:36Z",
  "kader": {
   "202239": [
    {
@@ -303,6 +303,11 @@
     "id": "11099",
     "name": "Bellingham",
     "marktwert": 23599683
+   },
+   {
+    "id": "2736",
+    "name": "Bensebaini",
+    "marktwert": 7665339
    }
   ],
   "3332630": []
